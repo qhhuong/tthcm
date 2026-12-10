@@ -1,0 +1,1457 @@
+######CHƯƠNG I: TẦM QUAN TRỌNG VÀ NỘI DUNG QUẢN TRỊ CÁC NGUỒN LỰC THÔNG TIN
+# I. BỐI CẢNH, KHÁI NIỆM NỀN TẢNG VÀ MỤC TIÊU CỦA QTNLTT
+## 1. Vai trò mới của Quản trị HTTT và Trách nhiệm quản trị NLTT
+- Vai trò của các chức năng quản trị hệ thống thông tin đã thay đổi từ **trợ giúp (bị động)** các hoạt động của tổ chức → tham gia (chủ động) vào chiến lược và tạo thế mạnh cạnh tranh cho tổ chức
+- Trong môi trường cạnh tranh khốc liệt, Thông tin và CNTT là yếu tố sống còn để phát triển các quy trình quản lý và tác nghiệp hiệu quả
+- Trách nhiệm quản trị các nguồn lực thông tin trong tổ chức không phải của riêng các nhà HTTT chuyên nghiệp, mà cần phải được chia sẻ với các nhà quản lý cấp cao và cấp nghiệp vụ
+## 2. Dữ liệu, Thông tin và Quá trình xử lý thông tin
+- Thông tin là dữ liệu được thu thập và xử lý thành dạng thức có ý nghĩa cho người sử dụng. Thông tin là những nhận định, những khẳng định về mối quan hệ của các dữ liệu
+→ Người sử dụng dùng thông tin để thực hiện các nhiệm vụ, lập kế hoạch, giải quyết những vấn đề nảy sinh, ra quyết định và lựa chọn những hành động
+- Từ góc độ kinh doanh, dữ liệu thô được chuyển đổi một cách hệ thống trong nhiều giai đoạn khác nhau, biến nó thành thông tin có giá trị trong một quá trình → **Xử lý thông tin**
+- Ví dụ trong tài liệu: Các mã sinh viên và tên sinh viên là ví dụ về **Dữ liệu**; việc tính mức lương trung bình của các nhân viên căn cứ trên mức lương của cá nhân từng người là ví dụ về xử lý kết xuất **thông tin** từ **dữ liệu**
+
+## 3. Nguồn lực, 4 nguồn lực chính của doanh nghiệp và Nguồn lực thông tin
+- Nguồn lực là nguồn tái sử dụng được cung cấp để tạo ra một sản phẩm hay dịch vụ nào đó
+- 4 nguồn lực chính của doanh nghiệp gồm: Nhân lực (con người); Tài chính / Tài lực (tiền bạc); Vật lực (máy móc thiết bị, nguyên vật liệu); Nguồn lực thông tin (mang tính vô hình)
+- **Nguồn lực thông tin (NLTT)** bao gồm **4 thành phần**
+    1. Các hệ thống thông tin (HTTT) với các yếu tố cấu thành: Phần cứng, Phần mềm, Dữ liệu, Viễn thông, Con người và các quy trình quy chế xử lý
+    2. Các kho thông tin, các kho tri thức
+    3. Các quy trình kinh doanh, quy trình nghiệp vụ được văn bản hóa hoặc đã được lưu trữ tin học hóa
+    4. Hệ thống các quy định, quy chế hoạt động của tổ chức
+
+## 4. Quản trị các nguồn lực thông tin (IRM) và Các mục tiêu thiết thực
+- **Quản trị các nguồn lực thông tin (IRM – Information Resource Management)** là một loạt các hoạt động (bao gồm lập kế hoạch, ra quyết định, tổ chức, dẫn dắt và kiểm soát) việc khai thác các nguồn lực thông tin của tổ chức nhằm đạt được các mục tiêu của tổ chức một cách hiệu quả và hiệu lực
+- **5 mục tiêu thiết thực và cụ thể của QTNLTT** gồm: Xác định được sự bất cập hoặc trùng lặp thông tin; Làm rõ vai trò và trách nhiệm của người sở hữu cũng như người sử dụng thông tin; Tiết kiệm chi phí mua sắm và xử lý thông tin; Xác định rõ Chi phí / Lợi ích của những nguồn lực thông tin khác nhau; Trợ giúp tích cực cho các quá trình ra quyết định với những thông tin có chất lượng
+
+# II. LÝ DO, 3 VẤN ĐỀ CỐT LÕI, 3 CẤP VÀ 5 KHỐI QUẢN TRỊ NLTT
+## 1. Tại sao phải Quản trị NLTT và 3 vấn đề hiện nay
+- **3 lý do chính cần phải quản trị NLTT**:
+    - (I) Tổng chi phí đầu tư cho phát triển HTTT, nhân lực thông tin và giá trị tri thức trong sản phẩm rất lớn
+    - (II) Môi trường kinh doanh thay đổi (Internet, E-World, hệ thống ERP)
+    - (III) CNTT là vũ khí cạnh tranh giúp giảm giá thành, nâng cao chất lượng, đa dạng hóa sản phẩm, giảm thủ tục hành chính và tăng cường liên minh liên kết
+- 3 vấn đề liên quan đến QTNLTT hiện nay
+    - **Phải quản lý NLTT để đáp ứng thách thức môi trường KD và công nghệ hiện nay** (mềm dẻo, rút ngắn chu kỳ sản xuất/phân phối; tái thiết và tích hợp chéo quy trình; lợi thế cạnh tranh; nhân viên trí tuệ có văn hóa công nghệ; Internet/Intranet/Extranet; tính toán khắp nơi *Ubiquitous Computing*)
+    - **Năng lực nhiều HTTT quản lý còn yếu** (theo điều tra của *ComputerWorld*, nguyên nhân lớn nhất chiếm 16,0% là nỗ lực về NLTT chưa được ưu tiên đúng mức, tiếp theo là thiếu quan hệ xã hội 14,3%, chưa hiểu rõ môi trường KD 11,5%...). Nhân tố quan trọng để nâng cao năng lực QTNLTT là sự tham gia tích cực của cán bộ quản lý và người sử dụng cuối
+    ⇒ Để hiểu ảnh hưởng của CNTT, cần xem tổ chức là một tổ chức Kinh tế - Xã hội - Kỹ thuật gồm 5 yếu tố cấu thành: *Con người, Nhiệm vụ, Công nghệ, Cấu trúc và Văn hóa*
+    - **QTNLTT cần phải được phân cấp hợp lý**
+
+## 2. 03 cấp trong Quản trị các nguồn lực thông tin
+1. Hội đồng điều hành nguồn lực thông tin (Cấp cao): Lãnh đạo cao cấp phát triển và điều phối kế hoạch nguồn lực thông tin dài hạn
+2. Các nhà quản lý cấp trung gian (Cấp trung): Giám sát tiến độ của những dự án HTTT lớn
+3. Người sử dụng cuối (End users): Chỉ đạo quản lý thiết bị CNTT trong các đơn vị kinh doanh và nhóm làm việc, bao hàm cả việc tham gia phát triển HTTT chính
+
+## 3. 05 khối trong Quản trị các nguồn lực thông tin
+- Quản trị nguồn lực thông tin cần được tổ chức thành **5 khối**
+    1. Quản trị chiến lược  *****(Dùng thông tin để THẮNG đối thủ)
+    2. Quản trị tác nghiệp *(Dùng thông tin để CHẠY TRƠN TRU quy trình)
+    3. Quản trị nguồn lực *(Coi thông tin & CNTT là TÀI SẢN PHẢI GIỮ VÀ TÍNH TIỀN)
+    4. Quản trị công nghệ *(Các thiết bị, phần mềm phải NÓI CHUYỆN ĐƯỢC VỚI NHAU)
+    5. Quản trị phân tán *(Sếp nào cũng phải tự quản lý thông tin ở chỗ mình, KHÔNG ĐẨY HẾT CHO PHÒNG IT)
+
+# III. 04 CHỨC NĂNG CƠ BẢN CỦA QTNLTT
+1. **Lập kế hoạch**: Lựa chọn mục tiêu và cách thức thực hiện, có vai trò quyết định tới định hướng phát triển
+2. **Tổ chức**: Phân nhiệm (phân công nhiệm vụ cho các cá nhân, phòng ban phối hợp thực hiện)
+3. **Lãnh đạo:** Phát huy động lực của nhân viên, giúp cấp dưới thực hiện công việc hiệu quả, nhanh chóng
+4. **Kiểm soát:** Giám sát và hiệu chỉnh các hoạt động để đảm bảo công việc đi đúng kế hoạch và sửa sai kịp thời
+
+# IV. ĐẶC TRƯNG CỦA THÔNG TIN & TÌNH HUỐNG VINAMILK
+## 1. Các đặc trưng thông tin cho doanh nghiệp: Chính xác (Accuracy / Accurate), Giá thấp (Low cost), Dễ tiếp cận (Accessibility), Ổn định (Stability), An toàn (Safety), Đúng thời điểm (Timeliness), Mềm dẻo (Flexibility), Thích hợp (Relevance), Thân thiện (User friendly), Sẵn sàng (Availability)
+
+######CHƯƠNG II: I. TỔNG QUAN VỀ LẬP KẾ HOẠCH HTTT CHIẾN LƯỢC
+1. Kế hoạch và lập kế hoạch
+- Kế hoạch: Là kết quả của quá trình xác định trước những mục tiêu cần đạt được và phương thức để đạt được các mục tiêu đó trong một khoảng thời gian xác định; gồm các thành phần: mục tiêu, phạm vi, nhiệm vụ chủ yếu, nguồn lực cần thiết, tiến độ, trách nhiệm, chỉ tiêu đánh giá và cơ chế giám sát, điều chỉnh
+- Lập kế hoạch HTTT chiến lược (SISP): Là quá trình xác định định hướng phát triển HTTT và các nguồn lực thông tin nhằm hỗ trợ việc thực hiện chiến lược của tổ chức (đánh giá hiện trạng → phân tích nhu cầu → xác định trạng thái mong muốn → xây dựng dự án ưu tiên, lập lộ trình và cơ chế giám sát)
+Xem quán hiện đang có gì $\rightarrow$ Khách/quán đang thiếu gì $\rightarrow$ Muốn quán xịn ra sao $\rightarrow$ Chọn làm dự án nào trước $\rightarrow$ Chia từng giai đoạn và canh chừng xem có chạy đúng không.
+2. 6 đặc điểm của lập kế hoạch HTTT chiến lược
+1. Gắn kết với chiến lược tổ chức (Bám sát mục tiêu)
+2. Phạm vi quản trị rộng, bao quát toàn bộ NLTT (phải nhìn bức tranh tổng thể của toàn bộ công ty, chứ không phải "đau đâu chữa đấy" từng bộ phận riêng lẻ)
+3. Định hướng dài hạn (3–5 năm) nhưng linh hoạt thích ứng
+4. Phụ thuộc nhiều vào dữ liệu và phân tích (Dựa vào số liệu thật: Quyết định dựa trên dữ liệu thật, báo cáo chứ không đoán mò theo cảm tính)
+5. Đòi hỏi sự phối hợp liên chức năng (Nhiều bộ phận bắt tay nhau)
+6. Gắn chặt với quản trị thay đổi và đổi mới sáng tạo
+- Mối quan hệ hai chiều với kế hoạch phát triển tổ chức
+  - Kế hoạch phát triển tổ chức giữ vai trò định hướng, còn kế hoạch HTTT chiến lược hỗ trợ thực thi
+  - 
+  - < Ngược lại, công nghệ mới (AI, Cloud, Big Data...) cũng mở ra cơ hội để điều chỉnh chiến lược tổ chức
+3. 3 cấp độ kế hoạch trong tổ chức
+1. Kế hoạch chiến lược: Cấp cao nhất, dài hạn, xác định tầm nhìn và định hướng tổng thể để đạt lợi thế cạnh tranh (lãnh đạo cấp cao chủ trì)
+2. Kế hoạch chiến thuật: Cấp trung gian (1–3 năm), chuyển hóa mục tiêu chiến lược thành các chương trình, dự án cụ thể và phân bổ nguồn lực (quản lý cấp trung chủ trì)
+3. Kế hoạch tác nghiệp: Ngắn hạn, chi tiết nhất, tập trung triển khai, cài đặt, vận hành, sao lưu, bảo trì hằng ngày
+⇒ Cấp dưới phục vụ và kế thừa cấp trên; đồng thời có luồng phản hồi từ dưới lên để điều chỉnh (Cấp dưới phải làm theo định hướng cấp trên; nhưng thấy làm thực tế bị vướng chỗ nào thì phải báo ngược lên trên để sửa kế hoạch)
+4. 5 vai trò của lập kế hoạch NLTT
+(1) Liên kết chiến lược kinh doanh với chiến lược HTTT (Công ty muốn kiếm tiền bằng cách nào thì hệ thống công nghệ phải được xây dựng để phục vụ đúng cách đó)
+(2) Định hướng đầu tư NLTT (chỉ chỗ để đầu tư)
+(3) Hỗ trợ quản trị và ra quyết định
+(4) Giảm rủi ro và nâng cao hiệu quả đầu tư
+(5) Tạo nền tảng cho chuyển đổi số và đổi mới sáng tạo
+5. 4 nguyên tắc lập kế hoạch
+(1) Phù hợp với chiến lược tổ chức (quan trọng nhất)
+(2) Dựa trên bằng chứng và dữ liệu
+(3) Khả thi và tối ưu nguồn lực (Làm được thật, không vẽ vời quá sức)
+(4) Linh hoạt trước thay đổ
+II. ĐỀ CƯƠNG LÕI KẾ HOẠCH PHÁT TRIỂN NGUỒN LỰC THÔNG TIN
+1. Xác định phạm vi và mục tiêu kế hoạch: Xác định giới hạn (tổ chức, nội dung NLTT, thời gian 3–5 năm, các bên liên quan, và cả phần ngoài phạm vi để tránh phình to dự án); mục tiêu chiến lược; giả định & ràng buộc (ngân sách, nhân lực, thời gian, pháp lý); tiêu chí đánh giá đo lường được
+2. Đánh giá hiện trạng NLTT: Thu thập và đánh giá đồng bộ trên mọi thành phần: dữ liệu, hệ thống thông tin, hạ tầng công nghệ, nguồn nhân lực, quy trình và cơ chế quản trị
+3. Phân tích khoảng cách ( Gap Analysis ): So sánh trạng thái hiện tại ( As-Is ) với trạng thái mong muốn ( To-Be ) để nhận diện những điểm cần thu hẹp và sắp xếp thứ tự ưu tiên cải thiện
+4. Xây dựng kiến trúc mục tiêu và danh mục hệ thống: Thiết kế bản vẽ tổng thể (Kiến trúc mục tiêu) làm chuẩn chung, từ đó lập danh mục các hệ thống và sáng kiến ưu tiên (xây mới, nâng cấp, tích hợp...)
+5. Kế hoạch năng lực dữ liệu, nhân lực, quy trình, tiêu chuẩn: Chuẩn hóa – tích hợp – khai thác dữ liệu; đào tạo nhân lực chuyên trách CNTT, nhân viên nghiệp vụ và lãnh đạo; hoàn thiện quy trình và chuẩn kỹ thuật
+6. Xây dựng lộ trình triển khai (Roadmap): Chia giai đoạn (thường 3 giai đoạn: Xây dựng nền tảng → 2. Mở rộng & tích hợp → 3. Tối ưu hóa & công nghệ tiên tiến
+7. ), quản lý phụ thuộc – rủi ro và xác định hệ thống chỉ số theo dõi (tiến độ, nguồn lực, kết quả chuyên môn, hiệu quả tác động)
+8. Theo dõi, đánh giá và cập nhật kế hoạch: Giám sát tiến độ (mang tính hỗ trợ hơn là chỉ kiểm tra), đánh giá kết quả (định lượng + định tính), điều chỉnh khi chiến lược/công nghệ/pháp luật thay đổi, và cải tiến liên tục
+III. CÁC YẾU TỐ QUAN TRỌNG ẢNH HƯỞNG ĐẾN LẬP KẾ HOẠCH NGUỒN LỰC THÔNG TIN
+1. Chiến lược và mục tiêu của tổ chức: Là cơ sở quan trọng nhất định hướng phạm vi, kiến trúc, mức độ ưu tiên dự án và chỉ số đánh giá; đòi hỏi sự phù hợp và tương tác hai chiều
+2. Nhu cầu thông tin của các bên liên quan: Phân tích theo từng cấp (lãnh đạo cần thông tin tổng hợp/chiến lược; cấp trung cần báo cáo phân tích theo lĩnh vực; nhân viên tác nghiệp cần dữ liệu chi tiết, thường xuyên), ưu tiên và cân bằng giữa nhu cầu ngắn hạn – dài hạn, lợi ích cục bộ từng phòng ban – lợi ích chung toàn tổ chức
+3. Ràng buộc về ngân sách và nhân sự đầu vào: Đánh giá khả năng tài chính (cả vốn đầu tư ban đầu lẫn chi phí duy trì/dự phòng), số lượng – cơ cấu nhân lực, năng lực chuyên môn và hiệu quả sử dụng nguồn lực dài hạn
+4. Yêu cầu pháp lý, tiêu chuẩn và quản trị rủi ro: Tuân thủ quy định bắt buộc (giao dịch điện tử, an ninh mạng, bảo vệ dữ liệu cá nhân, bản quyền phần mềm...), áp dụng tiêu chuẩn/chuẩn mực quốc tế và bảo đảm tuân thủ xuyên suốt
+5. Môi trường cạnh tranh và xu hướng công nghệ: Đối thủ, khách hàng, nhà cung cấp, sản phẩm thay thế; tác động của các xu hướng mới như Điện toán đám mây, AI, Học máy, Big Data, IoT — nhưng không chạy theo xu hướng nếu không gắn với nhu cầu thực tế
+IV. DỰ BÁO (FORECAST) VÀ NHÌN TRƯỚC (FORESIGHT) CÔNG NGHỆ
+- Forecast (Dự báo): Quá trình ước lượng/dự đoán sự kiện, xu hướng có khả năng xảy ra trong tương lai dựa trên dữ liệu lịch sử, phương pháp thống kê, mô hình toán học. Phù hợp ngắn hạn/trung hạn và lĩnh vực ổn định; yếu thế khi có biến động đột phá
+- Foresight (Nhìn trước công nghệ): Quá trình nghiên cứu có hệ thống nhằm khám phá nhiều khả năng phát triển, nhận diện xu hướng mới nổi và xây dựng nhiều kịch bản hỗ trợ chiến lược dài hạn, kết hợp ý kiến chuyên gia, yếu tố kinh tế – xã hội – chính trị – công nghệ
+⇒ Điểm giống nhau: Đều hướng đến tương lai nhằm giảm mức độ bất định, hỗ trợ hoạch định chiến lược dài hạn, và đòi hỏi thu thập – phân tích thông tin có hệ thống
+- 4 vai trò của dự báo
+  - (1) Nhận diện xu hướng phát triển (và chọn thời điểm đầu tư)
+  - (2) Hỗ trợ xây dựng chiến lược
+  - (3) Giảm thiểu rủi ro đầu tư
+  - (4) Nâng cao khả năng thích ứng
+- 3 nhóm phương pháp dự báo công nghệ: Định tính (chuyên gia, ít dữ liệu lịch sử, công nghệ mới) – Định lượng (số liệu, chuỗi thời gian, hồi quy, AI/ML) – Kết hợp (xu hướng phổ biến nhất)
+  1. 5 công cụ nhìn trước công nghệ:Phương pháp Delphi: Thu thập và tổng hợp ý kiến chuyên gia qua nhiều vòng hỏi để đạt đồng thuận (RAND Corporation, thập niên 1950)
+  2. Xây dựng kịch bản ( Scenario Planning ): Mô tả nhiều tình huống tương lai hợp lý và phương án ứng phó (không nhằm tính xác suất)
+  3. Xây dựng lộ trình công nghệ ( Technology Roadmapping ): Nối chiến lược – nhu cầu – công nghệ – dự án theo từng giai đoạn
+  4. Quét xu hướng ( Horizon Scanning ): Phát hiện sớm các tín hiệu yếu, công nghệ mới ở giai đoạn hình thành
+  5. Phân tích xu hướng công nghệ: Đánh giá các xu hướng đã hình thành rõ ràng về tốc độ phát triển, mức độ trưởng thành, thương mại hóa
+V. CÁC PHƯƠNG PHÁP LẬP KẾ HOẠCH HỆ THỐNG THÔNG TIN
+1. Phương pháp BSP (
+ Business Systems Planning ):
+- Do IBM phát triển cuối những năm 1970
+→ Lấy DỮ LIỆU làm trung tâm và phân tích quy trình nghiệp vụ trước khi thiết kế hệ thống
+- 6 bước nhớ nhanh: Mục tiêu → Phân tích kinh doanh → Phân tích dữ liệu → Chọn danh mục HTTT → Vẽ kiến trúc → Lên kế hoạch chạy
+2. Phương pháp CSF ( Critical Success Factors – Nhân tố thành công then chốt):
+- Do John F. Rockart phát triển năm 1979 tại MIT
+- Bản chất: Xác định một số lĩnh vực hoạt động đặc biệt quan trọng quyết định thành bại của tổ chức, từ đó xác định nhu cầu thông tin của nhà quản lý và ưu tiên đầu tư HTTT phục vụ đúng các CSF đó
+→ Nếu chiến lược đổi thì CSF đổi theo
+3. Phương pháp Ward & Peppard ( SISP )
+- Do John Ward và Joe Peppard phát triển; là phương pháp chiến lược tổng thể toàn diện nhất
+- Phân biệt rõ 3 loại chiến lược:
+  - Chiến lược Kinh doanh: DN muốn kiếm tiền thế nào?
+  - Chiến lược IS (Thông tin): Cần thông tin và phần mềm gì để phục vụ cách kiếm tiền đó?
+  - Chiến lược IT (Công nghệ): Mua máy chủ, mạng, phần cứng hãng nào để chạy được phần mềm đó?
+- Kết hợp nhiều công cụ phân tích: SWOT, PESTEL, Five Forces, Value Chain và Ma trận danh mục ứng dụng McFarlan gồm 4 nhóm: Tác nghiệp then chốt (phụ thuộc để vận hành), Hỗ trợ (hữu ích nhưng không quyết định), Tiềm năng cao (có thể quan trọng trong tương lai), Chiến lược (đang tạo lợi thế cạnh tranh)
+- Triển khai qua 7 bước:
+- (1) Mục tiêu & phạm vi
+- (2) Phân tích môi trường KD
+- (3) Đánh giá hiện trạng IS/IT
+- (4) Phân tích khoảng cách As-Is/To-Be
+- (5) Xây dựng chiến lược IS & IT
+- (6) Danh mục dự án ưu tiên & lộ trình
+- (7) Triển khai, giám sát & cập nhật
+4. Phương pháp Kiến trúc doanh nghiệp ( Enterprise Architecture – EA )
+- Tiếp cận toàn doanh nghiệp, phân biệt kiến trúc hiện trạng ( As-Is ) và kiến trúc mục tiêu ( To-Be )
+  - 4 thành phần (lớp) cốt lõi của EA:(1) Kiến trúc nghiệp vụ (nền tảng)
+  - (2) Kiến trúc dữ liệu
+  - (3) Kiến trúc ứng dụng
+  - (4) Kiến trúc công nghệ
+  - 2 khung EA phổ biến:Zachman Framework (John Zachman, 1987 - mô hình phân loại ma trận 6 câu hỏi What, How, Where, Who, When, Why X 6 góc nhìn)
+  - TOGAF (phổ biến nhất hiện nay, có quy trình phát triển kiến trúc ADM theo vòng đời, phù hợp tổ chức lớn/cơ quan nhà nước)
+5. Lựa chọn và kết hợp trong thực tiễn
+- Doanh nghiệp nhỏ và vừa thường dùng CSF kết hợp một phần Ward & Peppard; tập đoàn lớn/nhà nước dùng Ward & Peppard kết hợp EA (TOGAF)
+<aside>
+Phương pháp Earl: Là phương pháp đa tuyến, xem xét vấn đề từ 3 góc khác nhau: trên – xuống, dưới – lên và trong – ra ngoài
+- Gồm 4 bước:
+  - (1) Xác định mục tiêu công ty
+  - (2) Xác định các CSF
+  - (3) Phân rã các quy trình kinh doanh chính
+  - (4) Xác định các HTTT và CNTT/IT
+→ Lưu ý bẫy đề thi: "Xác định kiến trúc thông tin" là của BSP, không phải của Earl
+######CHƯƠNG III: ỨNG DỤNG HỆ THỐNG THÔNG TIN TẠO LỢI THẾ CẠNH TRANH
+# I. Ứng dụng CNTT hỗ trợ chuỗi giá trị gia tăng
+## **1. Chuỗi giá trị theo mô hình Porter (1985)**
+- **Chuỗi giá trị (Value Chain):** Do Michael E. Porter đề xuất (1985); xem doanh nghiệp là một chuỗi các hoạt động liên kết chặt chẽ với nhau để tạo ra giá trị cho khách hàng
+- **Giá trị:** Mức độ sẵn sàng chi trả của khách hàng. **Lợi nhuận** sinh ra khi Giá trị cảm nhận > Tổng chi phí thực hiện chuỗi giá trị
+- **Gồm 2 nhóm hoạt động (9 khâu):**
+    **5 Hoạt động chính (tạo giá trị trực tiếp)**
+    - **Hậu cần đầu vào:** Tiếp nhận, kiểm tra, lưu trữ, quản lý nguyên vật liệu đầu vào (Khâu đầu tiên)
+    - **Vận hành:** Chuyển đổi đầu vào thành sản phẩm/dịch vụ (sản xuất, lắp ráp, kiểm soát chất lượng)
+    - **Hậu cần đầu ra:** Lưu kho thành phẩm, quản lý đơn hàng, đóng gói, vận chuyển, phân phối đến khách hàng
+    - **Tiếp thị và Bán hàng:** Nghiên cứu thị trường, quảng bá, định giá, kênh phân phối, bán hàng
+    - **Dịch vụ:** Bảo hành, bảo trì, hỗ trợ kỹ thuật, chăm sóc sau bán
+    
+    **4 Hoạt động hỗ trợ** *(tạo nền tảng cho toàn chuỗi)*
+    - Cơ sở hạ tầng doanh nghiệp: Quản trị chung, chiến lược, tài chính, kế toán, pháp chế, quản trị rủi ro.
+    - Quản trị nguồn nhân lực: Tuyển dụng, đào tạo, đánh giá, đãi ngộ.
+    - Phát triển công nghệ: R&D, cải tiến quy trình, đổi mới sản phẩm, ứng dụng CNTT.
+    - Mua sắm: Lựa chọn nhà cung cấp, đàm phán, ký hợp đồng mua nguyên vật liệu, thiết bị, dịch vụ (khác Hậu cần đầu vào ở chỗ tập trung vào tìm kiếm/mua bán với NCC
+    
+    **2 định hướng lợi thế cạnh tranh cơ bản (Porter)**: 
+    - Lợi thế về chi phí (chi phí thấp hơn đối thủ)
+    - Lợi thế về khác biệt hóa (tạo nét độc đáo khiến khách sẵn sàng trả giá cao).
+    
+    ## 2. Vai trò của HTTT trong Chuỗi giá trị & Tối ưu cạnh tranh
+    - **Hậu cần đầu vào (Nhập kho nguyên liệu):**
+        - Dùng mã vạch / thẻ chip RFID để quét thùng trà vừa chở tới.
+        - Dùng WMS (phần mềm quản lý kho) biết ngay tủ lạnh còn bao nhiêu sữa, và MRP để máy tự tính: *"Tuần sau cần đặt thêm bao nhiêu kg trân châu để không bị thiếu"*.
+    - **Vận hành (Pha chế / Sản xuất):**
+        - Dùng MES (điều khiển sản xuất) và cảm biến IoT gắn vào nồi nấu trà để tự động canh nhiệt độ, thời gian ủ trà chuẩn xác 100%, ly nào cũng ngon như nhau.
+    - **Hậu cần đầu ra (Giao hàng cho khách):**
+        - Dùng TMS (quản lý vận tải) để tìm đường ngắn nhất cho shipper giao trà khỏi tan đá, và E-Fulfilment để tự động đóng gói, điều phối đơn từ app giao đồ ăn.
+    - **Tiếp thị & Bán hàng (Quảng cáo & Tính tiền):**
+        - Dùng POS (máy tính tiền tại quầy), E-commerce (web/app đặt hàng), Marketing Automation (tự động gửi tin nhắn tặng mã giảm giá đúng ngày sinh nhật khách).
+    - **Dịch vụ (Hỗ trợ sau khi mua):**
+        - Dùng Chatbot tự động trả lời tin nhắn hỏi đường/giờ mở cửa trên fanpage, và hệ thống chăm sóc trực tuyến giải quyết khiếu nại.
+    - **Cơ sở hạ tầng:** Dùng ERP và BI/Dashboard (bảng biểu đồ trực quan) để sếp nhìn một phát biết ngay hôm nay lãi bao nhiêu.
+    - **Nhân lực:** Dùng HRIS (phần mềm quản lý chấm công, tính lương) và LMS (hệ thống học trực tuyến dạy nhân viên mới cách pha chế).
+    - **Phát triển công nghệ:** Dùng KMS (kho lưu trữ bí quyết công thức), PLM (quản lý vòng đời món mới từ lúc thử nghiệm đến lúc bỏ mẫu), AI/IoT.
+    - **Mua sắm:** Dùng E-procurement (đặt mua hàng qua mạng) và SRM (quản lý quan hệ nhà cung cấp để chấm điểm xem nông trại trà nào giao hàng uy tín nhất).
+    
+    ⇒ Vai trò tổng hợp: Chuẩn hóa và tự động hóa quy trình, tích hợp dữ liệu xuyên suốt theo thời gian thực, nâng cao phối hợp liên phòng ban, tăng tốc độ đáp ứng thị trường và đổi mới mô hình kinh doanh.
+    - Mô hình 5 áp lực cạnh tranh (Michael Porter) (dùng khi phân tích chiến lược cạnh tranh):
+        - (1) Đối thủ trực tiếp;
+        - (2) Đối thủ tiềm năng;
+        - (3) Các nhà cung cấp;
+        - (4) Khách hàng;
+        - (5) Sản phẩm thay thế
+        → Không có Nhà nước/Cơ quan thuế
+    # II. Các hệ thống thông tin gia tăng giá trị
+    1. **ERP (Hoạch định nguồn lực doanh nghiệp):** Tích hợp và quản trị thống nhất các nguồn lực (tài chính, kho, sản xuất, bán hàng, nhân sự) trên một cơ sở dữ liệu trung tâm duy nhất; khắc phục tình trạng "ốc đảo thông tin" (dữ liệu phân tán, trùng lặp) và chuẩn hóa quy trình.
+    2. **SCM (Quản lý chuỗi cung ứng):** Lập kế hoạch, điều phối, kiểm soát toàn bộ dòng vật chất – thông tin – tài chính từ nhà cung cấp -> sản xuất -> phân phối -> khách hàng.
+    3. **CRM (Quản trị quan hệ khách hàng):** Thu thập, lưu trữ, phân tích dữ liệu khách hàng để phục vụ marketing, bán hàng, chăm sóc khách hàng; bản chất là quản trị toàn bộ vòng đời quan hệ khách hàng (không chỉ lưu danh sách).
+    4. **BI & BA (Business Intelligence & Business Analytics):**
+        - BI: Thu thập, tích hợp, trực quan hóa dữ liệu qua báo cáo/Dashboard -> trả lời "điều gì đã và đang xảy ra?" (Phân tích mô tả).
+        - BA: Dùng thống kê, khai phá dữ liệu, học máy -> tìm nguyên nhân (Phân tích chẩn đoán), dự báo xu hướng (Phân tích dự báo) và đề xuất phương án (Phân tích đề xuất).
+    5. **HTTT tích hợp AI:** Hệ thống có khả năng học từ dữ liệu, nhận diện mẫu, dự báo và tự động hóa thông minh (kết hợp AI, ML, NLP, thị giác máy tính và RPA). AI là công cụ hỗ trợ, không thay thế hoàn toàn nhà quản lý.
+
+# III. Các mô hình lợi thế cạnh tranh số
+## 1. Lợi thế cạnh tranh số & 4 năng lực cốt lõi
+- Lợi thế cạnh tranh số: là khả năng sử dụng công nghệ số, dữ liệu và năng lực số để tạo giá trị vượt trội so với đối thủ.
+- 4 năng lực cốt lõi:
+    1. **Năng lực khai thác dữ liệu** *(Biết đọc số liệu (món nào bán chạy, giờ nào đông khách) để ra quyết định)*
+    2. **Năng lực đổi mới dựa trên CN số** *(Dùng công nghệ tạo ra cách làm/món/dịch vụ mới (ví dụ: đặt hàng qua mini-app, tự động gợi ý topping)*
+    3. **Năng lực vận hành số** *(Chạy quy trình hằng ngày trơn tru nhờ hệ thống số, ít lỗi thủ công)*
+    4. **Năng lực thích ứng và thay đổi** *(Khi thị trường hoặc công nghệ đổi chiều thì quán xoay sở nhanh)*
+
+## 2. Quan điểm dựa trên nguồn lực (RBV) & Mô hình VRIO (SIÊU TRỌNG TÂM)
+- RBV (Resource-Based View): Lợi thế cạnh tranh bền vững đến từ nguồn lực và năng lực nội tại (hữu hình & vô hình) chứ không chỉ từ cấu trúc ngành bên ngoài. Câu hỏi trọng tâm chuyển từ "Dùng công nghệ gì?" sang "Khai thác công nghệ như thế nào?".
+- Mô hình VRIO (Jay B. Barney) — Đánh giá nguồn lực qua 4 tiêu chí:
+    - **V – Value (Giá trị):** Giúp khai thác cơ hội / giảm nguy cơ? -> Không có = Bất lợi cạnh tranh.
+    - **R – Rarity (Khan hiếm):** Ít đối thủ sở hữu? -> Không có = Cân bằng cạnh tranh (chỉ ngang bằng đối thủ, VD: phần mềm ERP/CRM ai cũng mua được).
+    - **I – Inimitability (Khó bắt chước):** Đối thủ khó sao chép? -> Không có = Lợi thế tạm thời.
+    - **O – Organization (Tổ chức khai thác):** DN có quy trình, nhân lực, văn hóa khai thác được không?
+    **→ Đáp ứng đủ cả 4 V–R–I–O = Lợi thế cạnh tranh bền vững.**
+## 3. Ba mô hình lợi thế cạnh tranh số hiện đại
+- **Dựa trên dữ liệu:**
+    - **Data Advantage (Lợi thế dữ liệu):** khả năng thu thập đúng dữ liệu, phân tích chuẩn và hành động nhanh hơn đối thủ để tạo ra giá trị thật. Không chỉ sở hữu nhiều dữ liệu mà là khả năng khai thác hiệu quả hơn đối thủ.
+    - **Data Flywheel (Bánh đà dữ liệu):** Vòng lặp tự củng cố: Nhiều khách hơn → Nhiều dữ liệu hơn → Phân tích tốt hơn → Sản phẩm/trải nghiệm tốt hơn → Thu hút thêm khách.
+    - **Data Moats (Hào lũy dữ liệu):** Dữ liệu tích lũy khổng lồ tạo rào cản khiến đối thủ mới rất khó bắt kịp.
+- **Dựa trên nền tảng số:**
+    - **Platform Advantage:** Kết nối nhiều nhóm người dùng (người mua – người bán, tài xế – khách hàng) để họ tự trao đổi giá trị.
+    - **Network Effects (Hiệu ứng mạng lưới):** Giá trị nền tảng tăng lên khi số người tham gia tăng (VD: app gọi xe càng nhiều tài xế -> đón càng nhanh -> càng nhiều khách).
+- **Dựa trên tự động hóa:**
+    - **Hyperautomation (Siêu tự động hóa):** Kết hợp RPA, AI, BI, quản trị quy trình để tự động hóa quy mô lớn.
+    - **IPA (Tự động hóa thông minh):** Kết hợp tự động hóa quy trình (RPA) với AI/ML/NLP để xử lý cả tác vụ cần phân tích, nhận biết.
+**RPA** giống như một "con robot phần mềm" chuyên làm các thao tác máy tính lặp đi lặp lại theo luật cứng nhắc (ví dụ: mở file Excel, copy số liệu dán sang phần mềm khác, gửi email theo mẫu). Nhược điểm của RPA thuần túy là chỉ làm được việc cố định, gặp chữ viết tay hay tình huống lạ là đứng hình.
+## IV. Các thước đo đánh giá giá trị từ hệ thống thông tin
+### 1. Bốn nhóm giá trị kinh doanh của HTTT
+- **Giá trị vận hành:** Giảm chi phí, tăng năng suất (thấy sớm nhất).
+- **Giá trị khách hàng:** Trải nghiệm, hài lòng, giữ chân.
+- **Giá trị đổi mới:** Sản phẩm/mô hình mới.
+- **Giá trị chiến lược:** Cao nhất — tạo năng lực khó sao chép, hệ sinh thái số.
+### 2. Tổng chi phí sở hữu (TCO – Total Cost of Ownership)
+- TCO: Toàn bộ chi phí phát sinh trong suốt vòng đời HTTT (lập kế hoạch -> mua sắm -> triển khai -> vận hành -> bảo trì -> nâng cấp -> ngừng sử dụng).
+- Công thức: TCO} = {Chi phí trực tiếp} + {Chi phí gián tiếp} +{Chi phí ẩn}$
+    - **Trực tiếp:** Phần cứng, phần mềm, triển khai, bản quyền.
+    - **Gián tiếp:** Đào tạo, thay đổi quy trình, giảm năng suất tạm thời.
+    - **Ẩn:** Nâng cấp, phụ thuộc nhà cung cấp, bảo mật, ngừng hoạt động, chi phí cơ hội.
+
+### 3. Bốn chỉ tiêu tài chính đánh giá đầu tư CNTT (CÔNG THỨC THI)
+1. [Từ tài liệu — Ghi vở] **ROI (Tỷ suất hoàn vốn):** $\text{ROI} = \frac{\text{Lợi ích ròng}}{\text{Tổng chi phí đầu tư}} \times 100\%$ (trong đó $\text{Lợi ích ròng} = \text{Tổng lợi ích thu được} - \text{Tổng chi phí}$). Đơn giản, không tính giá trị thời gian của tiền.
+2. **NPV (Giá trị hiện tại ròng):** $\text{NPV} = \sum_{t=0}^{n} \frac{CF_t}{(1+r)^t}$ (hoặc $-\text{Vốn} + \sum \frac{CF_t}{(1+r)^t}$). Có tính giá trị thời gian của tiền; $\text{NPV} > 0$ -> dự án tạo giá trị.
+3. **IRR (Tỷ suất hoàn vốn nội bộ):** Tỷ lệ chiết khấu làm $\text{NPV} = 0$. Nếu $\text{IRR} > \text{Chi phí sử dụng vốn}$ -> xem xét đầu tư.
+4. **Payback Period (Thời gian hoàn vốn):** Thời gian cộng dồn dòng tiền thuần đủ bù vốn đầu tư ban đầu. Đơn giản nhưng bỏ qua giá trị thời gian của tiền và dòng tiền sau khi hoàn vốn.
+- [Ví dụ tính toán chuẩn trong Chuong 3.pdf]
+    - **Tính ROI:** Đầu tư 800 tr; năm 1 tăng doanh thu 600 tr + tiết kiệm 400 tr; chi phí vận hành 200 tr -> Lợi ích ròng $= (600 + 400) - 200 = 800$ tr -> $\text{ROI} = \frac{800}{800} \times 100\% = \mathbf{100\%}$.
+    - **Tính NPV:** Vốn 1.000 tr, $r = 10\%$.
+        - Dự án A thu 600 tr/năm trong 2 năm -> $\text{NPV(A)} = -1.000 + \frac{600}{1,1} + \frac{600}{1,21} = \mathbf{+41,4\text{ tr}}$.
+        - Dự án B năm 1 thu 0, năm 2 thu 1.300 tr -> $\text{NPV(B)} = -1.000 + \frac{1.300}{1,21} = \mathbf{+74,4\text{ tr}}$ -> Chọn B.
+
+### 4. KPI và IT Balanced Scorecard (IT BSC)
+- **KPI:** Chỉ số đo lường hiệu quả vận hành từng hệ thống (ERP, CRM, BI) và phải gắn với chiến lược.
+- **IT Balanced Scorecard** (Van Grembergen & Van Bruggen) gồm 4 góc nhìn kết hợp tài chính & phi tài chính:
+    1. **Đóng góp của doanh nghiệp:** Giá trị kinh doanh, ROI.
+    2. **Định hướng người sử dụng:** Mức độ hài lòng, chất lượng dịch vụ CNTT.
+    3. **Hoàn thiện hoạt động vận hành:** Ổn định, an toàn, hiệu quả quy trình CNTT.
+    4. **Định hướng tương lai:** Đổi mới, phát triển nhân lực, thích ứng.TẠO LỢI THẾ CẠNH TRANH
+####CHƯƠNG IV: ĐẦU TƯ CÔNG NGHỆ THÔNG TIN TRONG TỔ CHỨC
+# I. Đánh giá và lựa chọn dự án đầu tư cho CNTT
+
+## 1. Khái niệm; Đặc điểm đầu tư CNTT
+
+### 1.1. Khái niệm và bản chất
+
+- **Khái niệm:** Đầu tư cho công nghệ thông tin (CNTT) là quá trình doanh nghiệp huy động và sử dụng các nguồn lực (tài chính, nhân lực, công nghệ, thời gian) để xây dựng, triển khai, duy trì hoặc nâng cấp các tài sản và năng lực CNTT nhằm phục vụ mục tiêu vận hành và chiến lược kinh doanh.
+- **Bản chất quản trị tổng thể:** Đầu tư CNTT không chỉ là mua sắm phần cứng hay bản quyền phần mềm đơn thuần, mà bao gồm hạ tầng kỹ thuật, phần mềm ứng dụng, dữ liệu, dịch vụ CNTT, nhân lực chuyên môn, đào tạo người dùng và quản trị thay đổi tổ chức. Giá trị kinh tế chỉ hình thành khi hệ thống được tích hợp vào quy trình và khai thác hiệu quả trong thực tế.
+- **Vai trò chiến lược:** Hỗ trợ hiện thực hóa mục tiêu chiến lược; nâng cao hiệu quả vận hành và chuẩn hóa quy trình; cung cấp thông tin hỗ trợ ra quyết định; tạo lợi thế cạnh tranh khó sao chép; thúc đẩy đổi mới mô hình kinh doanh và chuyển đổi số.
+
+### 1.2. Đặc điểm đầu tư CNTT và so sánh với đầu tư truyền thống
+
+- **Đặc điểm đặc thù của đầu tư CNTT:**
+    - *Phụ thuộc cao vào công nghệ:* Công nghệ thay đổi nhanh, dễ lỗi thời nên cần đánh giá khả năng mở rộng, tích hợp và thích ứng dài hạn.
+    - *Lợi ích khó đo lường trực tiếp:* Bên cạnh lợi ích tài chính còn có nhiều giá trị vô hình (chất lượng thông tin, phối hợp liên phòng ban, trải nghiệm khách hàng, khả năng thích ứng).
+    - *Phạm vi tác động rộng:* Ảnh hưởng đến quy trình nghiệp vụ, cơ cấu tổ chức, cơ chế phối hợp và phương thức làm việc của nhiều bộ phận.
+    - *Mức độ không chắc chắn cao:* Yêu cầu và bối cảnh công nghệ có thể biến động, đặc biệt ở các dự án đổi mới/chuyển đổi số, đòi hỏi theo dõi và điều chỉnh xuyên suốt vòng đời.
+    - *Phụ thuộc lớn vào khai thác sau triển khai:* Hiệu quả phụ thuộc vào mức độ chấp nhận của người dùng, chất lượng dữ liệu, quy trình và quản trị vận hành liên tục.
+
+| Tiêu chí | Đầu tư truyền thống | Đầu tư CNTT |
+| --- | --- | --- |
+| **Đối tượng đầu tư** | Tài sản vật chất (nhà xưởng, máy móc, phương tiện) | Tài sản số và năng lực thông tin (phần mềm, dữ liệu, hệ thống) |
+| **Cách thức tạo giá trị** | Khai thác trực tiếp tài sản | Ứng dụng công nghệ vào quy trình và hoạt động tổ chức |
+| **Khả năng đo lường giá trị** | Dễ quan sát và lượng hóa hơn | Thường khó đo lường trực tiếp; nhiều lợi ích vô hình |
+| **Mức độ thay đổi** | Tương đối ổn định | Thay đổi nhanh theo công nghệ và thị trường |
+| **Yếu tố quyết định thành công** | Chất lượng tài sản và khả năng vận hành | Công nghệ, con người, quy trình và khả năng khai thác |
+
+---
+
+## 2. Phân loại dự án CNTT
+
+Việc phân loại dự án CNTT giúp doanh nghiệp xác định mức độ ưu tiên, phân bổ nguồn lực và áp dụng cơ chế quản trị phù hợp theo từng nhóm:
+
+1. **Theo mục tiêu đầu tư:**
+    - *Duy trì vận hành:* Bảo đảm hệ thống hiện có hoạt động ổn định, an toàn, liên tục (nâng cấp thiết bị hết vòng đời, gia hạn dịch vụ, vá lỗi bảo mật).
+    - *Cải tiến hoạt động:* Tối ưu quy trình hiện tại, tăng năng suất, giảm chi phí, nâng cao chất lượng dịch vụ và phối hợp nội bộ.
+    - *Chuyển đổi kinh doanh:* Tạo thay đổi căn bản về mô hình hoạt động, mô hình kinh doanh hoặc cách thức tạo giá trị; tác động và rủi ro cao, gắn với quản trị chiến lược.
+2. **Theo phạm vi tác động:**
+    - *Dự án cấp bộ phận:* Phục vụ một đơn vị/phòng ban cụ thể; phạm vi hẹp, triển khai nhanh nhưng dễ phân mảnh dữ liệu nếu thiếu kiến trúc chung.
+    - *Dự án liên phòng ban:* Hỗ trợ quy trình đi qua nhiều đơn vị; yêu cầu thống nhất quy trình và phối hợp giữa các bên liên quan.
+    - *Dự án cấp doanh nghiệp:* Ảnh hưởng toàn tổ chức và các hoạt động cốt lõi (như ERP, nền tảng dữ liệu chung); vốn lớn, thời gian dài, đòi hỏi quản trị thay đổi mạnh.
+    - *Dự án cấp hệ sinh thái:* Mở rộng kết nối và chia sẻ dữ liệu với khách hàng, đối tác, nhà cung cấp bên ngoài tổ chức.
+3. **Theo lĩnh vực ứng dụng:**
+    - *Hạ tầng CNTT:* Máy chủ, thiết bị lưu trữ, mạng, trung tâm dữ liệu, điện toán đám mây — tạo nền móng kỹ thuật (giá trị thường mang tính nền tảng/gián tiếp).
+    - *Hệ thống ứng dụng nghiệp vụ:* Phần mềm hỗ trợ trực tiếp các chức năng bán hàng, kho vận, tài chính, nhân sự, khách hàng (như ERP, CRM, SCM).
+    - *Quản trị dữ liệu & phân tích:* Kho dữ liệu, quản trị chất lượng dữ liệu, BI, phân tích nâng cao/AI/học máy nhằm biến dữ liệu thành thông tin ra quyết định.
+    - *An toàn thông tin & quản trị rủi ro CNTT:* Bảo mật, kiểm soát truy cập, sao lưu/phục hồi, giám sát và ứng phó sự cố nhằm bảo vệ tài sản thông tin và tính liên tục kinh doanh.
+4. **Theo mức độ đổi mới công nghệ:**
+    - *Duy trì công nghệ:* Giữ nguyên nền tảng hiện tại, sửa lỗi, cập nhật nhỏ, duy trì tính ổn định và tuân thủ.
+    - *Cải tiến công nghệ:* Nâng cấp tính năng, tích hợp hoặc tối ưu hiệu suất trên nền tảng sẵn có.
+    - *Đổi mới và chuyển đổi công nghệ:* Ứng dụng công nghệ mới (AI, nền tảng số, dữ liệu lớn...) để tạo năng lực hoặc phương thức vận hành mới.
+5. **Theo mô hình triển khai:**
+    - *Tại chỗ (On-premise):* Doanh nghiệp sở hữu và vận hành trên hạ tầng riêng; kiểm soát cao, phù hợp yêu cầu bảo mật/tuân thủ chặt nhưng chi phí đầu tư ban đầu và vận hành tự quản lý lớn.
+    - *Đám mây (Cloud):* Sử dụng tài nguyên/dịch vụ qua điện toán đám mây; linh hoạt, mở rộng nhanh, giảm vốn đầu tư ban đầu nhưng cần quản trị chi phí thuê, bảo mật và phụ thuộc nhà cung cấp.
+    - *Kết hợp (Hybrid):* Kết hợp On-premise và Cloud để cân bằng giữa kiểm soát/bảo mật và khả năng mở rộng linh hoạt.
+
+---
+
+## 3. Lợi ích, Chi phí, Giá trị chiến lược, Rủi ro & Ưu tiên dự án
+
+### 3.1. Xác định lợi ích và chi phí đầu tư
+
+- **Các nhóm lợi ích từ đầu tư CNTT:**
+    - *Lợi ích tài chính:* Thể hiện qua tăng doanh thu, giảm chi phí vận hành hoặc tối ưu sử dụng vốn; có thể xuất hiện trễ sau khi hệ thống vận hành ổn định.
+    - *Lợi ích vận hành:* Chuẩn hóa quy trình, giảm thao tác thủ công và trùng lặp dữ liệu, rút ngắn thời gian xử lý, tăng kiểm soát và phối hợp liên phòng ban.
+    - *Lợi ích chiến lược:* Hình thành năng lực dài hạn, nâng cao khả năng thích ứng, tạo khác biệt cạnh tranh, phát triển mô hình kinh doanh số hoặc hệ sinh thái.
+    - *Lợi ích hữu hình vs. vô hình:* *Lợi ích hữu hình* đo lường được trực tiếp bằng chỉ số định lượng (chi phí, thời gian, tỷ lệ lỗi, doanh thu); *lợi ích vô hình* khó đo lường tài chính trực tiếp (chất lượng thông tin, mức độ hài lòng, sự phối hợp, uy tín, năng lực thích ứng) nhưng giữ vai trò quan trọng trong các dự án dài hạn.
+- **Các loại chi phí đầu tư CNTT (theo chi phí vòng đời):**
+    - *Chi phí đầu tư ban đầu:* Mua sắm/phát triển phần mềm, phần cứng, hạ tầng, tư vấn, triển khai, tích hợp, chuyển đổi dữ liệu, cấu hình và đào tạo ban đầu.
+    - *Chi phí vận hành:* Chi phí duy trì liên tục sau triển khai như bảo trì, nâng cấp, phí dịch vụ cloud/hạ tầng, lưu trữ, hỗ trợ kỹ thuật và an toàn thông tin.
+    - *Chi phí thay đổi tổ chức:* Chi phí đào tạo, truyền thông nội bộ, tái cấu trúc quy trình và thích nghi của nhân sự/tổ chức; thường khó nhận diện nhưng quyết định mức độ khai thác thực tế.
+- **Xác định và lượng hóa lợi ích:**
+    - Thực hiện qua 3 bước: (1) xác định nguồn lợi ích gắn với mục tiêu kinh doanh cùng các bên liên quan; (2) xây dựng chỉ số đo lường trước – sau triển khai; (3) lượng hóa kết hợp định lượng (**CBA**, **ROI**, **TCO**, **TVO**) và định tính (phù hợp chiến lược, năng lực tổ chức).
+- **Mối quan hệ giữa chi phí và giá trị nhận được:**
+    - Chi phí tập trung ở giai đoạn đầu trong khi giá trị thường phát sinh muộn hơn khi vận hành.
+    - Giá trị phụ thuộc mạnh vào khả năng khai thác, chất lượng dữ liệu, quy trình và con người.
+    - Cần cân bằng giữa hiệu quả ngắn hạn và giá trị dài hạn; lựa chọn tối ưu là phương án tạo ra giá trị phù hợp nhất với mục tiêu doanh nghiệp, không nhất thiết là chi phí thấp nhất.
+
+### 3.2. Giá trị chiến lược, Đánh giá rủi ro & Lựa chọn ưu tiên dự án
+
+- **Giá trị chiến lược:** Đánh giá mức độ dự án đóng góp vào mục tiêu chiến lược dài hạn, xây dựng năng lực cốt lõi và tạo nền tảng cho chuyển đổi số.
+- **Đánh giá rủi ro:** Nhận diện và phân tích các yếu tố rủi ro (kỹ thuật, con người, tổ chức, quy trình, môi trường/nhà cung cấp) có thể gây chậm tiến độ, đội vốn hoặc không đạt giá trị kỳ vọng.
+- **Lựa chọn và ưu tiên dự án:** Sử dụng **Mô hình chấm điểm theo tiêu chí có trọng số** (phổ biến nhất) để đánh giá và xếp hạng các dự án một cách có cấu trúc, khách quan theo mức độ ưu tiên của từng tiêu chí.
+
+# II. Vòng đời đầu tư CNTT (07 giai đoạn)
+
+> **Tóm tắt nhanh:** Nghĩ nhu cầu → Lập kế hoạch → Xin duyệt → Làm & nghiệm thu → Vận hành sinh lời → Soát lại kết quả → Nâng cấp hoặc cho nghỉ hưu.
+> 
+1. **Xác định nhu cầu đầu tư**
+    - Nhận diện vấn đề (quy trình thủ công, dữ liệu rời rạc, báo cáo chậm) hoặc cơ hội (bán hàng đa kênh, ứng dụng AI/dữ liệu).
+    - Phân tích nhu cầu thực tế và chốt **mục tiêu + phạm vi** (bước này mông lung dễ làm phình chi phí và trễ hạn về sau).
+2. **Lập dự án đầu tư**
+    - Biến ý tưởng thành hồ sơ luận chứng (*Business Case*): mục tiêu kinh doanh, phạm vi, phương án công nghệ, nhân sự – ngân sách, tiến độ, chi phí – lợi ích và rủi ro.
+    - Đóng vai trò là cơ sở để cấp trên xem xét quyết định.
+3. **Thẩm định và phê duyệt dự án**
+    - Đánh giá khách quan về: **tính cần thiết**, **tính khả thi kỹ thuật**, **hiệu quả**, **mức độ rủi ro** và **năng lực tổ chức**.
+    - 3 kết quả có thể xảy ra: **Phê duyệt** / **Yêu cầu sửa, bổ sung** / **Từ chối**.
+4. **Triển khai đầu tư**
+    - Thực thi thực tế: mua sắm/phát triển, cài đặt, tích hợp, chuyển đổi dữ liệu, kiểm thử, đào tạo người dùng, quản lý thay đổi.
+    - Kiểm soát bộ ba *tiến độ – chi phí – chất lượng* và **nghiệm thu** bàn giao.
+5. **Vận hành và khai thác**
+    - Là **giai đoạn dài nhất** và là nơi **giá trị thực sự được tạo ra**.
+    - Bảo trì, đảm bảo bảo mật, hỗ trợ người dùng, theo dõi hiệu suất/mức độ sử dụng thực tế và cải tiến liên tục.
+6. **Đánh giá sau đầu tư**
+    - Đối chiếu **thực tế vận hành vs. kỳ vọng ban đầu** (tài chính, vận hành, chiến lược), tìm nguyên nhân sai lệch và rút bài học kinh nghiệm.
+    - *Phân biệt:* **Nghiệm thu** kiểm tra hệ thống có làm đúng kỹ thuật/hợp đồng không; **Đánh giá sau đầu tư** kiểm tra hệ thống chạy thực tế có tạo ra giá trị kinh doanh không.
+7. **Nâng cấp hoặc kết thúc**
+    - Tùy tình trạng hệ thống, chi phí duy trì, bảo mật và chiến lược: chọn **tiếp tục khai thác**, **nâng cấp/mở rộng**, **thay thế**, hoặc **loại bỏ/khai tử** (sao lưu/chuyển đổi dữ liệu, thu hồi quyền, xóa dữ liệu an toàn).
+    - Điểm kết thúc chu kỳ này đồng thời mở ra chu kỳ đầu tư mới.
+
+# III. Quản trị danh mục đầu tư CNTT (IT Portfolio Management)
+## 1. Phân biệt Quản lý dự án vs. Quản trị danh mục đầu tư
+Quản lý dự án (Project Management):
+Câu hỏi cốt lõi: Làm thế nào để hoàn thành tốt một dự án cụ thể?
+Trọng tâm: Đúng phạm vi, tiến độ, ngân sách, chất lượng.
+Bản chất: Làm đúng dự án (Doing projects right).
+Quản trị danh mục đầu tư (IT Portfolio Management):
+Câu hỏi cốt lõi: Nên đầu tư vào những dự án nào và chia nguồn lực ra sao?
+Trọng tâm: Tối đa hóa giá trị toàn cục & gắn kết chiến lược.
+Bản chất: Lựa chọn đúng dự án (Doing the right projects).
+## 2. Ưu tiên đầu tư (4.3.2)
+- **Tiêu chí đánh giá:** Mức độ phù hợp chiến lược, giá trị kinh doanh, mức độ cấp thiết, khả năng thực hiện, mức độ rủi ro.
+- **Phương pháp ưu tiên:**
+    - **Mô hình chấm điểm có trọng số:** Gán trọng số cho từng tiêu chí (tổng 100%), chấm điểm dự án và tính tổng $\sum (\text{Điểm} \times \text{Trọng số})$ để xếp hạng.
+    - **Ma trận trực quan:** Đặt các dự án lên lưới (ví dụ *Giá trị – Rủi ro*) để phân loại nhanh.
+- **Lưu ý phụ thuộc:** Phải xét mối quan hệ giữa các dự án (dự án tiền đề bắt buộc, dự án dùng chung hạ tầng).
+
+## 3. Cân bằng danh mục đầu tư (4.3.3)
+
+### A. Cân bằng theo mục tiêu (3 nhóm)
+
+- **Duy trì hoạt động (*"Giữ đèn sáng"*):** Bảo trì, gia hạn bản quyền, vá bảo mật, thay thiết bị hết vòng đời → ít tạo giá trị mới nhưng **bắt buộc** để hệ thống không gián đoạn.
+- **Cải tiến hoạt động:** Tối ưu quy trình, tự động hóa, tăng năng suất, giảm chi phí → hiệu quả thấy rõ và tương đối nhanh.
+- **Chuyển đổi, đổi mới:** Nền tảng số mới, AI, dữ liệu lớn, mô hình kinh doanh mới → rủi ro và thời gian dài hơn nhưng tạo lợi thế cạnh tranh dài hạn.
+
+### B. Cân bằng theo Ma trận Giá trị – Rủi ro
+Giá trị CAO – Rủi ro THẤP: NGÔI SAO — Ưu tiên đầu tư (Ưu tiên có kiểm soát)
+Giá trị CAO – Rủi ro CAO: ĐÁNH CƯỢC — Cân nhắc kỹ, có biện pháp giảm rủi ro (Đổi mới / thử nghiệm)
+Giá trị THẤP – Rủi ro THẤP: THƯỜNG QUY — Thực hiện chọn lọc (Duy trì / tối ưu)
+Giá trị THẤP – Rủi ro CAO: TRÁNH — Loại bỏ hoặc hoãn (Cân nhắc / loại bỏ)
+> *Ghi chú thêm:* Ngoài mục tiêu và Giá trị – Rủi ro, doanh nghiệp còn cân bằng giữa **ngắn hạn – dài hạn** và giữa **các lĩnh vực đầu tư** (hạ tầng, ứng dụng, dữ liệu, bảo mật, con người).
+## 4. Theo dõi hiệu quả & điều chỉnh danh mục (4.3.4)
+- **3 nhóm chỉ số theo dõi:**
+    1. **Thực hiện dự án:** Tiến độ, phạm vi, chất lượng, ngân sách.
+    2. **Hiệu quả vận hành:** Cải thiện quy trình, năng suất, chất lượng dịch vụ, mức độ người dùng thực sự khai thác.
+    3. **Giá trị kinh doanh:** Đóng góp vào mục tiêu chiến lược, năng lực cạnh tranh, quản trị, chuyển đổi số.
+- **Điều chỉnh danh mục:** Khi chiến lược, thị trường hoặc tiến độ thay đổi, tái phân bổ ngân sách và nhân lực từ dự án kém hiệu quả/lệch chiến lược sang dự án ưu tiên cao hơn.
+
+# IV. Lập và quản lý ngân sách đầu tư CNTT
+## 4.4.1. CapEx vs. OpEx
+| Tiêu chí | CapEx (Chi phí đầu tư vốn) | OpEx (Chi phí vận hành) |
+| --- | --- | --- |
+| **Bản chất** | Chi mua sắm/nâng cấp tài sản dùng nhiều năm (**Sở hữu tài sản**) | Chi phát sinh thường xuyên để duy trì hệ thống (**Thuê dịch vụ**) |
+| **Ví dụ CNTT** | Mua máy chủ, thiết bị, bản quyền vĩnh viễn, xây trung tâm dữ liệu, ERP cài tại chỗ (*on-premise*) | Thuê đám mây (*IaaS / PaaS / SaaS*), trả theo mức sử dụng, bảo trì, điện nước, lương vận hành |
+| **Đặc điểm tài chính** | Vốn ban đầu lớn, phân bổ qua **khấu hao** nhiều năm | Ít vốn ban đầu, chi phí đều hằng kỳ (tháng/năm) |
+| **Ưu điểm** | Chủ động kiểm soát, sở hữu tài sản, tùy chỉnh sâu | Linh hoạt, dễ mở rộng/thu hẹp, giảm áp lực vốn đầu, ít lo lạc hậu công nghệ |
+| **Hạn chế** | Vốn lớn, kém linh hoạt, rủi ro công nghệ lạc hậu | Chi phí có thể leo thang nếu dùng lâu/không kiểm soát, phụ thuộc nhà cung cấp (*vendor lock-in*) |
+- **Xu hướng hiện nay:** Nhờ điện toán đám mây (*Cloud*), doanh nghiệp chuyển dịch mạnh từ CapEx sang OpEx (hoặc kết hợp cả hai — *Hybrid*).
+- **Ví dụ tính TCO kết hợp CapEx/OpEx (mốc 4 năm):**
+    - **Phương án X (Mua / CapEx):** $400\text{ triệu} + 80\text{ triệu} \times 4\text{ năm} = 720\text{ triệu}$.
+    - **Phương án Y (Thuê Cloud / OpEx):** $0 + 180\text{ triệu} \times 4\text{ năm} = 720\text{ triệu}$.
+    - **Kết luận:** Dùng **trên 4 năm** $\rightarrow$ X rẻ hơn; dùng **dưới 4 năm** hoặc nhu cầu biến động $\rightarrow$ Y linh hoạt hơn.
+## 4.4.2 – 4.4.3. Lập ngân sách và Kiểm soát chi phí
+
+- **Lập ngân sách theo danh mục:** Xác định tổng ngân sách CNTT rồi phân bổ theo mức ưu tiên giữa **3 nhóm**: *Duy trì – Cải tiến – Chuyển đổi*.
+- **Kiểm soát chi phí:**
+    1. Theo dõi **sai lệch ngân sách** (thực chi vs. dự toán) thường xuyên.
+    2. Kiểm soát theo **TCO (Tổng chi phí sở hữu)** toàn vòng đời, không chỉ nhìn giá mua ban đầu.
+    3. Kiểm soát chi phí phát sinh thông qua **quy trình quản lý thay đổi** (*Change Management*) và **ngân sách dự phòng**.
+
+## 4.4.4 – 4.4.5. FinOps và Tối ưu hóa chi phí
+> **Hình dung nhanh:** Dùng Cloud (OpEx) giống như xài điện trả theo công tơ — không ai canh tắt đèn là cuối tháng hóa đơn tăng vọt. **FinOps** là việc 3 người (**IT – Kế toán – Kinh doanh**) cùng ngồi xem đồng hồ điện hằng ngày để tắt bớt bóng đèn thừa (*Rightsizing*) và gộp các phần mềm giống nhau lại cho đỡ tốn tiền thuê.
+### 1. FinOps (*Cloud Financial Operations* – Vận hành tài chính đám mây)
+- **Khái niệm:** Phương pháp quản trị tài chính cho môi trường Cloud, kết hợp **Tài chính – CNTT – Kinh doanh** nhằm tối ưu sử dụng tài nguyên và kiểm soát chi phí liên tục dựa trên dữ liệu thực tế.
+- **Đặc điểm cốt lõi:**
+    - Trách nhiệm quản lý chi phí được chia sẻ giữa **3 bên**:
+        - **CNTT:** Tối ưu kỹ thuật, chỉnh cấu hình, tắt/thu nhỏ tài nguyên dư thừa.
+        - **Tài chính:** Theo dõi ngân sách, cam kết chi phí, báo cáo tài chính.
+        - **Kinh doanh:** Đánh giá giá trị kinh doanh mà hệ thống/tính năng mang lại.
+    - **Mục tiêu:** Không chỉ là cắt giảm chi phí, mà là đạt **giá trị kinh doanh cao nhất trên mỗi đồng chi cho Cloud**.
+- **Chu trình FinOps (3 hoạt động liên tục):**
+    1. **Cung cấp thông tin về chi phí** *(nhìn rõ đang tốn tiền vào đâu)*
+    2. -> **Tối ưu hóa việc sử dụng tài nguyên** *(cắt lãng phí, chọn gói phù hợp)*
+    3. -> **Vận hành có kiểm soát** *(đặt quy tắc, hạn mức, cảnh báo tự động)*
+### 2. Tối ưu hóa chi phí (4.4.5)
+- **Bản chất:** **Không đồng nghĩa với cắt giảm ngân sách**, mà là tìm điểm cân bằng giữa **Chi phí – Hiệu quả – Chất lượng dịch vụ**.
+- **2 biện pháp chính:**
+    - **Rightsizing:** Điều chỉnh kích thước/cấu hình tài nguyên cho vừa vặn với nhu cầu thực tế, tránh thuê gói quá lớn gây dư thừa.
+    - **Tái cấu trúc danh mục dịch vụ CNTT:** Hợp nhất các hệ thống/công cụ trùng lặp chức năng để giảm chi phí bản quyền và bảo trì.
+######### CHƯƠNG V: TỔ CHỨC VÀ TRIỂN KHAI CHỨC NĂNG QUẢN TRỊ NGUỒN LỰC THÔNG TIN
+# I. 5.1. Xu thế tổ chức hệ thống tin học (5 xu hướng)
+
+## 1. Ba mô hình tổ chức CNTT: Tập trung – Phân tán – Lai ghép
+
+- **a. Mô hình CNTT Tập trung (Centralized):**
+    - **Cách tổ chức:** Toàn bộ quản lý, vận hành, phát triển hệ thống, ngân sách và nhân sự CNTT do một bộ phận CNTT thống nhất ở cấp doanh nghiệp (đầu mối là CIO) thực hiện; các đơn vị nghiệp vụ là người sử dụng dịch vụ.
+    - **Ưu điểm:** Nhất quán kiến trúc & tiêu chuẩn, kiểm soát và bảo mật tốt, tối ưu chi phí (tránh trùng lặp).
+    - **Hạn chế:** Kém linh hoạt, phản ứng chậm với nhu cầu đặc thù từng đơn vị, đòi hỏi đầu tư ban đầu lớn, dễ tập trung rủi ro.
+    - **Điều kiện áp dụng:** Tổ chức quy mô vừa, quy trình chuẩn hóa cao, yêu cầu bảo mật/tuân thủ gắt (ngân hàng, cơ quan nhà nước).
+- **b. Mô hình CNTT Phân tán (Decentralized):**
+    - **Cách tổ chức:** Quyền quản lý, vận hành một phần hạ tầng, ứng dụng, dữ liệu, nhân sự kỹ thuật được phân chia cho các đơn vị thành viên/chi nhánh. Hiện nay thường dùng **phân quyền có kiểm soát** (trung tâm ban hành chuẩn chung, đơn vị chủ động triển khai trong khung đó).
+    - **Ưu điểm:** Linh hoạt cao, đáp ứng nhanh nhu cầu đặc thù địa phương/đơn vị, giảm tải cho CNTT trung tâm.
+    - **Hạn chế:** Khó thống nhất kiến trúc, dễ đầu tư trùng lặp, dữ liệu phân mảnh, khó kiểm soát tuân thủ.
+    - **Điều kiện áp dụng:** Tập đoàn đa ngành, nhiều chi nhánh phân tán địa lý có đặc thù nghiệp vụ khác nhau.
+- **c. Mô hình CNTT Lai ghép (Hybrid IT):**
+    - **Cách tổ chức:** Kết hợp nhiều môi trường công nghệ (trung tâm dữ liệu nội bộ *on-premises* + Public/Private Cloud + Edge + thuê ngoài) dưới một khung quản trị thống nhất.
+    - **Nguyên tắc phân bổ:** Hệ thống cốt lõi, dữ liệu mật/tuân thủ nghiêm ngặt hoặc tải ổn định giữ ở hạ tầng nội bộ; ứng dụng biến động tải nhanh, cần mở rộng (TMĐT, cổng thông tin, phân tích dữ liệu, AI, kiểm thử) đưa lên Cloud.
+    - **Ưu điểm:** Cân bằng giữa kiểm soát và linh hoạt, tối ưu chi phí, tăng khả năng dự phòng & đổi mới.
+    - **Thách thức:** Khó quản lý tích hợp, kiểm soát chi phí và an toàn dữ liệu trên nhiều môi trường.
+
+- ***Tập trung:** Cả nhà dùng 1 bếp chung (tiết kiệm, đồng bộ nhưng muốn ăn món riêng phải chờ).*
+- ***Phân tán:** Mỗi phòng tự sắm bếp riêng (nấu nhanh theo ý nhưng tốn tiền mua trùng 5 cái nồi cơm).*
+- ***Lai ghép:** Món bí truyền quan trọng nấu ở bếp chính (nội bộ), tiệc đông đột xuất đặt ngoài/thuê bếp đám mây (Cloud).*
+
+## 2. Thuê ngoài dịch vụ CNTT — IT Outsourcing
+
+- **a. Khái niệm và bản chất cốt lõi:**
+    - Là việc chuyển giao một phần hoặc toàn bộ hoạt động CNTT cho bên ngoài thực hiện theo hợp đồng.
+    - **Bản chất:** Chuyển giao **việc thực hiện**, **KHÔNG** chuyển giao **trách nhiệm quản trị và trách nhiệm pháp lý** (doanh nghiệp vẫn giữ chiến lược, kiến trúc, dữ liệu và chịu trách nhiệm với khách hàng/pháp luật).
+- **b. Phân loại thuê ngoài:**
+    - **Theo phạm vi:** Từng phần *(phát triển phần mềm, bảo trì, hỗ trợ...)* vs. Toàn diện.
+    - **Theo địa điểm:** **Onshore** *(trong nước — thuận lợi giao tiếp, pháp lý)*, **Nearshore** *(nước lân cận — gần múi giờ)*, **Offshore** *(nước ở xa — lợi thế chi phí/nhân lực)*.
+    - **Outsourcing truyền thống vs. Managed Services:**
+        - *Outsourcing truyền thống:* Giao theo từng dự án/hạng mục cụ thể, thanh toán theo dự án hoặc sản phẩm bàn giao.
+        - *Managed Services:* Nhà cung cấp quản lý, vận hành, giám sát liên tục **24/7** trong suốt vòng đời theo cam kết **SLA**, thanh toán định kỳ (tháng/năm).
+- **c. Lợi ích, rủi ro và nguyên tắc:**
+    - **Lợi ích:** Tối ưu chi phí, tiếp cận chuyên gia & công nghệ mới, tăng tính linh hoạt, tập trung vào kinh doanh cốt lõi.
+    - **Rủi ro chính:** Phụ thuộc nhà cung cấp (*vendor lock-in*), mất an toàn thông tin/rò rỉ dữ liệu, chất lượng dịch vụ không đạt cam kết (vi phạm SLA).
+    - **Nguyên tắc:** Thuê ngoài các hoạt động **vận hành thường quy**; giữ lại **năng lực cốt lõi** *(kiến trúc hệ thống, quản trị dữ liệu, an toàn thông tin cấp cao)*.
+
+## 3. Xu hướng Cloud-first và XaaS (5.1.5)
+
+- **a. Khái niệm:**
+    - **Cloud-first:** Chiến lược ưu tiên xem xét giải pháp điện toán đám mây trước khi đầu tư hạ tầng truyền thống; chỉ triển khai nội bộ khi Cloud không đáp ứng được bảo mật, hiệu năng hoặc pháp lý *(định hướng dịch vụ thay cho định hướng hạ tầng)*.
+    - **XaaS (*Everything / Anything-as-a-Service*):** Cung cấp mọi tài nguyên CNTT dưới dạng dịch vụ qua mạng (**IaaS**, **PaaS**, **SaaS**...), trả phí theo mức sử dụng.
+- **b. 3 tác động lớn đến tổ chức và vận hành CNTT:**
+    - Bộ phận CNTT chuyển vai trò từ **vận hành hạ tầng** sang **quản trị dịch vụ, quản trị nhà cung cấp và kiến trúc tổng thể**.
+    - Chi phí CNTT dịch chuyển từ **CapEx** *(đầu tư vốn)* sang **OpEx** *(chi phí vận hành)*.
+    - Gia tăng yêu cầu về **tích hợp hệ thống** và **quản trị dữ liệu** giữa nhiều nhà cung cấp dịch vụ.
+
+---
+
+# II. Xu thế triển khai chức năng thông tin (5 xu hướng)
+
+## 1. Tự động hóa các chức năng quản trị thông tin (5.2.1)
+
+- **a. Nội dung chính:**
+    - Ứng dụng CNTT để tự động thu thập, xử lý (ETL/ELT), lưu trữ và cung cấp thông tin theo quy tắc định sẵn.
+    - **Robot phần mềm (RPA):** Tự động mô phỏng thao tác lặp lại của con người trên giao diện phần mềm; khi kết hợp AI tạo thành **tự động hóa thông minh (*Intelligent RPA*)**.
+- **b. Lợi ích và lưu ý:**
+    - Giảm thao tác thủ công, giảm sai sót, tăng tốc độ và tính nhất quán.
+    - **Lưu ý:** Chỉ hiệu quả với quy trình ổn định; nếu quy trình lộn xộn hoặc dữ liệu đầu vào sai thì tự động hóa chỉ làm **sai nhanh hơn**.
+
+## 2. Tích hợp và chia sẻ thông tin giữa các hệ thống (5.2.2)
+
+- **a. Mục tiêu:**
+    - Kết nối các hệ thống rời rạc (ERP, CRM, kế toán...) để xóa bỏ **"ốc đảo thông tin"**, giúp dữ liệu **tạo lập một lần nhưng dùng chung đồng bộ** nhiều nơi và hỗ trợ quy trình liên phòng ban.
+- **b. 4 mức độ tích hợp (từ thấp đến cao):**
+    - Tích hợp **dữ liệu** $\rightarrow$ Tích hợp **ứng dụng** $\rightarrow$ Tích hợp **quy trình nghiệp vụ** $\rightarrow$ Tích hợp ở **cấp kiến trúc doanh nghiệp**.
+- **c. Công nghệ tích hợp và thách thức:**
+    - **Công nghệ:** **API**, **Middleware**, **ESB** *(Enterprise Service Bus)* và các nền tảng hiện đại như **iPaaS**.
+    - **Thách thức:** Khác biệt nền tảng công nghệ cũ – mới, lan truyền lỗi nếu dữ liệu nguồn không chuẩn, mở rộng bề mặt rủi ro an toàn thông tin.
+
+## 3. Khai thác dữ liệu phục vụ ra quyết định (5.2.3)
+
+- **a. Vai trò và quy trình:**
+    - Dữ liệu là **nguồn lực chiến lược** (dùng nhiều lần không bị hao mòn), chỉ tạo ra giá trị khi được phân tích và chuyển hóa thành quyết định cụ thể.
+    - **Quy trình:** Xác định mục tiêu quản trị $\rightarrow$ Thu thập & làm sạch dữ liệu $\rightarrow$ Phân tích $\rightarrow$ Diễn giải & ra quyết định $\rightarrow$ Đánh giá & cải tiến liên tục.
+- **b. Business Intelligence (BI) và phân biệt Dashboard:**
+    - **Dashboard chiến lược:** Phục vụ ban lãnh đạo, theo dõi mục tiêu dài hạn *(doanh thu, lợi nhuận, tăng trưởng thị phần, mức độ hài lòng khách hàng)*.
+    - **Dashboard quản lý tác nghiệp:** Phục vụ vận hành hằng ngày *(tình trạng đơn hàng, tồn kho, tiến độ sản xuất, hiệu suất nguồn lực)*.
+
+## 4. Ứng dụng AI hỗ trợ quản trị và khai thác thông tin (5.2.4)
+
+- **a. Vai trò của AI và AI tạo sinh (Generative AI):**
+    - AI hỗ trợ phân tích dữ liệu lớn, nhận diện mẫu, phân tích dự báo, phân tích đề xuất, cảnh báo bất thường; **Generative AI** hỗ trợ tóm tắt, tạo nội dung, báo cáo và truy vấn bằng ngôn ngữ tự nhiên.
+- **b. Nguyên tắc cốt lõi (*Human-in-the-loop*):**
+    - AI hỗ trợ phân tích & đề xuất — Con người đánh giá, kiểm chứng và chịu trách nhiệm quyết định cuối cùng.
+- **c. Vấn đề cần quản trị khi dùng AI:**
+    - Chất lượng dữ liệu đầu vào, tính minh bạch/khả năng giải thích của mô hình, rủi ro thiên lệch (*bias*) & đạo đức, an toàn thông tin và bảo vệ bí quyết/dữ liệu nội bộ.
+
+## 5. Kiến trúc phân tán trong xử lý và cung cấp thông tin (5.2.5)
+
+- **a. Khái niệm và Microservices:**
+    - Phân bổ việc xử lý, lưu trữ và cung cấp dịch vụ trên nhiều máy chủ/môi trường nhưng vẫn phối hợp thống nhất nhằm tăng hiệu năng, khả năng mở rộng và tính sẵn sàng.
+    - **Microservices:** Chia ứng dụng thành các dịch vụ nhỏ độc lập, giao tiếp qua API, giúp nâng cấp hoặc sửa lỗi từng phần mà không làm dừng toàn bộ hệ thống.
+- **b. Cloud Computing vs. Edge Computing (Điện toán biên):**
+    - **Cloud Computing:** Xử lý và lưu trữ tập trung tại trung tâm dữ liệu đám mây, mở rộng linh hoạt.
+    - **Edge Computing:** Đưa năng lực xử lý đến gần nơi dữ liệu được tạo ra *(cảm biến IoT, dây chuyền nhà máy)*
+
+# III. 5.3. Cấu trúc tổ chức và Quản trị CNTT
+
+## 1. Các mô hình tổ chức nhân sự CNTT (5.3.1)
+
+- **a. Mô hình theo chức năng:**
+    - Chia đội ngũ CNTT theo từng mảng chuyên môn kỹ thuật *(mạng, máy chủ, phần mềm, cơ sở dữ liệu, bảo mật...)*.
+    - **Ưu / Nhược:** Chuyên môn hóa sâu, dễ áp dụng tiêu chuẩn kỹ thuật nhưng phối hợp liên nhóm trong dự án đa mảng đôi khi thiếu linh hoạt.
+- **b. Mô hình theo đơn vị kinh doanh:**
+    - Bố trí nhân sự CNTT trực tiếp tại các phòng ban nghiệp vụ *(kinh doanh, tài chính, sản xuất...)* để bám sát nhu cầu thực tế.
+    - **Lưu ý:** Cần cơ chế quản trị tập trung về kiến trúc, tiêu chuẩn, dữ liệu và an toàn thông tin để tránh phân mảnh, trùng lặp.
+- **c. Mô hình dịch vụ dùng chung (*Shared Services*):**
+    - Tập trung các dịch vụ CNTT phổ biến về một đơn vị chuyên trách để cung cấp chuẩn hóa cho nhiều phòng ban hoặc công ty thành viên *(phổ biến ở tập đoàn, dễ áp dụng ITIL/SLA)*.
+- **d. Mô hình theo sản phẩm và nền tảng (*Product Team* & *Platform Team*):**
+    - ***Product Team* (Đội sản phẩm):** Nhóm liên chức năng chịu trách nhiệm xuyên suốt một sản phẩm số từ phân tích, phát triển, vận hành đến cải tiến.
+    - ***Platform Team* (Đội nền tảng):** Xây dựng và vận hành các nền tảng công nghệ dùng chung *(Cloud, API, dữ liệu, DevOps, bảo mật)* phục vụ các *Product Team*.
+    - **Thuật ngữ liên quan:** ***Agile*** *(phát triển phần mềm linh hoạt)*, ***DevOps*** *(Development + Operations — phối hợp phát triển và vận hành)*, ***Microservices*** *(kiến trúc vi dịch vụ độc lập)*.
+
+## 2. Chức năng và nhiệm vụ của bộ phận CNTT (5.3.2)
+
+- **a. Quản lý hạ tầng CNTT:** Đảm bảo máy chủ, lưu trữ, mạng, thiết bị đầu cuối, trung tâm dữ liệu và đám mây luôn sẵn sàng.
+- **b. Quản lý ứng dụng doanh nghiệp:** Tổ chức, vận hành và phát triển các phần mềm nghiệp vụ:
+    - ***ERP* (*Enterprise Resource Planning*):** Hoạch định nguồn lực doanh nghiệp.
+    - ***CRM* (*Customer Relationship Management*):** Quản trị quan hệ khách hàng.
+    - ***SCM* (*Supply Chain Management*):** Quản trị chuỗi cung ứng.
+    - ***HRM* (*Human Resource Management*):** Quản trị nguồn nhân lực.
+    - ***BI* (*Business Intelligence*):** Hệ thống thông minh kinh doanh / hỗ trợ ra quyết định.
+- **c. Quản lý dữ liệu và thông tin:** Thu thập, lưu trữ, chuẩn hóa, chia sẻ và khai thác dữ liệu an toàn, nhất quán.
+- **d. Quản lý an toàn thông tin:** Bảo vệ tính bí mật, toàn vẹn, sẵn sàng của hệ thống và dữ liệu; phòng ngừa và ứng phó sự cố.
+- **e. Hỗ trợ người dùng và quản lý dịch vụ CNTT:** Tiếp nhận yêu cầu, xử lý sự cố và hướng dẫn sử dụng hiệu quả.
+- **f. Tham gia đổi mới sáng tạo và chuyển đổi số:** Đề xuất và ứng dụng công nghệ mới *(Cloud, Big Data, AI, tự động hóa...)* để tạo giá trị và lợi thế cạnh tranh.
+
+## 3. Phân biệt tam giác lãnh đạo: CIO – CTO – CDO (5.3.3)
+
+- **a. *CIO* (*Chief Information Officer* — Giám đốc Thông tin):**
+    - **Trọng tâm:** Chiến lược – Kinh doanh – Quản trị tổng thể nguồn lực CNTT.
+    - **Nhiệm vụ cốt lõi:** Liên kết CNTT với chiến lược kinh doanh; quản lý tổng thể hạ tầng, ứng dụng, ngân sách, danh mục dự án và bảo đảm các khoản đầu tư CNTT tạo ra giá trị thực tế.
+- **b. *CTO* (*Chief Technology Officer* — Giám đốc Công nghệ):**
+    - **Trọng tâm:** Công nghệ cốt lõi – Kiến trúc – Nghiên cứu & Phát triển (*R&D* — *Research and Development*).
+    - **Nhiệm vụ cốt lõi:** Định hướng chiến lược công nghệ, kiến trúc hệ thống, nền tảng kỹ thuật, đánh giá tính khả thi và thúc đẩy đổi mới công nghệ/sản phẩm số.
+- **c. *CDO* (*Chief Data Officer* — Giám đốc Dữ liệu):**
+    - **Trọng tâm:** Dữ liệu – Chất lượng – Khai thác giá trị (*BI*, *Big Data*, *AI*).
+    - **Nhiệm vụ cốt lõi:** Xây dựng chiến lược dữ liệu, thiết lập cơ chế quản trị dữ liệu, chuẩn chất lượng, quyền truy cập và thúc đẩy khai thác dữ liệu tạo giá trị kinh doanh.
+- **d. Cơ chế phối hợp & Hình dung nhanh:**
+    - *CIO* điều phối gắn kết kinh doanh – CNTT; *CTO* lo giải pháp/kiến trúc kỹ thuật; *CDO* lo chuẩn mực và khai thác dữ liệu.
+    - **Ví dụ dòng nước:** *CIO* quản lý cả công ty cấp nước phục vụ kinh doanh; *CTO* là kỹ sư trưởng chọn ống dẫn và máy bơm đời mới; *CDO* kiểm định và chế biến để nước sạch, tinh khiết và bán ra tiền.
+
+## 4. Phối hợp CNTT – Nghiệp vụ & Quản trị CNTT (5.3.4 – 5.3.5)
+
+- **a. Gắn kết Kinh doanh – CNTT (*Business-IT Alignment*):**
+    - Bảo đảm chiến lược và hoạt động CNTT luôn đồng bộ, hỗ trợ trực tiếp mục tiêu kinh doanh.
+    - Phối hợp xuyên suốt từ khảo sát yêu cầu nghiệp vụ, kiểm thử chấp nhận của người dùng (***UAT* — *User Acceptance Testing***) đến **quản lý thay đổi** quy trình và thói quen người sử dụng.
+- **b. Phân biệt *IT Governance* vs. *IT Management*:**
+    - ***IT Governance* (Quản trị CNTT):** Định hướng, chính sách, giám sát và trách nhiệm giải trình của Ban lãnh đạo $\rightarrow$ Trả lời **"CNTT cần đạt được điều gì?"**
+    - ***IT Management* (Quản lý CNTT):** Lập kế hoạch, tổ chức, vận hành và kiểm soát hằng ngày của bộ phận CNTT $\rightarrow$ Trả lời **"CNTT sẽ được thực hiện như thế nào?"**
+- **c. Hai khung quản trị & tiêu chuẩn quốc tế:**
+    - ***ISO/IEC 38500*:** Tiêu chuẩn quốc tế đưa ra các nguyên tắc định hướng cấp lãnh đạo *(đánh giá – chỉ đạo – giám sát)*, không đi sâu hướng dẫn vận hành chi tiết.
+    - ***COBIT* (*Control Objectives for Information and Related Technologies* — do *ISACA* phát triển):** Khung quản trị và quản lý CNTT toàn diện *(nguyên tắc, mục tiêu, quy trình, chỉ số, kiểm soát)*, nhấn mạnh cân bằng **lợi ích – rủi ro – tối ưu nguồn lực**. *(Thực tế thường dùng ISO/IEC 38500 định hướng + COBIT triển khai)*.
+
+---
+
+# IV. 5.4. Tổ chức các hoạt động thông tin (5 mảng hoạt động thực tế)
+
+## 1. Tổ chức quản lý hạ tầng và dịch vụ CNTT (5.4.1)
+
+- **a. Các hoạt động quản lý kỹ thuật & vận hành:**
+    - **Quản lý hạ tầng:** Theo dõi trọn vòng đời tài sản *(đầu tư, vận hành, bảo trì, nâng cấp, thanh lý)* và **quản lý cấu hình**.
+    - **Quản lý vận hành:** Giám sát liên tục, xử lý sự cố, tìm nguyên nhân gốc, sao lưu và cập nhật bản vá bảo mật định kỳ.
+    - **Quản lý năng lực & tính sẵn sàng:** Theo dõi mức dùng tài nguyên để tránh quá tải/lãng phí; thiết lập dự phòng, sao lưu, cân bằng tải và khôi phục sau sự cố.
+- **b. Quản lý dịch vụ theo chuẩn *ITIL* & Cải tiến:**
+    - ***ITIL* (*Information Technology Infrastructure Library* — Thư viện hạ tầng CNTT):** Bộ thông lệ chuẩn hóa các quy trình quản lý dịch vụ *(sự cố, yêu cầu dịch vụ, vấn đề, thay đổi, cấu hình, mức chất lượng dịch vụ)*.
+    - ***SLA* (*Service Level Agreement* — Thỏa thuận mức dịch vụ):** Cam kết cụ thể về chất lượng dịch vụ *(thời gian sẵn sàng, thời gian phản hồi và khắc phục sự cố)*.
+    - Đo lường cả chỉ số kỹ thuật lẫn mức hài lòng của người dùng để cải tiến liên tục.
+
+## 2. Tổ chức quản lý ứng dụng doanh nghiệp (5.4.2)
+
+- **a. Danh mục và vòng đời ứng dụng:**
+    - Quản lý danh mục ứng dụng *(chức năng, chủ sở hữu, mức độ quan trọng, TCO, khả năng tích hợp)* để phát hiện trùng lặp, lỗi thời.
+    - Quản lý trọn vòng đời từ xác định nhu cầu $\rightarrow$ phát triển/mua sắm $\rightarrow$ vận hành, bảo trì $\rightarrow$ nâng cấp/hiện đại hóa *(Cloud, Microservices, API)* $\rightarrow$ loại bỏ/thay thế có kế hoạch *(chuyển dữ liệu, hủy quyền, lưu trữ theo quy định)*.
+- **b. Chủ sở hữu ứng dụng (*Application Ownership*):**
+    - ***Business Owner* (Chủ sở hữu nghiệp vụ):** Đơn vị nghiệp vụ chịu trách nhiệm mục tiêu kinh doanh, phạm vi chức năng, phê duyệt thay đổi và đánh giá hiệu quả sử dụng.
+    - ***Technical Owner* (Chủ sở hữu kỹ thuật):** Bộ phận CNTT chịu trách nhiệm triển khai, vận hành, bảo trì, bảo mật và xử lý sự cố kỹ thuật.
+
+## 3. Tổ chức quản lý dữ liệu và thông tin - theo khung *DAMA-DMBOK* (5.4.3)
+- **a. Mô hình quản trị dữ liệu & Phân vai (*DAMA-DMBOK* - *Data Management Association – Data Management Body of Knowledge*):**
+    - **Phân vai:** Ban lãnh đạo định hướng chiến lược; *CDO* / bộ phận dữ liệu ban hành chính sách và tiêu chuẩn; CNTT cung cấp hạ tầng và công cụ; đơn vị nghiệp vụ chịu trách nhiệm tính chính xác, đầy đủ của dữ liệu phát sinh.
+    - **Vai trò chuyên trách:** ***Data Owner*** *(chủ sở hữu dữ liệu - quyết định chính sách, quyền truy cập)* và ***Data Steward*** *(người quản lý/giám sát dữ liệu - kiểm soát chất lượng dữ liệu hằng ngày)*.
+- **b. Quản lý chất lượng dữ liệu & Dữ liệu chủ (*MDM*):**
+    - **Chất lượng dữ liệu:** Duy trì tính chính xác, đầy đủ, nhất quán, kịp thời, hợp lệ và duy nhất xuyên suốt vòng đời.
+    - ***MDM* (*Master Data Management* - Quản lý dữ liệu chủ):** Xây dựng nguồn dữ liệu chuẩn duy nhất cho các đối tượng lõi dùng chung toàn doanh nghiệp *(khách hàng, sản phẩm, nhà cung cấp, nhân viên)*.
+- **c. Siêu dữ liệu (*Metadata*), Danh mục dữ liệu (*Data Catalog*) & Bảo vệ dữ liệu:**
+    - ***Metadata* (Siêu dữ liệu):** "Dữ liệu mô tả dữ liệu" *(tên, định nghĩa nghiệp vụ, kiểu dữ liệu, nguồn gốc, đơn vị đo, chủ sở hữu...)*.
+    - ***Data Catalog* (Danh mục dữ liệu):** Kho thông tin tập trung lưu *Metadata*, giúp tìm kiếm, phân loại, theo dõi nguồn gốc và quyền truy cập dữ liệu thống nhất.
+    - Chia sẻ dữ liệu qua API/kho dữ liệu có phân quyền; bảo vệ dữ liệu bằng mã hóa, xác thực, sao lưu và tuân thủ pháp luật về dữ liệu cá nhân/nhạy cảm.
+## 4. Tổ chức bảo đảm an toàn thông tin
+- **a. Tổ chức bộ máy:**
+    - An toàn thông tin là nhiệm vụ quản trị cấp doanh nghiệp và trách nhiệm của toàn tổ chức *(không chỉ riêng phòng CNTT)*.
+    - Doanh nghiệp lớn có ***CISO* (*Chief Information Security Officer* - Giám đốc An toàn Thông tin)** và ***SOC* (*Security Operations Center* - Trung tâm Giám sát An ninh mạng)**.
+- **b. Chính sách, quy trình & Ứng cứu sự cố:**
+    - Ban hành chính sách chung *(mật khẩu, quyền truy cập, thiết bị, email, làm việc từ xa)* và quy trình chuẩn *(cấp/thu hồi quyền, sao lưu, vá bảo mật, ứng cứu sự cố)*.
+    - **Quy trình ứng cứu sự cố:** Phát hiện $\rightarrow$ Đánh giá mức độ $\rightarrow$ Cô lập ngăn lây lan $\rightarrow$ Xử lý & khôi phục $\rightarrow$ Lưu bằng chứng & phân tích nguyên nhân gốc.
+- **c. Đào tạo nhận thức người dùng:**
+    - Đào tạo và diễn tập định kỳ cho nhân viên, quản lý và đội kỹ thuật để phòng ngừa rủi ro từ lỗi con người *(mật khẩu yếu, mở tệp/link lừa đảo, rò rỉ dữ liệu)*.
+## 5. Tổ chức hỗ trợ người dùng và cải tiến dịch vụ (5.4.5)
+- **a. Phân biệt *Help Desk* và *Service Desk*:**
+    - ***Help Desk* (Bàn hỗ trợ kỹ thuật):** Mô hình truyền thống, tập trung tiếp nhận và xử lý nhanh các sự cố kỹ thuật để khôi phục làm việc cho người dùng.
+    - ***Service Desk* (Trung tâm/Bàn dịch vụ):** Đầu mối giao tiếp thống nhất với phạm vi rộng hơn — xử lý cả **sự cố** lẫn **yêu cầu dịch vụ**, quản lý cơ sở tri thức và theo dõi mức độ hài lòng của người dùng.
+- **b. Phân biệt *Service Request* và *Incident*:**
+    - ***Service Request* (Yêu cầu dịch vụ):** Đề nghị thông thường theo quy trình chuẩn, không làm gián đoạn hệ thống *(cấp tài khoản, cấp quyền truy cập, cài phần mềm, đặt lại mật khẩu)*.
+    - ***Incident* (Sự cố dịch vụ):** Tình huống làm gián đoạn hoặc suy giảm chất lượng dịch vụ *(lỗi ứng dụng, mất mạng, ngừng hệ thống)* $\rightarrow$ ưu tiên khôi phục nhanh nhất rồi phân tích nguyên nhân gốc.
+- **c. Quản lý tri thức & Cải tiến liên tục dịch vụ (*CSI* — *Continual Service Improvement*):**
+    - Xây dựng **cơ sở tri thức** *(hướng dẫn, FAQ, cách xử lý sự cố đã kiểm chứng)* và cập nhật sau mỗi sự cố phức tạp để người dùng tự tra cứu và hỗ trợ nhanh hơn.
+    - Đo lường chỉ số vận hành *(thời gian phản hồi, xử lý sự cố, mức sẵn sàng, tuân thủ SLA)* và mức hài lòng người dùng để thực hiện **cải tiến liên tục (*CSI*)**.
+########CHƯƠNG VI:QUẢN TRỊ TÀI SẢN PHẦN CỨNG, PHẦN MỀM VÀ DỊCH VỤ CNTT
+# I. Tầm quan trọng của mối quan hệ giữa người dùng và nhà cung cấp
+
+## 1. Quản lý quan hệ nhà cung cấp - *Vendor Relationship Management*
+
+- **a. Khái niệm và bản chất:**
+    - Là quá trình lập kế hoạch, lựa chọn, giám sát, đánh giá và duy trì mối quan hệ với các nhà cung cấp nhằm bảo đảm sản phẩm và dịch vụ đáp ứng yêu cầu về chất lượng, chi phí, thời gian và mức độ hỗ trợ.
+    - Khác với mua sắm đơn thuần *(chỉ ký xong hợp đồng là hết)*, hoạt động này bao trùm toàn bộ vòng đời hợp tác để tối đa hóa giá trị và giảm thiểu rủi ro.
+- **b. 5 vai trò cốt lõi:**
+    - Bảo đảm tính liên tục của hoạt động CNTT.
+    - Kiểm soát chi phí đầu tư và vận hành.
+    - Nâng cao chất lượng dịch vụ CNTT.
+    - Hỗ trợ quản trị rủi ro.
+    - Thúc đẩy đổi mới công nghệ.
+- **c. Phân loại nhà cung cấp (3 cách chia):**
+    - **Theo sản phẩm/dịch vụ:** Phần cứng, Phần mềm, Dịch vụ CNTT, Điện toán đám mây, Tư vấn và tích hợp hệ thống.
+    - **Theo mức độ quan trọng:**
+        - **Chiến lược** *(ảnh hưởng trực tiếp hệ thống cốt lõi, đứt gãy là thiệt hại nặng)*
+        - **Tác nghiệp** *(phục vụ hằng ngày, ảnh hưởng thấp hơn)*
+        - **Bổ trợ** *(hỗ trợ, dễ thay thế)*.
+    - **Theo vai trò chuỗi cung ứng:** Nhà sản xuất, nhà phân phối, nhà cung cấp dịch vụ, nhà thầu tích hợp.
+- **d. Vòng đời quan hệ nhà cung cấp & Đánh giá vs. Quản trị hiệu suất:**
+    - **Vòng đời:** Xác định nhu cầu $\rightarrow$ Lựa chọn nhà cung cấp $\rightarrow$ Thiết lập quan hệ và hợp đồng *(kèm SLA)* $\rightarrow$ Quản lý thực hiện và đánh giá *(theo dõi hiệu suất)* $\rightarrow$ Kết thúc / Tái cấu trúc *(gia hạn, chuyển đổi, thoát dịch vụ & bàn giao)*.
+    - **Đánh giá định kỳ:** Kiểm tra theo chu kỳ dựa trên năng lực kỹ thuật, sức khỏe tài chính, chất lượng dịch vụ *(SLA)*, tuân thủ pháp luật/an toàn thông tin để xếp hạng đối tác.
+    - **Quản trị hiệu suất:** Quá trình diễn ra liên tục suốt hợp đồng để bảo đảm nhà cung cấp luôn đạt chuẩn và cải tiến.
+
+## 2. Thỏa thuận mức độ dịch vụ - *SLA (Service Level Agreement)*
+
+- **a. Khái niệm và mục đích:**
+    - Là thỏa thuận chính thức giữa nhà cung cấp dịch vụ và khách hàng, xác định các mức dịch vụ cam kết, tiêu chuẩn đo lường, phương thức giám sát và trách nhiệm các bên *(tập trung vào chất lượng và hiệu quả dịch vụ)*.
+    - **Mục đích quan trọng nhất:** Thiết lập sự thống nhất về kỳ vọng giữa bên cung cấp và bên sử dụng, đồng thời là cơ sở đo lường, đánh giá hiệu quả.
+- **b. 7 thành phần của SLA:**
+    - Mô tả dịch vụ.
+    - Mức độ dịch vụ cam kết *(chỉ số đo lường được như tỷ lệ sẵn sàng, thời gian phản hồi, thời gian xử lý/khắc phục sự cố, năng lực xử lý)*.
+    - Vai trò và trách nhiệm các bên.
+    - Phương pháp đo lường và báo cáo.
+    - Quy trình hỗ trợ và xử lý sự cố.
+    - Cơ chế xử lý vi phạm SLA *(khắc phục, giảm phí, bồi thường)*.
+    - Cơ chế rà soát và điều chỉnh SLA.
+
+<aside>
+💡
+
+- Mục tiêu cuối cùng của cơ chế xử lý vi phạm và quản lý SLA không phải để trừng phạt nhà cung cấp, mà là bảo đảm tính trách nhiệm và cải tiến chất lượng dịch vụ.
+</aside>
+
+## 3. Rủi ro phụ thuộc nhà cung cấp (*Vendor Lock-in*) & Chiến lược nguồn cung
+
+- **a. Khái niệm, các dạng phụ thuộc & Nguyên tắc:**
+    - ***Vendor Lock-in Risk*:** Nguy cơ phát sinh khi tổ chức phụ thuộc quá mức vào một hoặc một số nhà cung cấp, gây khó khăn khi thay thế, chuyển đổi hoặc kiểm soát sản phẩm/dịch vụ.
+    - **4 dạng phụ thuộc:**
+        - Công nghệ *(Technology Lock-in - nền tảng/định dạng dữ liệu độc quyền)*
+        - Kiến thức & chuyên môn, tài chính & hợp đồng *(hợp đồng dài hạn, phí phạt hủy cao)*
+        - Hạ tầng
+        - Nền tảng dịch vụ đám mây.
+    - **Nguyên tắc:** Không phải xóa bỏ hoàn toàn sự phụ thuộc, mà là duy trì phụ thuộc trong phạm vi kiểm soát được.
+- **b. Giải pháp giảm thiểu & So sánh chiến lược nguồn cung:**
+    - **Giải pháp:** Đa dạng hóa nhà cung cấp, ưu tiên tiêu chuẩn mở & công nghệ tương thích cao *(như container)*, có kế hoạch chuyển đổi/thoát dịch vụ ngay từ lúc ký hợp đồng, giữ quyền sở hữu & khả năng xuất dữ liệu chuẩn, phát triển năng lực nội bộ.
+    - ***Single Vendor* (Một nhà cung cấp):** Chọn 1 đối tác duy nhất cho một lĩnh vực
+    
+     $\rightarrow$ Ưu: Đồng bộ cao, quản lý đơn giản (1 đầu mối), dễ quy trách nhiệm
+    
+    *→* Nhược: Rủi ro *Lock-in* cực lớn.
+    
+    - **Multi Vendor (Đa nhà cung cấp) / Đa dạng hóa (Multi-Cloud):** Dùng nhiều nhà cung cấp
+    
+    $\rightarrow$ Ưu: Giảm Lock-in, tạo cạnh tranh giảm giá/tăng chất lượng, tận dụng thế mạnh riêng, tăng dự phòng
+    
+    → Nhược: Quản trị phức tạp hơn (nhiều hợp đồng, nhiều quy trình phối hợp).
+    
+
+---
+
+# II. Mô hình quản trị nguồn lực máy tính
+
+## 1. Mô hình Tập trung vs. Mô hình Phân tán
+
+- **a. Mô hình Tập trung:**
+    - Toàn bộ nguồn lực CNTT do một đơn vị/trung tâm quản lý thống nhất kiểm soát, điều phối và ra quyết định; các đơn vị nghiệp vụ chỉ là người sử dụng.
+    - **Ưu điểm:** Tăng cường kiểm soát và giám sát, thống nhất tiêu chuẩn kỹ thuật/bảo mật toàn tổ chức, tối ưu hóa sử dụng tài nguyên *(tránh mua trùng lặp)*.
+- **b. Mô hình Phân tán:**
+    - Quyền quản lý, khai thác và vận hành được phân bổ cho nhiều đơn vị/bộ phận khác nhau *(bộ phận CNTT trung tâm chỉ định hướng, ban hành chính sách, giám sát)*.
+    - **Ưu điểm:** Linh hoạt cao, phản ứng nhanh với nhu cầu từng bộ phận, đưa quản lý đến gần nơi sử dụng, giảm tải cho CNTT trung tâm.
+    - **Hạn chế:** Đánh giá hiệu quả và kiểm soát tuân thủ phức tạp hơn, dễ tốn nguồn lực giám sát.
+
+## 2. Mô hình Điện toán đám mây (*Cloud Computing*) và dịch vụ CNTT
+
+- **a. Khái niệm, bản chất & 4 đặc trưng:**
+    - Cung cấp tài nguyên CNTT *(tính toán, lưu trữ, nền tảng, phần mềm)* dưới dạng dịch vụ qua mạng Internet, truy cập theo nhu cầu mà không cần sở hữu/vận hành toàn bộ hạ tầng vật lý.
+    - **Bản chất:** Chuyển trọng tâm từ **sở hữu tài sản CNTT** sang **sử dụng dịch vụ CNTT**.
+    - **4 đặc trưng:** Cung cấp tài nguyên theo nhu cầu; mở rộng và co giãn linh hoạt; thanh toán theo mức sử dụng *(Pay-as-you-go)*; truy cập rộng rãi qua mạng.
+- **b. 3 mô hình dịch vụ & 9 lớp quản lý (từ dưới lên):**
+    - *Chuỗi 9 lớp:* Mạng $\rightarrow$ Lưu trữ $\rightarrow$ Máy chủ $\rightarrow$ Ảo hóa $\rightarrow$ Hệ điều hành $\rightarrow$ Middleware $\rightarrow$ Runtime $\rightarrow$ Dữ liệu $\rightarrow$ Ứng dụng.
+    - **Tại chỗ (*On-premises*):** Tổ chức tự quản lý cả **9 lớp**.
+    - ***IaaS* (*Infrastructure as a Service* — Hạ tầng như một dịch vụ):** Nhà cung cấp lo **4 lớp dưới** *(Mạng, Lưu trữ, Máy chủ, Ảo hóa)*; tổ chức lo **5 lớp trên** *(Hệ điều hành trở lên)*. Phù hợp khi muốn kiểm soát cao nhưng không muốn mua phần cứng.
+    - ***PaaS* (*Platform as a Service* — Nền tảng như một dịch vụ):** Nhà cung cấp lo **7 lớp dưới** *(từ Mạng đến Runtime)*; tổ chức chỉ lo **2 lớp trên** *(Dữ liệu và Ứng dụng)*. Phù hợp cho đội lập trình phát triển app nhanh.
+    - ***SaaS* (*Software as a Service* — Phần mềm như một dịch vụ):** Nhà cung cấp lo cả **9 lớp**; người dùng chỉ mở trình duyệt/app dùng phần mềm hoàn chỉnh và quản lý dữ liệu nghiệp vụ của mình.
+    
+    ⇒ Từ *IaaS $\rightarrow$ PaaS $\rightarrow$ SaaS*, trách nhiệm kỹ thuật của khách hàng **giảm dần**, trách nhiệm của nhà cung cấp **tăng dần**.
+    
+- **c. 4 mô hình triển khai Cloud:**
+    - ***Public Cloud* (Đám mây công cộng):** Hạ tầng dùng chung cho nhiều khách hàng qua Internet *(nhanh, rẻ ban đầu, ít kiểm soát bảo mật hơn)*.
+    - ***Private Cloud* (Đám mây riêng):** Hạ tầng dành riêng cho 1 tổ chức *(kiểm soát & bảo mật rất cao, chi phí cao; hay dùng ở ngân hàng, cơ quan nhà nước)*.
+    - ***Community Cloud* (Đám mây cộng đồng):** Chia sẻ giữa các tổ chức có chung mục tiêu, nghiệp vụ hoặc yêu cầu pháp lý *(ví dụ: nhóm trường đại học, cơ quan chính phủ)*.
+    - ***Hybrid Cloud* (Đám mây lai):** Kết hợp từ 2 mô hình trở lên, phổ biến nhất là *Public + Private*.
+
+## 3. Quản trị năng lực tài nguyên & Tính sẵn sàng, hiệu năng
+
+- **a. Quản trị năng lực tài nguyên (*Capacity Management*):**
+    - Quá trình lập kế hoạch $\rightarrow$ giám sát $\rightarrow$ phân tích $\rightarrow$ điều chỉnh năng lực CNTT (CPU, RAM, lưu trữ, băng thông, độ trễ...) nhằm cân bằng giữa nhu cầu (hiện tại & tương lai) và năng lực tài chính, mang tính dự báo và tối ưu hóa.
+- **b. Quản trị tính sẵn sàng và hiệu năng:**
+    - Quá trình lập kế hoạch, tổ chức, giám sát và cải tiến nhằm bảo đảm hệ thống luôn sẵn sàng phục vụ với mức hiệu năng đáp ứng yêu cầu.
+
+# III. Quy trình mua sắm phần cứng, phần mềm
+
+## 1. Quy trình mua sắm chuẩn & Lưu ý ngân hàng đề cũ
+
+- **a. Quy trình mua sắm chuẩn (5 bước):**
+    - Xác định nhu cầu và hồ sơ yêu cầu $\rightarrow$ Xây dựng tiêu chí lựa chọn $\rightarrow$ Đánh giá và lựa chọn giải pháp $\rightarrow$ Đàm phán, hợp đồng và điều khoản dịch vụ $\rightarrow$ Kiểm thử, nghiệm thu và bàn giao vận hành.
+- **b. Lưu ý quy trình 7 bước trong ngân hàng đề cũ:**
+    - Thành lập tiểu ban mua sắm đấu thầu $\rightarrow$ Dựa vào kế hoạch *NLTT* *(Nguồn lực thông tin)* viết đặc tả chức năng và dự báo giá $\rightarrow$ Lựa chọn nhà cung cấp $\rightarrow$ Thương thảo và ký kết hợp đồng $\rightarrow$ Theo dõi và giám sát thực hiện hợp đồng $\rightarrow$ Nghiệm thu và thanh lý hợp đồng $\rightarrow$ Vào sổ thiết bị của tổ chức/doanh nghiệp.
+
+## 2. Yêu cầu nghiệp vụ – kỹ thuật & 3 loại hồ sơ mua sắm RFI / RFP / RFQ
+
+- **a. Yêu cầu chức năng vs. Yêu cầu kỹ thuật (phi chức năng):**
+    - **Yêu cầu chức năng:** Trả lời *"Hệ thống cần làm gì?"* *(nghiệp vụ kinh doanh)*.
+    - **Yêu cầu kỹ thuật / phi chức năng:** Trả lời *"Hệ thống cần đặc điểm kỹ thuật nào để làm được chức năng đó?"* *(độ an toàn, khả năng phục hồi, độ lớn dữ liệu, thời gian trả kết quả, độ ổn định)*.
+- **b. Phân biệt *RFI* – *RFP* – *RFQ*:**
+    - ***RFI* (*Request for Information* — Yêu cầu cung cấp thông tin):** Dùng khi muốn tìm hiểu thị trường, xem có những giải pháp/nhà cung cấp nào và năng lực họ ra sao.
+    - ***RFP* (*Request for Proposal* — Yêu cầu đề xuất):** Dùng khi đã rõ bài toán/mục tiêu nghiệp vụ, cần nhà cung cấp đề xuất giải pháp tổng thể *(vì chưa chốt cách làm kỹ thuật cụ thể)*.
+    - ***RFQ* (*Request for Quotation* — Yêu cầu báo giá):** Dùng khi đã xác định rõ sản phẩm/cấu hình cụ thể, chỉ cần hỏi giá cả và điều kiện thương mại để so sánh.
+
+## 3. Đánh giá giải pháp, TCO, Đàm phán & Nghiệm thu
+
+- **a. Đánh giá giải pháp & *TCO* (*Total Cost of Ownership* — Tổng chi phí sở hữu):**
+    - Đánh giá toàn diện về kỹ thuật, pháp lý *(tư cách pháp lý, quyền sở hữu trí tuệ/bản quyền phần mềm không vi phạm bên thứ ba)*, rủi ro đầu tư *(kỹ thuật, tài chính, pháp lý/tuân thủ, nhà cung cấp, vận hành)* và *TCO*.
+    - **Công thức *TCO*:** $\text{TCO} = \text{Chi phí đầu tư ban đầu} + \text{Tổng chi phí vận hành, bảo trì suốt vòng đời}$.
+    - Khi so sánh tự mua vs. thuê *Cloud*, không chỉ nhìn *TCO* rẻ hơn mà còn phải xét tính linh hoạt và rủi ro công nghệ.
+- **b. Đàm phán: Bảo hành vs. Hỗ trợ kỹ thuật & Quản lý thay đổi:**
+    - **Bảo hành:** Sửa chữa/thay thế lỗi do nhà cung cấp trong thời gian xác định không thu thêm phí.
+    - **Hỗ trợ kỹ thuật:** Tư vấn, hướng dẫn, xử lý sự cố giúp vận hành ổn định.
+    - **Quản lý thay đổi:** Cần kiểm soát chặt để tránh mở rộng phạm vi dự án không kiểm soát.
+- **c. Nghiệm thu:**
+    - Là bước xác nhận chính thức sản phẩm đáp ứng hợp đồng để đưa vào sử dụng.
+    - **Lỗi nghiêm trọng** *(ảnh hưởng cốt lõi, an toàn thông tin, ổn định)* phải sửa xong **100%** mới nghiệm thu; chỉ lỗi nhỏ không ảnh hưởng chung mới có thể chấp nhận có điều kiện; kết quả kiểm thử chấp nhận của người dùng (***UAT* — *User Acceptance Testing***) là tiêu chí quan trọng.
+
+---
+
+# IV. Quy chế và quy định quản trị CNTT
+
+## 1. Chính sách sử dụng & Quy định an toàn thông tin — Bộ ba *CIA Triad*
+
+- **a. Chính sách sử dụng phần cứng, phần mềm và tài khoản:**
+    - Văn bản quản lý nội bộ quy định quyền hạn, trách nhiệm và nguyên tắc khi cá nhân/đơn vị khai thác tài nguyên CNTT.
+- **b. Nền tảng an toàn thông tin — Mô hình *CIA Triad*:**
+    - **Tính bí mật (*Confidentiality*):** Thông tin chỉ được truy cập bởi người/hệ thống được cấp quyền hợp pháp.
+    - **Tính toàn vẹn (*Integrity*):** Dữ liệu được duy trì chính xác, đầy đủ và nhất quán, không bị sửa đổi trái phép.
+    - **Tính sẵn sàng (*Availability*):** Hệ thống và dữ liệu luôn sẵn sàng để người dùng hợp pháp truy cập khi cần thiết.
+
+## 2. Quản lý giấy phép phần mềm và tuân thủ - *SAM*
+
+- **a. Khái niệm *SAM* (*Software Asset Management*):**
+    - Tập hợp chính sách, quy trình kiểm soát việc mua sắm, triển khai, sử dụng, bảo trì, gia hạn và thanh lý phần mềm/giấy phép nhằm dùng đúng nhu cầu, đúng cấp phép, tối ưu chi phí và giảm rủi ro pháp lý.
+- **b. Bản chất giấy phép phần mềm (*License*):**
+    - Là **quyền sử dụng** phần mềm theo điều kiện hợp đồng, **KHÔNG** đồng nghĩa với **quyền sở hữu** phần mềm.
+
+## 3. Vòng đời tài sản CNTT (*ITAM*), Kiểm kê – Điều chuyển – Thanh lý & Kiểm toán
+
+- **a. Vòng đời tài sản CNTT (*ITAM* — *IT Asset Management*) & Lưu ý đề thi cũ:**
+    - **5 giai đoạn theo giáo trình:** Hoạch định tài sản CNTT $\rightarrow$ Mua sắm và triển khai $\rightarrow$ Vận hành và bảo trì $\rightarrow$ Nâng cấp *(cải thiện/bổ sung trên tài sản cũ)* và Thay thế *(loại bỏ cũ, đưa mới vào)* $\rightarrow$ Thanh lý và kết thúc vòng đời.
+    - **Lưu ý đề thi cũ:** "Vòng đời của tài sản phần cứng, phần mềm" gồm 5 bước: *Mua sắm $\rightarrow$ Triển khai $\rightarrow$ Bảo trì $\rightarrow$ Hỗ trợ $\rightarrow$ Ngừng sử dụng và Thải loại*; tài sản phần mềm có loại hao mòn là **hao mòn vô hình**.
+- **b. Kiểm kê, Điều chuyển & Nguyên tắc khi Thanh lý:**
+    - **Kiểm kê:** Thống kê, xác minh, cập nhật thông tin toàn bộ tài sản CNTT đang sở hữu/quản lý/sử dụng.
+    - **Điều chuyển:** Chuyển giao quyền quản lý hoặc sử dụng giữa các cá nhân/bộ phận trong cùng tổ chức; **không** làm thay đổi quyền sở hữu của tổ chức đối với tài sản.
+    - **Nguyên tắc sống còn khi thanh lý:** Phải **sao lưu dữ liệu cần thiết** và **xóa sạch dữ liệu (hủy dữ liệu)** khỏi thiết bị/phần mềm trước khi bán, chuyển giao hay tiêu hủy để ngăn rò rỉ thông tin.
+- **c. Kiểm toán tài sản CNTT và tuân thủ hợp đồng:**
+    - Đánh giá có hệ thống mức độ phù hợp giữa việc quản lý/sử dụng tài sản với quy định nội bộ, cam kết hợp đồng *(như SLA, bản quyền)* và pháp luật.
+htarrow$ Mua hàng *(Purchase)* $\rightarrow$ Sử dụng *(Usage)* $\rightarrow$ Hỗ trợ *(Support)* $\rightarrow$ Trung thành *(Loyalty)*, bảo đảm trải nghiệm đa kênh liền mạch.
+########### # Chương VII: Tái thiết quy trình kinh doanh trên cơ sở ứng dụng HTTT
+
+## I. Tái thiết quy trình kinh doanh — BPR (7.1)
+- **Khái niệm & Bản chất (Hammer & Champy):** Xem xét lại căn bản và thiết kế lại triệt để quy trình kinh doanh cốt lõi để tạo bước nhảy vọt về chi phí, chất lượng, tốc độ, năng suất và sự hài lòng khách hàng.
+  - **3 đặc điểm cốt lõi:** **Căn bản** *(hỏi lý do tồn tại của quy trình)*; **Triệt để** *(thiết kế lại từ đầu, không vá víu)*; **Đột phá** *(bước nhảy vọt lớn, không cải tiến lặt vặt)*.
+  - **Lưu ý:** Phải thiết kế lại cách vận hành trước rồi mới dùng CNTT — tránh *"tự động hóa sự kém hiệu quả"*.
+- **Phân biệt BPR vs. BPI / Kaizen & Lean / Six Sigma:**
+  - **BPR:** Thay đổi triệt để, làm lại từ đầu; phạm vi rộng *(liên phòng ban/toàn DN)*; rủi ro & chi phí cao; mục tiêu đột phá; CNTT là động lực tạo quy trình mới.
+  - **BPI / Kaizen:** Cải tiến liên tục từng bước nhỏ trên cấu trúc cũ; phạm vi hẹp; rủi ro thấp; CNTT hỗ trợ cải tiến.
+  - **Lean vs. Six Sigma:** **Lean** loại bỏ lãng phí; **Six Sigma** giảm sai lỗi/biến động bằng thống kê.
+- **6 nguyên tắc tái cấu trúc quy trình:** (1) Tư duy hướng quy trình thay vì chức năng, có **Process Owner** xuyên suốt; (2) Lấy khách hàng làm trung tâm; (3) Tích hợp & loại bỏ hoạt động không tạo giá trị *(nhưng giữ bước kiểm soát/pháp luật bắt buộc)*; (4) Ứng dụng HTTT làm động lực thay đổi; (5) Chuẩn hóa & đơn giản hóa *(kèm quy tắc ngoại lệ)*; (6) Quản lý thay đổi & huy động các bên liên quan.
+- **6 bước tiến hành BPR:** Xác định mục tiêu & phạm vi → Phân tích hiện trạng (*AS-IS*) → Thiết kế quy trình mới (*TO-BE*) → Đánh giá & phân tích khả thi → Triển khai & quản lý thay đổi *(rủi ro cao nhất)* → Đánh giá kết quả & cải tiến liên tục.
+- **4 mô hình BPR phổ biến:** **Hammer & Champy** *(cách mạng, triệt để, rủi ro cao)*; **Davenport** *(cân bằng quy trình – CNTT – dữ liệu, tận dụng điểm mạnh cũ để giảm rủi ro)*; **Manganelli & Klein** *(5 giai đoạn có cấu trúc, triển khai linh hoạt từng phần, hợp DN nguồn lực hạn chế)*; **Chuỗi giá trị (Michael Porter)** *(đánh giá theo giá trị tạo cho khách hàng, loại bỏ khâu chi phí > lợi ích)*.
+- **4 vai trò của HTTT trong BPR:** Động lực tạo quy trình mới; Tích hợp & chia sẻ thông tin *(nhập 1 lần, dùng nhiều nơi)*; Tăng tự động hóa & ra quyết định thời gian thực; Giám sát & đo lường qua *Dashboard, KPI, Process Mining*.
+
+---
+
+## II. Thứ bậc (4 cấp độ) tái cấu trúc quy trình (7.2)
+1. **Cải tiến cục bộ:** Tối ưu 1 khâu/bộ phận riêng lẻ, giữ cấu trúc cũ; dùng *5 Why, Kaizen, PDCA*.
+2. **Cải tiến liên phòng ban:** Xóa rào cản thông tin giữa các phòng ban *(VD: Kinh doanh → Kế toán → Kho → Vận chuyển trên ERP)*.
+3. **Tái thiết toàn doanh nghiệp:** Thiết kế lại đồng bộ quy trình cốt lõi, cơ cấu, quản trị, văn hóa và KPI theo quy trình *(bổ nhiệm Process Owner, đội liên chức năng)*.
+4. **Tái thiết hệ sinh thái kinh doanh số:** Kết nối liên tổ chức *(nhà cung cấp, sản xuất, logistics, ngân hàng, khách hàng)* qua *API, Web Services, ESB, iPaaS, Cloud, Blockchain* theo thời gian thực.
+
+---
+
+## III. Phương pháp luận & Công nghệ BPR (7.3)
+- **AS-IS, TO-BE & Gap Analysis:**
+  - **AS-IS:** Cách quy trình đang chạy thực tế *(kể cả thao tác thủ công/ngoài quy định)* để tìm điểm nghẽn.
+  - **TO-BE:** Trạng thái tương lai tối ưu, khả thi sau tái thiết.
+  - **Gap Analysis:** So sánh *AS-IS* và *TO-BE* trên 5 mặt *(quy trình, hiệu suất, con người/tổ chức, CNTT, dữ liệu)* để lập lộ trình.
+  - **Chu trình 5 bước:** *AS-IS* → Phân tích điểm nghẽn → *TO-BE* → Số hóa/tự động hóa → Đo lường & cải tiến *(lặp lại)*.
+  - **SOP:** Quy trình vận hành chuẩn chi tiết từng bước, vai trò, đầu vào/ra, biểu mẫu, ngoại lệ.
+- **Mô hình hóa quy trình & BPMN:**
+  - **BPMN** là chuẩn phổ biến làm cầu nối nghiệp vụ – CNTT, gồm **Event** *(tròn: Start/Intermediate/End)*, **Activity/Task** *(chữ nhật bo góc)*, **Gateway** *(thoi: Exclusive chọn 1, Parallel song song, Inclusive chọn ≥ 1)*, **Flow** *(mũi tên: Sequence, Message, Association)*.
+  - **Pool & Lane (Swimlane):** *Pool* là tổ chức/đơn vị lớn; *Lane* là phòng ban/vai trò để phân trách nhiệm & điểm chuyển giao.
+  - **Ký pháp & Công cụ khác:** *EPC (SAP), UML Activity Diagram*; công cụ *Visio, Bizagi, Camunda, Signavio, ARIS, Lucidchart, Draw.io*.
+- **Công nghệ thực thi & điều phối:**
+  - **BPM:** Quản lý toàn vòng đời quy trình, giúp duy trì & cải tiến bền vững sau *BPR*.
+  - **WfMS:** Tự động giao việc & theo dõi tiến độ trong nội bộ một quy trình.
+  - **Process Orchestration:** "Nhạc trưởng" điều phối nhiều hệ thống *(ERP, CRM, thanh toán, kho)* qua *API, Web Services, ESB, Microservices*.
+  - **Low-code / No-code:** Kéo-thả tạo quy trình nhanh cho nghiệp vụ
+########### CHƯƠNG VIII: PHÁT TRIỂN NGUỒN NHÂN LỰC THÔNG TIN CHO TỔ CHỨC
+# I. Hội đồng định hướng CNTT (IT Steering Committee)
+
+## 1. Vai trò & Thành phần của Hội đồng
+- **a. Khái niệm:** Cơ chế quản trị cấp cao có chức năng tư vấn, định hướng, giám sát và hỗ trợ ra quyết định về CNTT, dữ liệu và chuyển đổi số; đóng vai trò cầu nối giữa lãnh đạo tổ chức và bộ phận CNTT.
+- **b. 4 vai trò cốt lõi:** (1) Liên kết chiến lược CNTT với chiến lược tổ chức (chuyển hóa mục tiêu kinh doanh thành mục tiêu CNTT, tránh làm dự án kỹ thuật rời rạc); (2) Giám sát đầu tư và hiệu quả CNTT (thẩm định đề xuất, theo dõi tiến độ, ngân sách, phát hiện sớm sai lệch và đo hiệu quả qua ROI, mức sử dụng, hài lòng người dùng); (3) Thúc đẩy đổi mới và chuyển đổi số (điều phối sáng kiến số toàn tổ chức, khuyến khích thử nghiệm có kiểm soát, xây dựng văn hóa đổi mới); (4) Phê duyệt danh mục sáng kiến CNTT & Giải quyết xung đột nguồn lực (cân bằng giữa duy trì – cải tiến – đổi mới; điều phối trung lập khi các phòng ban tranh giành ngân sách).
+- **c. 4 nhóm thành phần tham gia:** (1) Lãnh đạo cấp cao (CEO, Tổng giám đốc, Phó TGĐ phụ trách tài chính/vận hành/kinh doanh... — định hướng chiến lược, bảo trợ dự án, bảo đảm minh bạch & trách nhiệm giải trình); (2) CIO, CDO và các nhà quản lý CNTT (tham mưu chuyên môn, phân tích tính khả thi kỹ thuật, chi phí, rủi ro và góc nhìn dữ liệu); (3) Đại diện các đơn vị nghiệp vụ (Kinh doanh, Tài chính, Nhân sự, Sản xuất... — phản ánh nhu cầu thực tế của người dùng, đánh giá giá trị kinh doanh, tránh mua công nghệ xịn nhưng không ai dùng); (4) Chuyên gia tư vấn và thành viên độc lập (bổ sung góc nhìn khách quan và thông lệ quốc tế).
+
+## 2. Quy trình ra quyết định & Phối hợp CIO – CDO
+- **a. Quy trình ra quyết định:** Tiếp nhận đề xuất (từ lãnh đạo, CNTT, nghiệp vụ) → Đánh giá theo tiêu chí (phù hợp chiến lược, giá trị, chi phí, khả thi, rủi ro) → Phê duyệt & phân bổ nguồn lực → Theo dõi, đánh giá kết quả và rút bài học kinh nghiệm.
+- **b. Phối hợp CIO & CDO:** **CIO** (Chief Information Officer — Giám đốc Thông tin) là nhân vật trung tâm nối chiến lược kinh doanh – công nghệ, vừa tư vấn chiến lược vừa tổ chức thực thi dự án CNTT; **CDO** (Chief Data Officer — Giám đốc Dữ liệu) là đối tác bổ trợ, chịu trách nhiệm chiến lược dữ liệu, chất lượng dữ liệu, tuân thủ quyền riêng tư và thúc đẩy văn hóa dữ liệu.
+
+---
+
+# II. Năng lực của nhà quản lý thông tin và CNTT (8.2)
+
+## 1. Vai trò và trách nhiệm vận hành – quản lý
+- **a. Hoạch định nguồn lực CNTT:** Dự báo nhu cầu, đánh giá hiện trạng, tìm khoảng cách và cân đối ngân sách.
+- **b. Tổ chức và điều phối hoạt động CNTT:** Phân công nội bộ, làm cầu nối với đơn vị nghiệp vụ và giám sát nhà cung cấp.
+- **c. Quản lý dịch vụ CNTT:** Quản lý theo danh mục dịch vụ và cam kết SLA (Service Level Agreement) dựa trên chuẩn ITIL hoặc ISO/IEC 20000.
+- **d. Hỗ trợ chuyển đổi số:** Dẫn dắt số hóa quy trình, quản lý thay đổi con người và thử nghiệm công nghệ mới.
+
+## 2. Năm (05) nhóm năng lực cốt lõi còn lại
+- **a. Năng lực chiến lược và quản trị thay đổi:** Tư duy chiến lược (cân bằng ngắn hạn – dài hạn); Quản trị thay đổi tổ chức (giúp người dùng chấp nhận hệ thống mới với gián đoạn thấp nhất); Lãnh đạo đổi mới sáng tạo & Xây dựng văn hóa số (học tập liên tục, ra quyết định dựa trên dữ liệu, chấp nhận thử nghiệm có kiểm soát).
+- **b. Năng lực công nghệ và kiến trúc số:** Hiểu nền tảng công nghệ (AI, Cloud, Big Data, IoT, Blockchain, Edge); Hiểu nguyên tắc Kiến trúc doanh nghiệp (TOGAF, Zachman, FEAF), Kiến trúc dữ liệu và Điện toán đám mây (IaaS, PaaS, SaaS).
+- **c. Năng lực quản trị rủi ro và tuân thủ:** Nhận diện rủi ro CNTT và vận dụng chuẩn ISO/IEC 27001, NIST CSF 2.0, COBIT; Xây dựng Kế hoạch liên tục hoạt động (BCP) và Khôi phục thảm họa (DRP) (sao lưu, dự phòng nóng/lạnh).
+- **d. Năng lực phối hợp và quản trị các bên liên quan:** Phối hợp đơn vị nghiệp vụ (chuyển nhu cầu kinh doanh thành yêu cầu hệ thống), quản lý nhà cung cấp, đàm phán hợp đồng (tránh vendor lock-in) và quản trị xung đột.
+- **e. Năng lực làm việc với dữ liệu và phân tích:** Tư duy dữ liệu (ra quyết định bằng bằng chứng thay vì cảm tính), áp dụng khung DAMA-DMBOK, DCAM và coi quản trị chất lượng dữ liệu là ưu tiên chiến lược.
+
+---
+
+# III. Kế hoạch phát triển nghề nghiệp (8.3)
+
+## 1. Định hướng nghề nghiệp & Khung năng lực (8.3.1 – 8.3.2)
+- **a. 5 nhóm nghề nghiệp CNTT chính:** (1) Phát triển phần mềm (Lập trình viên, kiến trúc sư phần mềm, QA/Tester, DevOps); (2) Hạ tầng và vận hành (Quản trị hệ thống, mạng, kỹ sư Cloud, vận hành trung tâm dữ liệu); (3) Dữ liệu và phân tích (Data Analyst, Data Engineer, Data Scientist, BI Specialist, Data Architect); (4) An toàn thông tin (Chuyên viên ATTT, quản trị rủi ro, pentester, điều tra sự cố); (5) Quản trị, điều phối & Cầu nối nghiệp vụ (CIO, CTO, CDO, PM, BA, Product Owner / Product Manager).
+- **b. Nguyên tắc đặt mục tiêu & Lộ trình song song:** Nguyên tắc **SMART** (Specific – Cụ thể, Measurable – Đo lường được, Achievable – Khả thi, Relevant – Phù hợp, Time-bound – Có thời hạn); **Lộ trình nghề nghiệp song song (Dual Ladder / Dual Career Path)** cho phép nhân sự giỏi phát triển theo hướng chuyên gia kỹ thuật sâu hoặc hướng quản lý/lãnh đạo với đãi ngộ và vị thế tương xứng.
+- **c. Khung năng lực (Competency Framework) & Khung quốc tế:** Hệ thống mô tả năng lực (kiến thức, kỹ năng, thái độ, kinh nghiệm, hành vi) cho từng vị trí làm chuẩn tuyển dụng, đào tạo, đánh giá và thăng tiến; các khung quốc tế nổi bật gồm **SFIA** (Skills Framework for the Information Age), **e-CF** (European e-Competence Framework) và **DigComp** (khung năng lực số của EU).
+
+## 2. Đào tạo, Phát triển lãnh đạo & Đánh giá nhân sự (8.3.3 – 8.3.5)
+- **a. Đào tạo và bồi dưỡng:** Công thức $\text{Nhu cầu đào tạo} = \text{Năng lực cần thiết} - \text{Năng lực hiện tại}$; kết hợp đào tạo nội bộ và đào tạo bên ngoài (cập nhật công nghệ mới, chuẩn quốc tế) + chứng chỉ nghề nghiệp (ITIL về dịch vụ, PMP/PRINCE2 về dự án) + học tập suốt đời.
+- **b. Phát hiện nhân tài & Kế hoạch kế nhiệm:** Phát hiện nhân tài bằng đánh giá hiệu suất kết hợp tiềm năng (lãnh đạo cần tư duy chiến lược, giao tiếp, dẫn dắt chứ không nhất thiết giỏi kỹ thuật nhất); Kế hoạch kế nhiệm (Succession Planning) chuẩn bị sẵn người thay thế cho các vị trí trọng yếu (CIO, CTO, CDO, CISO) để tổ chức không bị đứt gãy.
+- **c. Đánh giá nhân sự CNTT:** Kết hợp Đánh giá theo năng lực (cách làm việc) + Đánh giá theo kết quả (MBO – Quản trị theo mục tiêu) + KPI theo vai trò (nhóm phần mềm dùng Velocity, Lead Time, Cycle Time; vận hành dùng uptime, thời gian sửa sự cố; quản lý dùng tỷ lệ thành công dự án, hài lòng nội bộ), gắn chặt với lương thưởng và thăng tiến.
+
+# IV. Các chức danh nghề nghiệp quản trị thông tin (8.4)
+
+## 1. Tam giác lãnh đạo cấp cao: CIO – CTO – CDO (8.4.1 – 8.4.3)
+- **a. CIO (Chief Information Officer — Giám đốc thông tin):** Chịu trách nhiệm cao nhất về chiến lược, quản trị và phát triển HTTT & nguồn lực CNTT; liên kết CNTT với mục tiêu kinh doanh, quản lý danh mục đầu tư, ngân sách và dẫn dắt thay đổi (Lộ trình: kỹ thuật/PM hoặc kinh doanh/BA → quản lý cấp trung → CIO → có thể lên CEO, COO, HĐQT).
+- **b. CTO (Chief Technology Officer — Giám đốc công nghệ):** Tập trung vào công nghệ cốt lõi, R&D, kiến trúc kỹ thuật tổng thể và phát triển sản phẩm/nền tảng số; đòi hỏi chiều sâu kỹ thuật rất cao.
+- **c. CDO (Chief Data Officer — Giám đốc dữ liệu):** Chịu trách nhiệm chiến lược dữ liệu, quản trị dữ liệu (dữ liệu chủ, siêu dữ liệu, chất lượng, bảo mật, quyền riêng tư) và khai thác giá trị kinh doanh từ dữ liệu (BI, AI).
+- **d. Phân biệt CIO vs. CDO:** CIO quản lý **hệ thống vận chuyển dữ liệu** (hạ tầng, ứng dụng, vận hành), còn CDO quản lý **giá trị của dữ liệu** (chất lượng, khai thác ra tiền) — mối quan hệ mang tính bổ trợ.
+
+## 2. Quản trị dự án HTTT: PMBOK – PRINCE2 – Agile
+- **a. PMBOK (do PMI phát hành) & PRINCE
+############Chương IX: Quản trị tri thức trong tổ chức
+## I. Tổng quan quản trị tri thức (9.1)
+- **Quản trị tri thức (KM) & Dòng chảy tri thức:**
+  - **KM:** Quá trình tạo lập, thu thập, tổ chức, lưu trữ, chia sẻ, sử dụng và phát triển tri thức nhằm đạt mục tiêu tổ chức *(đúng tri thức, đúng người, đúng nơi, đúng thời điểm)*.
+  - **Dòng chảy tri thức:** Sự vận động, trao đổi và sử dụng tri thức liên tục giữa các cá nhân, nhóm/cộng đồng chuyên môn và toàn tổ chức để tạo giá trị.
+- **Tri thức hiện (Explicit) vs. Tri thức ẩn (Tacit):**
+  - **Tri thức hiện:** Hữu hình, dễ diễn đạt, ghi chép, chuẩn hóa và tái sử dụng *(văn bản, sổ tay, quy trình, CSDL, bằng sáng chế)*.
+  - **Tri thức ẩn:** Gắn với cá nhân *(kinh nghiệm, trực giác, kỹ năng, bí quyết)*, khó văn bản hóa và dễ thất thoát khi nhân sự nghỉ việc.
+- **Mô hình SECI (Nonaka & Takeuchi — Vòng xoáy tri thức):**
+  1. **Xã hội hóa (Socialization — Ẩn → Ẩn):** Truyền kinh nghiệm trực tiếp qua quan sát, làm việc nhóm, mentoring, coaching, cộng đồng thực hành (*CoP*).
+  2. **Ngoại hóa (Externalization — Ẩn → Hiện):** Diễn đạt kinh nghiệm thành tài liệu, mô hình, sơ đồ, cẩm nang, bài học kinh nghiệm *(giai đoạn quan trọng nhất để biến tri thức cá nhân thành tài sản chung)*.
+  3. **Kết hợp (Combination — Hiện → Hiện):** Tổng hợp, phân loại, liên kết nhiều nguồn tri thức hiện thành tri thức mới giá trị hơn *(cẩm nang chuẩn, khai phá dữ liệu, kho tri thức)*.
+  4. **Nội hóa (Internalization — Hiện → Ẩn):** Học đi đôi với hành từ tài liệu/quy trình *(LMS, VR/AR, thực hành)* để biến thành kỹ năng thực tế của bản thân.
+
+## II. Tạo lập và chia sẻ tri thức (9.2)
+- **Tạo lập, Khuyến khích & Nền tảng chia sẻ:**
+  - **Tạo lập tri thức:** Quá trình mang tính xã hội thông qua học tập, trải nghiệm, tương tác và đổi mới sáng tạo.
+  - **Cơ chế khuyến khích:** Kết hợp vật chất *(thưởng, đãi ngộ)* và phi vật chất *(tôn vinh, giao vai trò chuyên gia/cố vấn, cơ hội phát triển)* — tránh thưởng theo số lượng tài liệu để không gây spam rác.
+  - **Nền tảng chia sẻ:** Cổng thông tin nội bộ, Wiki/cơ sở tri thức, công cụ cộng tác *(Teams, Slack)*, Cộng đồng thực hành *(CoP)* và nền tảng tích hợp.
+- **4 nhóm rào cản chia sẻ tri thức:**
+  1. **Cá nhân:** Giữ tri thức làm *"quyền lực riêng"*, ngại bị đánh giá, thiếu thời gian.
+  2. **Văn hóa / Tổ chức:** Thiếu tin tưởng, cạnh tranh nội bộ, lãnh đạo không làm gương.
+  3. **Công nghệ:** Hạ tầng lạc hậu, dữ liệu phân tán ở email/ổ cá nhân, khó dùng và tìm kiếm kém.
+  4. **Cấu trúc tổ chức:** Phân cấp nhiều tầng duyệt, phòng ban tách biệt tạo *"ốc đảo"* tri thức, phụ thuộc vài chuyên gia chủ chốt.
+## III. Lưu giữ và bảo tồn tri thức (9.3)
+- **Ưu tiên thu thập, Chuẩn hóa & Mã hóa:**
+  - **Ưu tiên:** Chỉ thu thập tri thức phục vụ quy trình cốt lõi, tri thức chuyên gia, bài học dự án/sự cố, tri thức thị trường/khách hàng — đặc biệt tri thức giá trị cao nằm ở ít cá nhân.
+#####CHƯƠNG X:An toàn thông tin và đạo đức số trong CNTT
+## I. Những vấn đề an toàn thông tin (10.1)
+- **Mô hình CIA & Rủi ro ATTT:**
+  - **Mô hình CIA:** **Confidentiality** *(Bí mật — chống rò rỉ/truy cập trái phép)*, **Integrity** *(Toàn vẹn — chống sửa đổi/làm giả trái phép)*, **Availability** *(Sẵn sàng — bảo đảm truy cập kịp thời, chống gián đoạn/DDoS)*.
+  - **Chuỗi rủi ro:** Tài sản thông tin *(5 nhóm: Dữ liệu/thông tin giá trị nhất, Phần mềm, Phần cứng, Dịch vụ/hạ tầng, Tài sản vô hình)* → **Lỗ hổng** *(kỹ thuật, quy trình, con người — mắt xích yếu nhất)* + **Mối đe dọa** *(bên ngoài/bên trong; con người/kỹ thuật/môi trường)* → **Sự cố ATTT** → **Thiệt hại**. *(Lưu ý: mối đe dọa + lỗ hổng chưa hẳn là sự cố nếu không khai thác thành công).*
+  - **4 chiến lược xử lý rủi ro:** **Giảm thiểu** *(phổ biến nhất)*; **Tránh**; **Chuyển giao** *(thuê ngoài, bảo hiểm mạng)*; **Chấp nhận** *(khi chi phí kiểm soát > lợi ích)*.
+- **Chính sách, Tiêu chuẩn, ISMS & Văn hóa ATTT:**
+  - **Chính sách ATTT:** Nguyên tắc định hướng cao nhất của tổ chức; đi kèm các chuẩn/khung như **ISO/IEC 27001** *(ISMS)*, **ISO/IEC 27002** *(kiểm soát)*, **ISO/IEC 27005** *(rủi ro)*, **NIST CSF**, **CIS Controls**.
+  - **ISMS & Văn hóa ATTT:** **ISMS** quản trị tổng thể *(con người, quy trình, công nghệ, rủi ro)* theo chu trình **PDCA**; **Văn hóa ATTT** giảm lỗi con người qua nhận thức *(phishing, social engineering)*, trách nhiệm, cam kết lãnh đạo, đào tạo, diễn tập và cơ chế khuyến khích/báo cáo.
+- **Kiểm soát & Phòng thủ nhiều lớp (Defense-in-Depth):**
+  - **3 nhóm kiểm soát:** **Hành chính** *(chính sách, quy trình, nhân sự, đào tạo, kiểm toán)*; **Kỹ thuật** *(truy cập, mã hóa, tường lửa, IDS/IPS, chống mã độc, bản vá)*; **Vật lý** *(ra vào phòng máy chủ, camera, điện/UPS, môi trường, hủy thiết bị)*.
+  - **Phòng thủ nhiều lớp (7 lớp):** Chính sách & quản trị → Con người → Vật lý → Mạng → Hệ thống → Ứng dụng → Dữ liệu. Kết hợp nguyên tắc **Phân tách nhiệm vụ**, **Zero Trust**, **Secure/Privacy by Design**, **DevSecOps** và **AI/ML**.
+## II. Các biện pháp kiểm soát kỹ thuật cốt lõi (10.2)
+- **Quản trị danh tính & truy cập (IAM, MFA, PAM, PoLP):**
+  - **Xác thực (Authentication):** 3 yếu tố — Kiến thức *(mật khẩu, PIN)*, Sở hữu *(OTP, thẻ, khóa cứng)*, Sinh trắc học *(vân tay, khuôn mặt)*; dùng **≥ 2 yếu tố** là **MFA**. **Phân quyền (Authorization):** Cấp quyền theo vai trò/chức năng.
+  - **IAM:** Quản lý vòng đời danh tính, xác thực, phân quyền, **SSO** và liên kết danh tính *(SAML, OAuth 2.0, OpenID Connect)*.
+  - **PAM:** Kiểm soát chặt tài khoản đặc quyền *(admin hệ thống, CSDL, mạng)*.
+  - **PoLP:** Chỉ cấp quyền tối thiểu đủ làm việc để thu hẹp bề mặt tấn công và hạn chế lây lan mã độc.
+- **Mã hóa & Bảo vệ dữ liệu:**
+  - **Thuật toán:** **Đối xứng** *(1 khóa chung, nhanh, hợp dữ liệu lớn — VD: AES)*; **Bất đối xứng** *(cặp khóa công khai/bí mật, hợp trao đổi khóa, chữ ký số, PKI — VD: RSA, ECC)*.
+  - **3 trạng thái dữ liệu:** **At rest** *(mã hóa lưu trữ, phân loại dữ liệu, sao lưu, log)*; **In transit** *(HTTPS/TLS, SSH, VPN, TLS mail)*; **In use** *(Confidential Computing, Homomorphic Encryption)*.
+  - **Vòng đời khóa (6 bước):** Tạo → Lưu trữ *(HSM)* → Phân phối → Sử dụng *(tách mục đích)* → Luân chuyển định kỳ → Thu hồi & hủy.
+- **Giám sát, Ứng phó sự cố & Sao lưu:**
+  - **Giám sát:** **IDS** *(NIDS/HIDS — cảnh báo xâm nhập)*; **IPS** *(chặn tự động)*; **SIEM** *(gom & phân tích tương quan log, giảm cảnh báo giả)*; **SOC** *(trung tâm giám sát & ứng phó 24/7)*.
+  - **Ứng phó sự cố (6 bước):** Chuẩn bị → Phát hiện & phân tích → Khoanh vùng & ngăn chặn → Loại bỏ nguyên nhân → Khôi phục → Rút kinh nghiệm.
+  - **Sao lưu 3-2-1 & Chỉ tiêu phục hồi:** **3 bản sao**, **2 loại phương tiện**, **1 bản off-site** *(chống ransomware)*. **RTO** là thời gian tối đa khôi phục hệ thống; **RPO** là lượng dữ liệu tối đa chấp nhận mất tính theo thời gian *(VD: RPO = 15 phút → sao lưu ≤ 15 phút/lần)*.
+  - **BCP vs. DRP & Trung tâm dự phòng:** **DRP** khôi phục hệ thống CNTT; **BCP** duy trì toàn bộ hoạt động tổ chức. Trung tâm dự phòng gồm **Cold Site** *(rẻ, phục hồi chậm)*, **Warm Site** *(có sẵn một phần thiết bị, đồng bộ định kỳ)*, **Hot Site** *(đồng bộ gần thời gian thực, đắt nhất, gián đoạn ngắn nhất)* hoặc **DRaaS**.
+## III. Đạo đức số và trách nhiệm trong CNTT (10.3)
+- **Quyền riêng tư, Dữ liệu cá nhân & SHTT:**
+  - **Quyền riêng tư:** Quyền kiểm soát dữ liệu cá nhân; tiêu biểu có **GDPR**, **CCPA**, và tại Việt Nam là **Nghị định 13/2023/NĐ-CP** *(cùng Luật An ninh mạng, Luật Giao dịch điện tử)*. Phân biệt **dữ liệu cá nhân cơ bản** và **nhạy cảm** *(sức khỏe, sinh trắc học, tài chính, định vị chính xác...)*.
+  - **6 nguyên tắc xử lý dữ liệu cá nhân:** Hợp pháp; Minh bạch; Giới hạn mục đích; Giảm thiểu dữ liệu; Bảo đảm an toàn; Giới hạn thời gian lưu giữ — gắn với **Privacy by Design** & **Privacy by Default**.
+  - **3 quyền dữ liệu:** Sở hữu, Kiểm soát, Sử dụng *(có thể thuộc các chủ thể khác nhau)*.
+  - **4 nhóm SHTT trong CNTT:** **Quyền tác giả** *(bảo hộ thể hiện mã, không bảo hộ ý tưởng/thuật toán)*, **Sáng chế**, **Nhãn hiệu**, **Bí mật kinh doanh**.
+- **Đạo đức AI & Văn hóa đạo đức số:**
+  - **Khái niệm cốt lõi:** **Minh bạch thuật toán** *(giải thích được cách ra quyết định, tránh "hộp đen")*; **Human Accountability** *(con người chịu trách nhiệm cuối cùng)*; **Algorithmic Bias** *(thiên lệch kết quả do dữ liệu/quy trình huấn luyện)*.
+  - **7 nguyên tắc AI có trách nhiệm:** (1) Hợp pháp; (2) Tôn trọng quyền con người; (3) Công bằng & không phân biệt đối xử; (4) Minh bạch & khả năng giải thích; (5) An toàn & bảo mật; (6) Trách nhiệm giải trình; (7) Giám sát của con người.
+  - **Văn hóa đạo đức số:** Tự giác và trách nhiệm cá nhân kể cả khi chưa có quy định pháp luật rõ ràng; tránh vi phạm quyền riêng tư, lạm dụng quyền, deepfake, tin giả, bỏ qua kiểm thử bảo mật.
+- **Thuật ngữ thường gặp:**
+  - **Profiling:** Gom dữ liệu vẽ chân dung / dự đoán hành vi người dùng.
+  - **Targeting:** Phân phối quảng cáo / nội dung trúng nhóm đối tượng đã phân tích.
+  - **Spamming:** Gửi tin nhắn/email quảng cáo hàng loạt gây phiền.
+  - **Phishing:** Giả mạo uy tín gửi link lừa lấy mật khẩu / OTP.
+  - **Spyware:** Mã độc gián điệp theo dõi, đánh cắp thông tin âm thầm.
+  - **Trojan:** Mã độc ngụy trang dưới phần mềm hợp pháp/vô hại để lừa cài đặt.
+
+############ TRẮC NGHIỆM
+# Ngân hàng câu hỏi trắc nghiệm Quản trị nguồn lực thông tin
+
+## Ký hiệu & Số
+- **“Ai? Làm gì? Khi nào? Ở đâu?”** — Lập kế hoạch kinh doanh
+- **“Chọn phân đoạn hẹp của thị trường, tạo chất lượng tốt nhất, tốc độ nhanh nhất và giá cả tốt nhất cho riêng thị trường đó” là chiến lược cạnh tranh nào sau đây?** — Thị trường ngách
+- **“Dữ liệu? Lý do? Mạng? Sự kiện và thời điểm? Tiến trình?” là của bản kế hoạch nào?** — Lập kế hoạch HTTT
+- **“Khuyến khích sự trung thành của khách hàng hay nhà cung cấp như tặng các danh hiệu: khách hàng kim cương, nhà cung cấp vàng, đối tác chiến lược” là chiến lược cạnh tranh nào sau đây?** — Kiềm giữ khách hàng
+- **“Lợi thế của người đi đầu” là chiến lược cạnh tranh nào sau đây?** — Chiến lược thời gian
+- **4 bước của phương pháp Earl bao gồm:** — (1) Xác định mục tiêu công ty; (2) Xác định các CSF; (3) Phân rã các quy trình kinh doanh chính; (4) Xác định các HTTT và CNTT.
+
+---
+
+## A
+- **Ai là người chịu trách nhiệm “Dự báo xu hướng công nghệ, đánh giá và thử nghiệm những công nghệ mới” trong tổ chức, doanh nghiệp?** — Người quản trị những công nghệ mới (Manager of Emerging Technologies)
+- **Ai là người chịu trách nhiệm “Điều phối các công việc liên quan tới lập trình ứng dụng” trong tổ chức, doanh nghiệp?** — Người quản trị lập trình (Programming Manager)
+- **Ai là người chịu trách nhiệm “Điều phối và quản lý mạng dữ liệu và mạng tiếng nói” trong tổ chức, doanh nghiệp?** — Người quản trị viễn thông (Telecommunications Manager)
+- **Ai là người chịu trách nhiệm “Điều phối việc trợ giúp bảo hành toàn bộ hệ thống phần mềm gồm: hệ điều hành, chương trình tiện ích, ngôn ngữ lập trình, ...” trong tổ chức, doanh nghiệp?** — Người quản trị lập trình hệ thống (Systems Programming Manager)
+- **Ai là người chịu trách nhiệm “Giám sát và phát triển các chuẩn và các thủ tục để đảm bảo HTTT trong tổ chức hoạt động chính xác và có chất lượng” trong tổ chức, doanh nghiệp?** — Người quản trị bảo đảm chất lượng (Quality Assurance Manager)
+- **Ai là người chịu trách nhiệm “Lập kế hoạch chiến lược sử dụng các nguồn lực thông tin trên toàn tổ chức” trong tổ chức, doanh nghiệp?** — Giám đốc thông tin (CIO)
+- **Ai là người chịu trách nhiệm “Quản lý các HTTT trong toàn tổ chức và quản lý vận hành hàng ngày” trong tổ chức, doanh nghiệp?** — Giám đốc HTTT (IS Director)
+- **Ai là người chịu trách nhiệm “Phát triển kiến trúc mạng, phần cứng, phần mềm cho toàn tổ chức. Lập kế hoạch phát triển và thay đổi hệ thống” trong tổ chức, doanh nghiệp?** — Người quản trị kế hoạch HTTT (IS Planning Manager)
+- **Ai là người chịu trách nhiệm “Quản trị một dự án HTTT cụ thể” trong tổ chức, doanh nghiệp?** — Người quản trị dự án (Project Manager)
+- **Ai là người chịu trách nhiệm “Quản trị một HTTT cụ thể đang hoạt động” trong tổ chức, doanh nghiệp?** — Người quản trị hệ thống (Systems Manager)
+- **Ai là người chịu trách nhiệm “Quản trị mức tác nghiệp hàng ngày tất cả các mặt của HTTT trong các bộ phận chuyên biệt, nhà máy, các chức năng kinh doanh hoặc các đơn vị sản xuất” trong tổ chức, doanh nghiệp?** — Người quản trị tài khoản (Account Executive)
+- **Ai là người chịu trách nhiệm “Quản trị và điều phối mọi dự án bảo trì HTTT” trong tổ chức, doanh nghiệp?** — Người quản trị bảo trì (Maintenance Manager)
+- **Ai là người chịu trách nhiệm “Quản trị và điều phối tất cả các dự án HTTT mới” trong tổ chức, doanh nghiệp?** — Nhà quản lý phát triển (Development Manager)
+- **Ai là người chịu trách nhiệm “Theo dõi và kiểm soát các hoạt động tác nghiệp hàng ngày của trung tâm dữ liệu hoặc trung tâm máy tính” trong tổ chức, doanh nghiệp?** — Người quản trị vận hành (Operations Manager)
+- **Amazon.com là một ví dụ về** — B2C
+- **An toàn dữ liệu có thể hiểu là** — Ngăn chặn các truy cập trái phép, sai quy định từ trong ra hoặc từ ngoài vào
+
+---
+
+## B
+- **B2C là viết tắt của cụm từ nào?** — Business to Consumers (Doanh nghiệp với người tiêu dùng)
+- **Ba cấp quản lý chính trong một hệ thống doanh nghiệp được phân cấp** — Quản lý cấp cao, quản lý cấp trung và quản lý tác nghiệp (quản lý hoạt động)
+- **Ba hoạt động trong một hệ thống thông tin cung cấp cách tạo ra thông tin sử dụng cho hoạt động điều hành là:** — Đầu vào, xử lý và đầu ra
+- **Bằng cách nào các doanh nghiệp tăng cường quản trị quy trình kinh doanh?** — Bắt đầu từ lãnh đạo cao nhất; Mọi người đều phải tham gia; Rõ mục tiêu và hiểu biết về quy trình hiện thời; Thay đổi là liên tục; Thay đổi sẽ không được duy trì nếu thiếu sự nỗ lực và thúc ép định kỳ; Cải tiến là liên tục
+- **Bốn chiến lược chung để đối phó với lực lượng cạnh tranh có khả thi bằng cách sử dụng CNTT là** — Dẫn đầu về chi phí thấp, khác biệt hóa sản phẩm, tập trung vào phân khúc thị trường, và khách hàng và nhà cung cấp thân thiện
+- **Bốn loại thay đổi cơ cấu tổ chức kích hoạt bằng CNTT, theo thứ tự rủi ro ít nhất đến nhiều nhất là:** — Tự động hóa, Hợp lý hóa các thủ tục, Thiết kế lại quy trình kinh doanh (Tái cấu trúc), Chuyển đổi mô hình
+- **BSP là viết tắt của cụm từ tiếng Anh nào?** — Business System Planning
+- **BSP cung cấp cách tiếp cận nào?** — Có cấu trúc
+- **BSP gồm 4 bước quy trình nào?** — (1) Xây dựng các tài liệu về các hoạt động kinh doanh; (2) Xác định các quy trình kinh doanh; (3) Xác định dữ liệu cần thiết hỗ trợ các quy trình kinh doanh; (4) Xác định kiến trúc thông tin.
+- **Bước nào sau đây không phải của phương pháp Earl?** — Xác định kiến trúc thông tin
+
+---
+
+## C
+- **Các bước lập kế hoạch phát triển nghề nghiệp?** — 1. Đặt mục tiêu lớn và chia để trị. 2. Bổ sung các kỹ năng cần thiết cho sự nghiệp. 3. Không mừng quá sớm với thành công và nản chí trước thất bại. 4. Luôn cố gắng để đạt mục tiêu.
+- **Các câu hỏi về: “Dữ liệu? Lý do? Mạng? Sự kiện và thời điểm? Tiến trình?” là của bản kế hoạch nào?** — Kế hoạch HTTT
+- **Các câu hỏi về: “Làm gì? Lý do? Ai? Ở đâu? Khi nào? Như thế nào?” là của bản kế hoạch nào?** — Kế hoạch kinh doanh
+- **Các chi phí phát sinh bởi một công ty cho việc giám sát và động viên nhà quản lý để nhà quản lý cống hiến hết sức lực cho công ty được gọi là** — Chi phí đại diện
+- **Các chi phí phát sinh bởi một khách hàng hoặc công ty cho tiêu tốn thời gian và nguồn lực khi thay đổi từ một nhà cung cấp hoặc một hệ thống này sang một nhà cung cấp cạnh tranh hoặc một hệ thống cạnh tranh khác được gọi là:** — Chi phí chuyển đổi
+- **Các chiến lược cạnh tranh mà O’Brien và Marakas đưa ra là** — Chi phí thấp, khác biệt hóa sản phẩm, đổi mới, tăng trưởng và liên minh
+- **Các chiến lược cạnh tranh do Neuman, Wiseman và Frezel đã đưa ra bao gồm: Rào cản, Định hướng khách hàng, Hiệu quả tác nghiệp, Kiềm giữ khách hàng, Thời gian sớm, Tăng phí chuyển đổi và chiến lược nào sau đây?** — Thị trường ngách
+- **Các chiến lược cạnh tranh mà các tác giả Neuman, Wiseman và Frezel đưa thêm ra trên cơ sở các chiến lược cạnh tranh của O’Brien & Marakas là:** — Rào cản, Định hướng khách hàng, Thị trường ngách, Hiệu quả tác nghiệp, Kiềm giữ khách hàng, Thời gian sớm, Tăng phí chuyển đổi.
+- **Các chiến lược cạnh tranh O'Brien & Marakas đưa ra bao gồm: Chi phí thấp, Đổi mới, Tăng trưởng, Liên minh và chiến lược nào sau đây?** — Khác biệt hóa sản phẩm
+- **Các chức danh “Quản trị bảo đảm chất lượng; Quản trị trang Web; Quản trị viễn thông; Quản trị tài khoản” thuộc nhóm chức danh nào sau đây?** — Cán bộ quản lý nguồn lực thông tin.
+- **Các chức danh “Thao tác viên hệ thống; Kỹ thuật viên; Chuyên viên huấn luyện; Chuyên viên đồ họa” thuộc nhóm chức danh nào sau đây?** — Chuyên viên hệ thống thông tin.
+- **Các chức năng của quản trị tri thức, theo Ruggles và Holtshouse gồm:** — Tạo ra tri thức mới; Tiếp cận các tri thức giá trị từ nguồn bên ngoài; Sử dụng tri thức có thể tiếp cận để ra quyết định; Nhúng tri thức vào các quá trình, sản phẩm và dịch vụ; Trình bày tri thức trong tài liệu, trong các cơ sở dữ liệu, cơ sở tri thức; Tạo thuận lợi cho tri thức phát triển thông qua văn hóa và khuyến khích; Chuyển tri thức đã có vào các bộ phận khác nhau của tổ chức; Đo lường giá trị của tài sản tri thức và tác động của quản trị tri thức.
+- **Các công ty sử dụng một chiến lược nào để cung cấp một sản phẩm hoặc dịch vụ chuyên biệt cho việc thu hẹp thị trường mục tiêu hơn đối thủ cạnh tranh** — Phân khúc thị trường
+- **Các công việc tổ chức/doanh nghiệp cần làm khi thực hiện mua sắm các nguồn lực thông tin?** — 7 bước: Thành lập tiểu ban mua sắm đấu thầu - Dựa vào kế hoạch nguồn lực thông tin viết đặc tả chức năng và dự báo giá - Lựa chọn nhà cung cấp - Thương thảo và ký kết hợp đồng cung cấp - Theo dõi, giám sát thực hiện hợp đồng - Nghiệm thu và thanh lý hợp đồng - Vào sổ thiết bị của tổ chức/doanh nghiệp
+- **Các dự án CNTT trong doanh nghiệp được chia thành những cấp nào sau đây?** — (1) Cấp chức năng; (2) Cấp đơn vị chức năng và liên đơn vị chức năng; (3) Cấp toàn doanh nghiệp.
+- **Các hệ thống thông tin như: Quản lý kho tự động (Inventory System), hệ thống xử lý hoàn chỉnh (E-Fulfilment), quản lý phân phối (Distribution Management System), hệ thống xếp và giao hàng (Shipping System) phục vụ cho hoạt động nào trong chuỗi giá trị?** — Hoạt động hậu cần đầu ra
+- **Các hệ thống thông tin tự động hóa phân xưởng (Factory Floor Automation) phục vụ cho hoạt động nào trong chuỗi giá trị?** — Hoạt động tác nghiệp
+- **Các HTTT định giá sản phẩm (Product Pricing System), điểm bán hàng (Point-of-Sale), quản lý bán hàng (Sales Management System) phục vụ cho hoạt động nào trong chuỗi giá trị?** — Hoạt động Marketing & Bán hàng
+- **Các kỹ năng và tố chất cần thiết của nhân lực thông tin?** — Kỹ năng mềm - Kỹ năng làm việc nhóm - Kỹ năng ngoại ngữ - Kỹ năng tự học - Sức khỏe
+- **Các kỹ thuật cho phương pháp Method/1 lập kế hoạch HTTT chiến lược không bao gồm** — Phân tích rủi ro (gồm DFD, ma trận, phân rã)
+- **Các lĩnh vực góp phần cho cách tiếp cận hệ thống thông tin theo hướng kỹ thuật là** — Hoạt động nghiên cứu, khoa học quản lý, khoa học máy tính
+- **Các lĩnh vực góp phần cho cách tiếp cận hệ thống thông tin theo hướng hành vi là** — Tâm lý học, kinh tế học, xã hội học
+- **Các loại phần mềm được tạo ra và cập nhật bởi một cộng đồng trên toàn thế giới của các lập trình viên mang tính có sẵn và miễn phí được gọi là** — Phần mềm mã nguồn mở
+- **Các mã sinh viên và tên sinh viên là ví dụ về loại nguồn lực thông tin nào** — Dữ liệu
+- **Các mục tiêu đi kèm với hệ thống mới là:** — Tiến độ, Chi phí, Công nghệ, Chính sách
+- **Các mức tư duy do Lorin Anderson đề xuất (1999)** — 1. Nhớ/Biết 2. Hiểu 3. Vận dụng 4. Phân tích 5. Đánh giá 6. Sáng tạo
+- **Các nhân tố chính của kiến trúc HTTT (ISA) bao gồm:** — Mục tiêu kinh doanh; Mô hình kinh doanh; Mô hình HTTT; Mô hình công nghệ; Xác định công nghệ; HTTT.
+- **Các nhiệm vụ chính cần thực hiện trong phân tích vấn đề của doanh nghiệp khi thực hiện tái thiết quy trình kinh doanh dựa trên CNTT?** — 1. Nghiên cứu miền vấn đề, 2. Phân tích vấn đề và cơ hội, 3. Phân tích quy trình kinh doanh, 4. Thiết lập các mục tiêu tăng cường của HTTT cho QTKD, 5. Cập nhật kế hoạch dự án, 6. Trình bày những phát hiện và khuyến nghị
+- **Các nỗ lực cần thiết để tìm kiếm một sản phẩm phù hợp được gọi là** — Chi phí tìm kiếm
+- **Các pha chính tham gia trong chu trình quản trị tri thức bao gồm:** — Tạo ra tri thức mới; Hợp thức hóa tri thức; Chia sẻ tri thức; Tiếp cận tri thức; Áp dụng và sử dụng lại tri thức trong tổ chức và giữa các tổ chức
+- **Các quy trình kinh doanh là tập hợp các:** — Công việc
+- **Các quyền truy cập tối đa nên dành cho user là** — Đủ để thực hiện các công việc theo chức năng nhiệm vụ được giao
+- **Các sản phẩm đầu ra của HTTT và các ứng dụng trên HTTT chủ yếu cung cấp cho nhóm người nào sau đây sử dụng?** — Người sử dụng cuối (End User).
+- **Các tổ chức và các quy trình của một công ty phân phối và cung cấp sản phẩm cho khách hàng cuối cùng là** — Phần hạ lưu của chuỗi cung ứng
+- **Các trang mạng xã hội như Zalo, Facebook, Twitter, Instagram,... trợ giúp đắc lực cho khâu nào của chuỗi giá trị?** — Dịch vụ và trợ giúp hậu mãi
+- **CAD là viết tắt của cụm từ tiếng Anh nào và có vai trò gì?** — Computer Aided Design - Trợ giúp thiết kế sản phẩm mới, thử nghiệm và demo với khách hàng
+- **CAM là viết tắt của cụm từ tiếng Anh nào và có vai trò gì?** — Computer Aided Manufacturing - Hệ thống thông tin sản xuất dựa trên CNTT - Tạo nên sự khác biệt trên từng sản phẩm
+- **CAS là viết tắt của cụm từ tiếng Anh nào?** — Critical Assumption Set (Tập giả định quan trọng)
+- **CDS là viết tắt của cụm từ tiếng Anh nào?** — Critical Decision Set (Tập quyết định quan trọng)
+- **Chi phí của đầu tư CNTT bao gồm những khoản mục nào sau đây?** — Chi phí cho các yếu tố phần cứng, phần mềm, cơ sở dữ liệu, truyền thông; Chi phí đào tạo huấn luyện, bảo hiểm; Chi phí thay đổi quy trình kinh doanh, thay đổi tổ chức; Chi phí rủi ro; Chi phí sử dụng không gian, điện nước.
+- **Chi phí thấp, khác biệt hóa sản phẩm là chiến lược cạnh tranh của tác giả nào dưới đây?** — O'Brien & Marakas
+- **Chiến lược cạnh tranh định hướng khách hàng sử dụng HTTT nào sau đây?** — Hệ thống thông tin CRM (Customer Relationship Management)
+- **Chiến lược cạnh tranh thời gian sử dụng HTTT nào sau đây?** — Hệ thống thông tin Just-In-Time
+- **Chiến lược định hướng khách hàng được thực hiện như thế nào?** — Tập trung vào việc làm cho khách hàng hạnh phúc, coi khách hàng là vua.
+- **Chiến lược kiềm giữ khách hàng (Giữ chân khách hàng) được thực hiện như thế nào?** — Khuyến khích sự trung thành của khách hàng hay nhà cung cấp như tặng các danh hiệu: khách hàng kim cương, nhà cung cấp vàng, đối tác chiến lược.
+- **Chiến lược tăng trưởng là gì?** — Là mở rộng năng lực sản xuất công ty, mở rộng thị trường toàn cầu, đa dạng hóa sản phẩm hoặc dịch vụ mới.
+- **Chiến lược thị trường ngách là gì?** — Là chọn phân đoạn hẹp của thị trường, tạo chất lượng tốt nhất, tốc độ nhanh nhất và giá cả tốt nhất cho riêng thị trường đó
+- **Chính sách an toàn thông tin là gì** — Là một văn bản viết, trong đó quy định rõ những gì là được phép và những gì là không được phép đối với việc sử dụng thông tin trong tổ chức, những hình thức xử lý tương ứng nếu vi phạm các điều khoản trong văn bản này.
+- **Chọn khái niệm đúng về Lập kế hoạch HTTT chiến lược** — Là quá trình xác định một danh mục đầu tư các ứng dụng dựa trên nền tảng máy tính để giúp tổ chức đạt được mục tiêu kinh doanh.
+- **Chọn từ tiếng Anh chỉ Tính chính xác của thông tin** — Accurate
+- **Chọn từ tiếng Anh chỉ Tính mềm dẻo của thông tin:** — Flexibility
+- **Chọn từ tiếng Anh chỉ Tính ổn định của thông tin:** — Stability
+- **Chọn từ tiếng Anh chỉ Tính sẵn sàng của thông tin:** — Availability
+- **Chọn từ tiếng Anh chỉ Tính thích hợp của thông tin:** — Relevance
+- **Chuỗi cung ứng đồng thời được thực hiện bằng công nghệ nào?** — Internet
+- **CIO (Chief Information Officer) là chức danh nào sau đây?** — Giám đốc thông tin
+- **CIS là viết tắt của cụm từ tiếng Anh nào?** — Critical Information Set (Tập thông tin quan trọng)
+- **Có bao nhiêu chiến lược cạnh tranh do cả O’Brien & Marakas và Neuman, Wiseman & Frezel đã đưa ra?** — 12 chiến lược cạnh tranh
+- **Có nhiều phương pháp để lập kế hoạch HTTT chiến lược, một trong các phương pháp đó là BSP. Hỏi BSP viết tắt của từ Tiếng Anh nào sau đây?** — Business System Planning
+- **Có nhiều phương pháp để lập kế hoạch HTTT chiến lược, một trong các phương pháp đó là CSF. Hỏi CSF viết tắt của từ Tiếng Anh nào sau đây?** — Critical Success Factors
+- **Cơ sở các chiến lược cạnh tranh của O'Brien & Marakas là?** — Chi phí thấp, khác biệt hóa sản phẩm, đổi mới, tăng trưởng, liên minh
+- **Công cụ chính để biểu diễn các quá trình riêng lẻ của hệ thống và các luồng dữ liệu giữa chúng là:** — Sơ đồ luồng dữ liệu
+- **Công nghệ gì sử dụng máy tính để tổng hợp số liệu từ các nguồn khác nhau để tạo ra hồ sơ điện tử của các thông tin chi tiết về cá nhân** — Profiling
+- **Công nghệ nào thay đổi triệt để bối cảnh kinh doanh và môi trường** — Đột phá
+- **CRM là viết tắt của cụm từ tiếng Anh nào?** — Customer Relationship Management (Hệ thống quản lý quan hệ khách hàng)
+- **CSF (các yếu tố đảm bảo thành công) cung cấp văn cảnh lập kế hoạch theo mấy lĩnh vực?** — 3 lĩnh vực (thông tin, quyết định, giả định)
+- **CSF (các yếu tố đảm bảo thành công) phụ thuộc thời gian nghĩa là:** — Theo thời gian các sự kiện mới nảy sinh có thể dẫn đến các thay đổi lớn trong các CSF.
+- **CSF giúp nhà quản lý xác định điều gì?** — Nhu cầu thông tin
+- **CSF là phương pháp lập kế hoạch HTTT chiến lược thông qua những yếu tố đảm bảo thành công. Hỏi tối đa là bao nhiêu yếu tố?** — 7 yếu tố
+
+---
+
+## D & Đ
+- **Dự án CNTT ở cấp chức năng thực hiện những nhiệm vụ nào sau đây?** — Xử lý thông tin, tính toán nâng cao hiệu suất thực hiện chức năng nhiệm vụ của mỗi cán bộ, nhân viên ... của doanh nghiệp.
+- **Đặc tả phần mềm gồm** — Đặc tả phần mềm có 2 phần: Đặc tả chức năng (những chức năng nghiệp vụ nó có thể làm được) và đặc tả phi chức năng (độ an toàn, khả năng phục hồi, độ lớn của dữ liệu, thời gian trả kết quả,...)
+- **Đặc trưng của mô hình E-R sau chuẩn hóa** — Không chứa các liên kết nhiều : nhiều (chỉ chứa các liên kết một : một và một : nhiều)
+- **Đặc trưng của tri thức?** — Việc sử dụng tri thức không làm giảm đi giá trị của chúng; Sự chuyển giao tri thức không làm tri thức mất đi; Tri thức rất phong phú nhưng khả năng sử dụng lại rất hạn chế
+- **Đâu là nhược điểm của các dịch vụ thư điện tử trên web (webmail)** — Tổng dung lượng tệp tin bị giới hạn
+- **Đầu tư cho các hệ thống thông tin quản lý tài chính, quản lý khách hàng, quản lý nhân lực, quản trị thiết bị, quản trị vận hành, ... là đầu tư cho dự án CNTT ở cấp nào sau đây?** — Cấp đơn vị chức năng và liên kết đơn vị cấp chức năng.
+- **Đầu tư cho CNTT ở doanh nghiệp tác động như thế nào đối với các quy trình kinh doanh** — Nâng cao hiệu suất của các quy trình kinh doanh
+- **Đầu tư dự án CNTT trong doanh nghiệp ở cấp chức năng là đầu tư vào danh mục sản phẩm nào sau đây?** — Đầu tư cho máy tính cá nhân nối mạng Internet, các phần mềm tin học văn phòng, các phần mềm phân tích dữ liệu số, phần mềm thiết kế sản phẩm, lập kế hoạch.
+- **Đầu tư dự án CNTT trong doanh nghiệp ở cấp toàn doanh nghiệp là đầu tư vào danh mục sản phẩm nào sau đây?** — Đầu tư cho hệ thống thông tin quản lý tổng thể doanh nghiệp (ERP), hạ tầng CNTT và truyền thông, kiến trúc thông tin quản lý cấp doanh nghiệp.
+- **Đầu tư hệ thống mạng LAN với tư cách một mạng Intranet hoặc mạng Extranet là đầu tư cho dự án CNTT ở cấp nào sau đây?** — Cấp đơn vị chức năng và liên kết đơn vị cấp chức năng.
+- **Đầu tư về an toàn, an ninh, độ sẵn sàng của các hệ thống thông tin là đầu tư cho dự án CNTT ở cấp nào sau đây?** — Cấp toàn doanh nghiệp.
+- **Để dễ quản lý và thực hiện, người ta chia các dự án CNTT trong doanh nghiệp thành bao nhiêu cấp?** — 3 cấp (Cấp chức năng; Cấp đơn vị chức năng và liên kết đơn vị chức năng; Cấp toàn doanh nghiệp)
+- **Để quản lý các mối quan hệ với khách hàng của bạn, bạn sẽ sử dụng hệ thống thông tin gì?** — CRM
+- **Để sử dụng HTTT có hiệu quả yêu cầu có sự hiểu biết về các khía cạnh** — Tổ chức, quản lý và CNTT áp dụng cho hệ thống
+- **Để trả lời câu hỏi dự án CNTT có bền vững hay không cần xác định điều gì?** — Xác định Chi phí bỏ ra và Phần bù lại được chuyển từ kết quả kinh doanh sang.
+- **Điểm khác biệt về cách thức tiếp cận giữa phương pháp 6 Sigma và TQM là:** — 6 Sigma: Ưu tiên giải quyết những vấn đề cụ thể được chọn lựa theo mức độ ưu tiên có tính chiến lược của công ty và những vấn đề đang gây nên những khuyết tật nổi trội. TQM: Áp dụng một hệ thống chỉ tập trung vào vấn đề chất lượng bao quát cho tất cả các quy trình kinh doanh của công ty.
+- **Điều gì sau đây là trở ngại lớn nhất trong việc giúp sự hợp tác giữa các nhân viên của các công ty khác nhau ở khoảng cách xa nhau?** — Văn hóa doanh nghiệp
+- **Điều nào sau đây không phải là một công cụ và kỹ thuật để an toàn thông tin** — Hệ thống phát triển xâm nhập
+- **Điều nào sau đây không phải là một trong bốn loại hiện diện để được xem xét khi xây dựng một sự hiện diện thương mại điện tử?** — Công ty
+- **Điều nào sau đây không phải là một trong các vấn đề của môi trường tập tin truyền thống** — Nhất quán dữ liệu
+- **Điều nào sau đây không phải là một trong những thay đổi hiện nay đang diễn ra trong công nghệ của hệ thống thông tin?** — Tăng trưởng trong nền tảng PC
+- **Điều nào sau đây không phải là một trong những xu hướng công nghệ chủ đạo nâng cao vấn đề đạo đức** — Năng lực quản lý thiết bị
+- **Điều nào sau đây là không phải một xu hướng hiện tại của TMĐT?** — Ảo hóa
+- **Điều nào sau đây là những tính năng độc đáo của thương mại di động về khả năng biết được vị trí vật lý của người dùng tại một thời điểm cụ thể** — Sự định vị
+- **Định hướng khách hàng, Thị trường ngách là chiến lược cạnh tranh của tác giả nào sau đây?** — Neuman, Wiseman và Frezel
+- **Độ dài tối thiểu của mật khẩu nên như thế nào để đảm bảo độ an toàn:** — 8 ký tự
+- **Đối với nguồn lực dữ liệu và thông tin, khi mua sắm cần xác định rõ điều gì?** — 1. Dữ liệu và thông tin là hàng hóa nội dung số. Có nhiều cấp độ mua: chỉ đọc, có thể tải về ở một số định dạng tệp khác nhau. Có giới hạn hoặc không có giới hạn thời gian. 2. Các dữ liệu, thông tin kinh tế có nhiều cách thức mua bán khác nhau.
+
+---
+
+## E
+- **EDI là viết tắt của cụm từ tiếng Anh nào?** — Electronic Data Interchange (Trao đổi dữ liệu điện tử)
+- **ERP (Enterprise Resource Planning - Hoạch định nguồn lực doanh nghiệp) là đầu tư cấp nào?** — Toàn doanh nghiệp
+
+---
+
+## G
+- **G2B là mô hình giao dịch nào?** — Cơ quan nhà nước với doanh nghiệp (Government to Business)
+- **G2E, chữ E viết tắt của từ nào?** — Employees (Nhân viên)
+- **Giá trị của đầu tư CNTT bao gồm những khoản mục nào sau đây?** — Thu hồi vốn từ đầu tư (ROI); Đạt được chiến lược phát triển tổ chức; Tạo lợi thế cạnh tranh cho doanh nghiệp; Cung cấp thông tin cho quản lý; Đảm bảo cơ sở hạ tầng thông tin.
+- **Giai đoạn “Bắt đầu dự án” trong Quy trình quản lý dự án phần mềm là:** — Giai đoạn xác định các thông tin của một dự án mới bao gồm: Xác định mục tiêu/mục đích của dự án; mức độ cần thiết của dự án; phân tích các yêu cầu cần đạt được trong dự án; phân công trách nhiệm cho các nhân viên và bộ phận triển khai dự án.
+- **Giai đoạn “Giám sát và kiểm soát chất lượng dự án” trong Quy trình quản lý dự án phần mềm là:** — Giai đoạn người quản lý dự án cần theo dõi, rà soát và điều chỉnh lại tiến độ và khả năng thực hiện của dự án. Ngoài ra nhà quản lý cũng cần theo dõi các rủi ro, thay đổi, phát sinh trong quá trình triển khai. Từ đó, nhà quản lý dự án có thể kịp thời đưa ra những đề xuất điều chỉnh.
+- **Giai đoạn “Lên kế hoạch cho dự án” trong Quy trình quản lý dự án phần mềm là:** — Giai đoạn yêu cầu thiết lập phạm vi công việc của dự án, điều chỉnh lại mục tiêu và xác định đường đi tới mục tiêu đó.
+- **Giai đoạn “Nghiệm thu và đóng dự án” trong Quy trình quản lý dự án phần mềm là:** — Giai đoạn kiểm tra lại toàn bộ các thông tin, kết quả của các hạng mục của dự án đã thực hiện có đạt yêu cầu như mục tiêu đề ra ban đầu hay không. Từ đó, đánh giá dự án phần mềm có thành công hay không và tuyên bố kết thúc dự án.
+- **Giai đoạn “Triển khai dự án” trong Quy trình quản lý dự án phần mềm là:** — Giai đoạn những người được phân công trách nhiệm dự án thực hiện hoàn thành các công việc theo kế hoạch đã lập.
+- **Giai đoạn nào của quá trình ra quyết định phát hiện hay nhận ra một vấn đề, nhu cầu, hoặc cơ hội** — Nhận thức
+- **Giai đoạn nào sau đây không phải là một trong bốn giai đoạn của quy trình ra quyết định của Simon?** — Phân tích (4 giai đoạn của Simon gồm: Nhận thức, Thiết kế, Lựa chọn, Thực hiện)
+- **Giám đốc thông tin Tiếng Anh viết tắt là gì?** — CIO
+- **Giám sát tiến độ của những dự án HTTT lớn là vai trò ở cấp nào trong quản trị các nguồn lực thông tin?** — Các nhà quản lý cấp trung gian.
+- **Giám sát và hiệu chỉnh các hoạt động là chức năng nào của quản trị các nguồn lực thông tin?** — Kiểm soát
+- **Google không hỗ trợ cách tìm kiếm nào?** — Từ trái nghĩa
+
+---
+
+## H
+- **Hãy chọn hoạt động KHÔNG phải của phương pháp BSP lập kế hoạch HTTT chiến lược?** — Tìm hiểu thực tế và đánh giá hiện trạng
+- **Hãy chọn khái niệm đúng về Nguồn lực** — Nguồn lực là nguồn tái sử dụng được cung cấp để tạo ra một sản phẩm hay dịch vụ nào đó
+- **Hãy chọn mức độ cần thiết của CSF khi lập kế hoạch kinh doanh và lập kế hoạch HTTT chiến lược?** — Bắt buộc phải sử dụng
+- **Hệ thống CRM giúp doanh nghiệp có được mục tiêu kinh doanh nào?** — Thân thiện với khách hàng và nhà cung cấp
+- **Hệ thống hoạch định nhu cầu nguyên vật liệu (Material Requirement Planning) phục vụ cho hoạt động nào trong chuỗi giá trị?** — Hoạt động hậu cần đầu vào
+- **Hệ thống hoạch định nhu cầu nguyên vật liệu MRP, trong đó MRP được viết tắt bởi từ Tiếng Anh nào sau đây?** — Material Requirement Planning
+- **Hệ thống nào tạo điều kiện đưa ra giải pháp cho các vấn đề không cấu trúc của người ra quyết định làm việc cùng nhau như một nhóm.** — GDSS
+- **Hệ thống ra quyết định với tốc độ cao được phát triển nhanh chóng với các quyết định phân loại là:** — Có cấu trúc
+- **Hệ thống thông tin CAD (Computer Aided Design) được sử dụng cho chiến lược cạnh tranh nào sau đây?** — Chiến lược cạnh tranh đổi mới.
+- **Hệ thống thông tin CAM (Computer Aided Manufacturing) được sử dụng cho chiến lược cạnh tranh nào sau đây?** — Chiến lược cạnh tranh khác biệt hóa sản phẩm
+- **Hệ thống thông tin CRM (Customer Relationship Management) được sử dụng cho chiến lược cạnh tranh nào sau đây?** — Định hướng khách hàng
+- **Hệ thống thông tin Just-In-Time được sử dụng cho chiến lược cạnh tranh nào sau đây?** — Chiến lược cạnh tranh thời gian
+- **Hệ thống thông tin nào cho phép quản lý đưa ra quyết định tốt hơn về tổ chức và lập kế hoạch tìm nguồn cung ứng, sản xuất và phân phối.** — SCM
+- **Hệ thống thông tin nào sau đây được sử dụng để tạo sự khác biệt trên từng sản phẩm?** — Hệ thống thông tin CAM (Computer Aided Manufacturing)
+- **Hệ thống thông tin nào sau đây trợ giúp thiết kế sản phẩm mới, thử nghiệm và demo chúng với khách hàng?** — Hệ thống thông tin CAD (Computer Aided Design)
+- **Hệ thống thông tin nào thường là một nguồn dữ liệu quan trọng cho các hệ thống khác** — Hệ thống xử lý giao dịch (TPS)
+- **Hệ thống thông tin quản lý quan hệ khách hàng CRM, trong đó CRM được viết tắt bởi cụm từ Tiếng Anh nào sau đây?** — Customer Relationship Management
+- **Hệ thống thu thập dữ liệu từ các quá trình kinh doanh chính khác nhau và lưu trữ dữ liệu trong một kho lưu trữ dữ liệu duy nhất, toàn diện, có thể sử dụng bởi các bộ phận khác nhau của doanh nghiệp đó là hệ thống gì?** — Hệ thống doanh nghiệp (ERP)
+- **Hiểu biết kỹ thuật; Hiểu biết quản trị kinh doanh; Hiểu biết hệ thống là yêu cầu năng lực chuyên môn cơ bản đối với chức danh nào sau đây** — Chuyên viên HTTT
+- **Hiệu quả đầu tư cho CNTT được xem xét trên cơ sở nào?** — Trên cơ sở phân tích Giá trị thu được và Chi phí bỏ ra
+- **Hoạt động dịch vụ và trợ giúp hậu mãi trong chuỗi giá trị cần sự trợ giúp của HTTT nào sau đây?** — HTTT dịch vụ trực tuyến (Service & Support Online)
+- **Hoạt động hậu cần đầu ra trong chuỗi giá trị cần sự trợ giúp của HTTT nào sau đây?** — HTTT quản lý kho tự động (Inventory System), HTTT quản lý phân phối (Distribution Management System)
+- **Hoạt động hậu cần đầu vào trong chuỗi giá trị cần sự trợ giúp của HTTT nào sau đây?** — HTTT hoạch định nhu cầu nguyên vật liệu (Material Requirement Planning)
+- **Hoạt động Marketing và bán hàng trong chuỗi giá trị cần sự trợ giúp của HTTT nào sau đây?** — HTTT định giá sản phẩm (Product Pricing System)
+- **Hoạt động tác nghiệp trong chuỗi giá trị cần sự trợ giúp của HTTT nào sau đây?** — HTTT tự động hóa phân xưởng (Factory Floor Automation)
+- **HRIS là viết tắt của cụm từ tiếng Anh nào?** — Human Resource Information System (Hệ thống thông tin quản trị nhân sự)
+
+---
+
+## I
+- **Internet làm tăng khả năng mặc cả cho nhà cung cấp bằng cách** — Loại bỏ các nhà phân phối và các trung gian khác đứng giữa họ và người dùng
+- **Internet làm tăng khả năng thương lượng của khách hàng bằng cách:** — Làm cho thông tin có sẵn cho tất cả mọi người (Tạo ra cơ hội mới cho việc xây dựng cơ sở khách hàng trung thành)
+- **Internet làm tăng mối đe dọa từ những người mới bằng cách** — Giảm rào cản gia nhập
+- **ISA (Kiến trúc HTTT) là viết tắt của từ Tiếng Anh nào sau đây?** — Information System Architecture
+
+---
+
+## K
+- **Kế toán viên là nguồn nhân lực thông tin nào sau đây?** — Các chuyên gia kế toán
+- **Kết quả của các phép thao tác dữ liệu là:** — Quan hệ
+- **Khả năng cung cấp sản phẩm hoặc dịch vụ phù hợp cá nhân sử dụng các nguồn lực sản xuất tương tự như sản xuất số lượng lớn (đại trà) được gọi là:** — Cá thể hóa theo số đông
+- **Khẳng định nào sau đây là Đúng về nguồn lực thông tin?** — Nguồn lực thông tin gồm các quy trình kinh doanh, quy trình nghiệp vụ
+- **Khẳng định nào sau đây về CSFs (các yếu tố đảm bảo thành công) là ĐÚNG?** — Từ những yếu tố quan trọng nhất của sự thành công của kinh doanh → xác định các yếu tố quan trọng nhất của HTTT. (Lưu ý: Nếu đề bài đưa ra các phương án ngược chiều từ HTTT sang kinh doanh thì chọn: Cả 3 phương án trên đều SAI)
+- **Khẳng định nào sau đây về quản trị chiến lược các nguồn lực thông tin là ĐÚNG:** — Quản trị chiến lược các nguồn lực thông tin là nâng cao lợi thế cạnh tranh của tổ chức
+- **Khẳng định nào sau đây về sự tham gia của người sử dụng cuối cùng (End User) vào quá trình phát triển HTTT là đúng?** — Người sử dụng cuối cùng phải được tham gia vào quá trình phân tích, thiết kế và thử nghiệm hệ thống thông tin.
+- **Khâu cuối cùng trong chuỗi giá trị là:** — Dịch vụ và trợ giúp hậu mãi
+- **Khâu đầu tiên trong chuỗi giá trị là:** — Hậu cần đầu vào (Thứ tự chuỗi giá trị: Hậu cần đầu vào → Tác nghiệp → Hậu cần đầu ra → Bán hàng và Marketing → Dịch vụ và trợ giúp hậu mãi)
+- **Khi các thuộc tính tương tự trong các tập tin dữ liệu có liên quan có kiểu dữ liệu khác nhau, điều này được gọi là** — Không đồng nhất dữ liệu
+- **Khi đầu tư cho con người trong CNTT trong doanh nghiệp, mỗi một cán bộ, nhân viên, chuyên viên của doanh nghiệp cần phải được xem xét theo năng lực nào** — Năng lực quan hệ xã hội, năng lực chuyên môn, năng lực CNTT
+- **Khi không có được sự hiểu rõ hoặc không đồng ý về thủ tục ra quyết định, được cho là:** — Ad-hoc
+- **Khi một công ty mua trên thị trường những gì nó không thể làm được, các chi phí phát sinh được gọi là** — Chi phí giao dịch
+- **Khi mua sắm phần mềm, cần xác định rõ điều gì?** — Phần mềm có thể trang bị theo 3 hình thức: Mua sắm trên thị trường như là một sản phẩm hàng hóa thông thường, sử dụng phần mềm mã nguồn mở, thuê công ty ngoài thiết kế (tư vấn). Mỗi hình thức sẽ có những quy định riêng của luật mua sắm, đấu thầu. Đặc tả phần mềm là một công việc rất khó và tốn nhiều thời gian, cần chú ý sự tham gia tích cực của người sử dụng để viết đặc tả này.
+- **Khi mua sắm thiết bị phần cứng, cần xác định rõ điều gì?** — Yêu cầu đối với nhà cung cấp (chức năng kinh doanh, vốn pháp định, lịch sử hình thành và phát triển, năng lực nhân sự chuyên môn, thiết bị và hệ thống bảo trì, danh sách khách hàng cùng loại) và Đặc tả kỹ thuật của thiết bị (cấu hình, tốc độ xử lý, dung lượng bộ nhớ, kết nối mạng, độ phân giải, khả năng nâng cấp, tương thích với hệ thống đang có, độ ổn định, thời hạn bảo trì/bảo hành và giá cả).
+- **Khi xem xét dự án CNTT phải thực hiện từ những góc nhìn nào?** — Quy trình kinh doanh và khía cạnh bền vững CNTT
+- **Khối nào sau đây không thuộc quản trị các nguồn lực thông tin?** — Quản trị chiến thuật
+- **Khối nào trong quản trị các nguồn lực thông tin có nhiệm vụ quản trị các nguồn lực tham gia để đạt lợi thế cạnh tranh cho tổ chức?** — Quản trị chiến lược
+- **Khối nào trong quản trị các nguồn lực thông tin có nhiệm vụ quản trị cấu trúc tổ chức dựa trên các chức năng và quy trình kinh doanh trong doanh nghiệp?** — Quản trị tác nghiệp
+- **Khối nào trong quản trị các nguồn lực thông tin có nhiệm vụ quản trị dữ liệu, thông tin, phần cứng và phần mềm, mạng viễn thông?** — Quản trị nguồn lực
+- **Khối quản trị phân tán có nhiệm vụ nào sau đây?** — Quản trị việc sử dụng CNTT và các nguồn lực thông tin trong các đơn vị.
+- **Khung kiến trúc TOGAF được dùng cho các tổ chức doanh nghiệp loại nào sau đây?** — Tổ chức doanh nghiệp lớn như cấp ngành, cấp tập đoàn
+- **Kiến trúc HTTT có bao nhiêu nhân tố chính?** — 6 nhân tố
+- **Kiến trúc HTTT cung cấp cho nhà quản lý điều gì?** — Cung cấp khung cảnh cho nhà quản lý ra các quyết định thích hợp liên quan đến HTTT.
+- **Kiến trúc HTTT là gì?** — Là bản kế hoạch khái niệm thể hiện kiến trúc tương lai mong muốn của HTTT trong tổ chức.
+- **Kinh doanh thông minh được thiết kế để xác định các ảnh hưởng lớn của các thay đổi trong môi trường kinh doanh.** — Phân tích môi trường
+
+---
+
+## L
+- **Lập kế hoạch kinh doanh là** — Quá trình xác định mục đích, mục tiêu, ưu nhược điểm của công ty và phát triển những kế hoạch để đạt mục tiêu
+- **Loại hình nào của TMĐT đề cập đến các doanh nghiệp bán hàng hóa và dịch vụ điện tử cho cá nhân** — Thương mại điện tử B2C
+- **Loại khóa mật mã nào sau đây dễ bị bẻ khóa nhất?** — 40 bit
+- **Loại quyết định nào mà tiêu chuẩn ra quyết định, dữ liệu thu thập và thủ tục xử lý là không rõ ràng** — Không có căn cứ (Không có cấu trúc)
+- **Lợi ích chính cho người tiêu dùng khi xóa bỏ trung gian là gì?** — Chi phí thấp hơn
+
+---
+
+## M
+- **Mật khẩu có cùng độ dài thì đâu là cách đem lại mức độ bảo mật cao nhất?** — Cả số và chữ, bao gồm cả chữ hoa và chữ thường, có thể thêm ký tự đặc biệt
+- **Michael Porter đã đưa ra mô hình gồm bao nhiêu áp lực cạnh tranh đối với doanh nghiệp?** — 5 áp lực cạnh tranh
+- **Mô hình 5 áp lực cạnh tranh của Michael Porter bao gồm:** — Đối thủ trực tiếp; Đối thủ tiềm năng; Các nhà cung cấp; Sản phẩm thay thế; Khách hàng.
+- **Mô hình 5 áp lực cạnh tranh của Michael Porter bao gồm: Đối thủ trực tiếp; Đối thủ tiềm năng; Các nhà cung cấp; Khách hàng và áp lực nào sau đây?** — Sản phẩm thay thế
+- **Mô hình E-R là** — Nhóm các thực thể có quan hệ với nhau
+- **Mô hình giao dịch trực tuyến B2B là:** — Hình thức giao dịch điện tử được thực hiện giữa các doanh nghiệp (doanh nghiệp mua, doanh nghiệp bán, doanh nghiệp trung gian).
+- **Mô hình giao dịch trực tuyến B2C là:** — Hình thức giao dịch điện tử giữa doanh nghiệp và người tiêu dùng.
+- **Mô hình giao dịch trực tuyến G2B là:** — Hình thức giao dịch giữa doanh nghiệp với cơ quan nhà nước, trong đó cơ quan nhà nước đóng vai trò khách hàng.
+- **Mô hình giao dịch trực tuyến G2E, chữ E viết tắt của từ Tiếng Anh nào sau đây?** — Employees (Nhân viên)
+- **Mô hình hướng đối tượng dựa trên các khái niệm về** — Các lớp và đối tượng
+- **Mô hình kinh doanh trực tuyến C2B, C2B viết tắt của cụm từ Tiếng Anh nào sau đây?** — Consumers To Business (Khách hàng và Doanh nghiệp)
+- **Mô hình nào của TMĐT đề cập đến việc cung cấp công cụ tìm kiếm mạnh cộng với tích hợp các gói nội dung và dịch vụ** — Cổng thông tin (Portal)
+- **Mô hình nào của TMĐT đề cập đến việc người trung gian xử lý các giao dịch trực tuyến cho khách hàng như môi giới chứng khoán, đại lý du lịch, dịch vụ tìm kiếm việc làm, dịch vụ tài chính,... giúp cho khách hàng tiến hành các giao dịch nhanh hơn và chi phí rẻ** — Môi giới giao dịch
+- **Mỗi lần bảo trì nâng cấp hệ thống thông tin thì nên thực hiện điều gì đối với người sử dụng cuối cùng?** — Đào tạo và huấn luyện lại đầy đủ cho những người sử dụng cuối cùng.
+- **Một chiến lược cạnh tranh bằng cách sử dụng IT để sản xuất các sản phẩm và dịch vụ với giá thấp hơn so với đối thủ cạnh tranh là:** — Dẫn đầu về chi phí thấp
+- **Một chiến lược cạnh tranh để tạo ra lòng trung thành thương hiệu bằng cách phát triển các sản phẩm và dịch vụ mới và độc đáo mà không phải là dễ dàng sao chép bởi đối thủ cạnh tranh là:** — Sự khác biệt hóa sản phẩm
+- **Một chuỗi cung ứng được thúc đẩy bởi đơn hàng thực tế hoặc sự mua hàng thực tế của khách hàng đi theo mô hình nào?** — Dựa trên kéo
+- **Một hệ thống lập kế hoạch để giảm thiểu hàng tồn kho bằng cách có được các thành phần đến chính xác tại thời điểm họ cần và thành phẩm được vận chuyển ngay sau khi rời khỏi dây chuyền lắp ráp được mô tả tốt nhất trong chiến lược nào?** — Just-in-time
+- **Một lộ trình cho thấy hướng phát triển hệ thống, cơ sở lý luận, các hệ thống hiện tại, phát triển mới để xem xét, các chiến lược quản lý, kế hoạch thực hiện và ngân sách được gọi là** — Kế hoạch hệ thống thông tin
+- **Một mạng lưới các tổ chức và quy trình kinh doanh để mua sắm nguyên vật liệu, chuyển các vật liệu này thành các sản phẩm trung gian và thành phẩm, và phân phối các thành phẩm đến khách hàng được gọi là một** — Chuỗi cung ứng
+- **Một máy tính giá mua 1.000$, thời gian sử dụng là 10 năm, tỷ lệ khấu hao đều 10%. Khấu hao năm thứ 3 là bao nhiêu $?** — 100$
+- **Một máy tính giá mua 1.000$, thời gian sử dụng là 10 năm, tỷ lệ khấu hao đều 10%. Sau 5 năm giá trị còn lại của máy tính là bao nhiêu?** — 500$
+- **Mua sắm nguồn lực thông tin nhằm mục đích gì?** — Tạo mới, duy trì và bổ sung nguồn lực thông tin trong một tổ chức/doanh nghiệp
+
+---
+
+## N
+- **Neuman, Wiseman và Frezel đã đưa thêm ra bao nhiêu chiến lược cạnh tranh trên cơ sở các chiến lược cạnh tranh của O'Brien & Marakas?** — 7 chiến lược cạnh tranh
+- **Nếu bạn dựa trên một quy trình nhất định để ra quyết định kinh doanh, bạn đang ra loại quyết định gì?** — Có cấu trúc
+- **Nếu nhà cung cấp chính của bạn chậm trễ trong việc cung cấp hàng hóa, với loại hệ thống thông tin nào mà bạn sẽ sử dụng để cập nhật tiến độ sản xuất của bạn?** — TPS
+- **Nguồn lực máy móc thiết bị gọi là?** — Vật lực
+- **Nguồn nhân lực CNTT trong doanh nghiệp gồm:** — Nhóm cán bộ lãnh đạo và quản lý; Nhóm cán bộ và nhân viên bộ phận quản lý HTTT; Nhóm người dùng cuối.
+- **Nguyên nhân nào dẫn đến cần phải quản trị các nguồn lực thông tin trong tổ chức?** — Vì để đáp ứng tốt nhất đối với những thách thức của môi trường kinh doanh và công nghệ hiện nay.
+- **Nhà quản lý nguồn lực thông tin cao nhất trong tổ chức, doanh nghiệp là ai?** — CIO
+- **Nhà tạo lập thị trường là gì?** — Tạo ra môi trường số kết nối người mua và người bán, giúp người dùng tiết kiệm tiền và thời gian bằng cách xử lý các giao dịch bán hàng trực tuyến
+- **Nhà trường xét học bổng cho sinh viên thì điểm trung bình học tập của sinh viên được coi là:** — Thông tin
+- **Nhân lực công nghệ thông tin là?** — Là nguồn lực làm việc trong các doanh nghiệp viễn thông, doanh nghiệp công nghiệp công nghệ thông tin; nhân lực cho ứng dụng công nghệ thông tin; nhân lực cho đào tạo công nghệ thông tin, điện tử, viễn thông và người dân sử dụng công nghệ thông tin
+- **Nhân tố nào sau đây được coi là quan trọng để nâng cao năng lực quản trị nguồn lực thông tin?** — Sự tham gia tích cực của cán bộ quản lý và người sử dụng cuối.
+- **Nhóm nào sau đây là chức danh của cán bộ quản lý nguồn lực thông tin?** — Quản trị bảo đảm chất lượng; Quản trị trang Web; Quản trị viễn thông; Quản trị tài khoản.
+- **Những lợi ích của quản lý tài sản phần cứng** — Tiết kiệm chi phí; Cải thiện việc mua sắm tài sản và ứng dụng; Tăng cường bảo mật và tuân thủ; Tăng cường kiểm soát hàng tồn kho; Chống trộm cắp, thất lạc; Tăng hiệu quả
+- **Những nguồn thông tin từ ngoài cần cho việc lập kế hoạch HTTT chiến lược bao gồm:** — Khách hàng; Nhà cung cấp; Đối thủ cạnh tranh trực tiếp; Đối thủ sẽ cạnh tranh; Các doanh nghiệp sản xuất hàng hóa thay thế hoặc bổ sung.
+- **Những nút chính trong sơ đồ quản trị quy trình kinh doanh bao gồm** — Nút Start, End, Task, Decision, Merge, Split, Event
+- **Những thông tin cơ bản cần thiết cho công tác lập kế hoạch HTTT chiến lược bao gồm:** — Sứ mệnh; Tầm nhìn; Chiến lược; Kế hoạch chiến lược; Môi trường cạnh tranh, môi trường chung; Tương lai của công nghệ; Yếu tố đảm bảo thành công (CSF).
+
+---
+
+## O
+- **O’Brien & Marakas đã đưa ra mấy chiến lược cạnh tranh?** — 5 chiến lược cạnh tranh
+- **Phát biểu nào sau đây đúng?** — Thông tin trợ giúp trong việc ra quyết định.
+- **Phát biểu nào sau đây không phải là một đặc điểm chính của các tổ chức có ảnh hưởng đến việc sử dụng các hệ thống thông tin?** — Chi phí đại diện
+- **Phát biểu nào sau đây không phải là một trong những yếu tố môi trường chính tương tác với một tổ chức và các hệ thống thông tin của tổ chức** — Lực lượng bán hàng
+- **Phát biểu nào sau đây SAI?** — Cả 3 đều sai (A. Thông tin không phải là nguồn tài nguyên của doanh nghiệp. B. Thông tin là nguồn tài nguyên của doanh nghiệp nhưng không quan trọng vì nó không phải trả giá bằng tiền. C. Thông tin trong tổ chức doanh nghiệp không cần phải bảo mật vì nó không có giá trị.)
+
+---
+
+## P
+- **Phát triển hướng đối tượng có khả năng làm giảm thời gian và chi phí viết phần mềm vì** — Các đối tượng được tái sử dụng
+- **Phần mềm chuỗi cung ứng có thể được phân loại thành các hệ thống chuỗi cung ứng gì?** — Hoạch định, thực hiện
+- **Phần mềm doanh nghiệp được xây dựng dựa trên hàng ngàn quy trình kinh doanh được định trước phản ánh** — Thực hành tốt nhất / thực hiện tối ưu
+- **Phần mềm kế toán Fast Accounting là ví dụ về loại nguồn lực nào?** — Phần mềm
+- **Phân nhiệm là chức năng nào của quản trị các nguồn lực thông tin?** — Tổ chức
+- **Phương pháp BSP lập kế hoạch HTTT chiến lược cung cấp cách tiếp cận nào sau đây?** — Tiếp cận có cấu trúc
+- **Phương pháp BSP lập kế hoạch HTTT chiến lược gồm bao nhiêu hoạt động chính?** — 4 hoạt động chính
+- **Phương pháp BSP lập kế hoạch HTTT chiến lược gồm những hoạt động chính nào sau đây?** — (1) Xây dựng các tài liệu về các hoạt động kinh doanh; (2) Xác định các quy trình kinh doanh; (3) Xác định dữ liệu cần thiết hỗ trợ các quy trình kinh doanh; (4) Xác định kiến trúc thông tin.
+- **Phương pháp Earl lập kế hoạch HTTT chiến lược đa tuyến vì** — Xem xét vấn đề từ 3 góc khác nhau: Trên - xuống, Dưới - lên, Trong - ra ngoài (Dưới - lên là cơ bản)
+- **Phương pháp Method/1 lập kế hoạch HTTT chiến lược là phương pháp chia theo tầng (layer) cho SISP. Hỏi phương pháp này chia làm mấy tầng?** — 3 tầng
+- **Phương pháp nào lập kế hoạch HTTT chiến lược chia theo tầng (layer) cho SISP?** — Phương pháp Method/1
+- **Phương pháp nào lập kế hoạch HTTT chiến lược cung cấp cách tiếp cận có cấu trúc?** — Phương pháp BSP
+- **Phương pháp nào lập kế hoạch HTTT chiến lược thông qua những yếu tố đảm bảo thành công?** — Phương pháp CSF
+- **Phương pháp nào lập kế hoạch HTTT chiến lược xem xét vấn đề từ 3 góc khác nhau: trên - xuống, dưới - lên và trong - ra ngoài?** — Phương pháp Earl
+## Q
+- **Quá trình thể hiện một tập hợp các tài nguyên máy tính (chẳng hạn như năng lực điện toán hoặc lưu trữ dữ liệu) mà có thể được truy cập không bị hạn chế bởi cấu hình vật lý hoặc vị trí địa lý được gọi là** — Điện toán đám mây
+- **Quản trị các nguồn lực thông tin là gì?** — Là một loạt các hoạt động bao gồm lập kế hoạch, ra quyết định, tổ chức, dẫn dắt và kiểm soát tổ chức doanh nghiệp.
+- **Quản trị tri thức là gì?** — Là một quá trình, một công cụ quản lý hiệu quả nhằm chia sẻ, thu nhận, lưu giữ, lựa chọn, sáng tạo tri thức và cung cấp đúng người, đúng nơi, đúng lúc nhằm nâng cao hiệu quả quyết định, hiệu quả thực thi và khả năng thích ứng của tổ chức.
+- **Quy trình kinh doanh được phân tích, đơn giản hóa và tái thiết kế lại trong quá trình nào sau đây** — Thiết kế lại quy trình kinh doanh
+- **Quy trình kinh doanh là gì?** — Là một dãy các hoạt động / hành vi do người / máy móc thực hiện trong một môi trường tổ chức và kỹ thuật nhằm đạt được một hoặc nhiều mục tiêu kinh doanh nào đó.
+- **Quy trình quản lý dự án phần mềm gồm các giai đoạn nào?** — Bắt đầu dự án - Lên kế hoạch cho dự án - Triển khai dự án - Giám sát và kiểm soát chất lượng dự án - Nghiệm thu và đóng dự án
+- **Quyết định liên quan đến việc thiết lập và vận hành một mạng nội bộ của công ty có thể được phân loại là loại quyết định gì?** — Có cấu trúc
+
+---
+
+## R
+- **RD là viết tắt của cụm từ tiếng Anh nào?** — Research And Development (Nghiên cứu và phát triển)
+
+---
+
+## S
+- **Sáu mục tiêu kinh doanh quan trọng của công nghệ thông tin là các sản phẩm, dịch vụ và mô hình kinh doanh mới; Thân thiện với khách hàng và nhà cung cấp; Sự sống còn của doanh nghiệp; Lợi thế cạnh tranh; Tối ưu hóa hoạt động kinh doanh; và** — Cải thiện việc ra quyết định (Cải thiện kinh doanh)
+- **Sự bóp méo của thông tin về nhu cầu cho một sản phẩm khi nó đi từ một thực thể liên quan tới toàn bộ chuỗi cung ứng được gọi là hiệu ứng gì?** — Hiệu ứng cái roi da (Bullwhip)
+- **Sử dụng các công cụ mạng xã hội để trò chuyện với khách hàng được gọi là** — CRM xã hội
+- **Sử dụng HTTT CAD (Computer Aided Design) để thực hiện nhiệm vụ gì?** — Trợ giúp thiết kế sản phẩm mới, thử nghiệm và demo chúng với khách hàng.
+- **Sử dụng HTTT CAD để thiết kế sản phẩm mới, thử nghiệm và demo chúng với khách hàng; CAD được viết tắt bởi cụm từ Tiếng Anh nào sau đây?** — Computer Aided Design
+- **Sử dụng HTTT CAM (Computer Aided Manufacturing) để thực hiện nhiệm vụ gì?** — Tạo sự khác biệt trên từng sản phẩm
+- **Sử dụng Internet để mua hoặc bán hàng hóa được gọi là** — Thương mại điện tử
+- **Sự hình thành tri thức liên quan đến các quá trình nhận thức phức tạp, gồm:** — Tri giác, truyền đạt, liên hệ và suy luận
+- **Sự tích hợp của video, âm thanh và tin nhắn tiếp thị vào một thông điệp tiếp thị duy nhất và sự trải nghiệm của người tiêu dùng được mô tả ở tính năng nào của công nghệ thương mại điện tử?** — Sự phong phú
+
+---
+
+## T
+- **Tài sản phần mềm có các loại hao mòn gì?** — Hao mòn vô hình
+- **Tại sao phải sắp xếp theo thứ tự dự án đầu tư CNTT?** — Nguồn lực thông tin có hạn
+- **Tầng giữa của phương pháp Method/1 lập kế hoạch HTTT chiến lược là gì?** — Tầng giữa là các kỹ thuật trợ giúp cho phương pháp.
+- **Tầng thấp nhất của phương pháp Method/1 lập kế hoạch HTTT chiến lược là gì?** — Tầng thấp nhất là các công cụ trợ giúp các kỹ thuật.
+- **Tầng trên cùng của phương pháp Method/1 lập kế hoạch HTTT chiến lược là gì?** — Tầng trên cùng chính là phương pháp.
+- **Tất cả những điều sau đây là dịch vụ điện toán đám mây, ngoại trừ** — Điện toán theo yêu cầu
+- **Tất cả những điều sau đây là lực lượng cạnh tranh ngoại trừ** — Môi trường bên ngoài
+- **Tất cả những điều sau đây là những tính năng độc đáo của công nghệ thương mại điện tử, ngoại trừ:** — Sự phổ quát
+- **Tham gia phát triển HTTT chính là vai trò ở cấp nào trong quản trị các nguồn lực thông tin?** — Người sử dụng cuối.
+- **Theo Boynton và Zmud, thì CSF giúp nhà quản lý xác định được điều gì?** — Xác định nhu cầu thông tin.
+- **Theo Boynton và Zmud, thì CSF giúp tổ chức thực hiện nhiệm vụ gì?** — Giúp tổ chức lập kế hoạch HTTT.
+- **Theo Kimiz Dalkir (2005), một chu trình quản trị tri thức tích hợp gồm các bước chính:** — Nắm bắt và/hoặc sáng tạo tri thức; Chia sẻ và phổ biến tri thức; Bổ sung và sử dụng tri thức.
+- **Theo lý thuyết đại diện, công ty được nhìn nhận như là một** — “Mối quan hệ của các hợp đồng” giữa các bên có liên quan
+- **Theo Mô hình STEP năng lực của nhà lãnh đạo tổ chức/doanh nghiệp cần được đánh giá trên những góc độ nào?** — Năng lực về quan hệ xã hội; Năng lực chuyên môn hay năng lực làm chủ các quy trình kinh doanh; Năng lực về CNTT
+- **Theo nghiên cứu về rào cản đến sự thay đổi trong tổ chức, bốn thành phần phải được thay đổi trong một tổ chức để thực hiện thành công một hệ thống thông tin mới là:** — Các nhiệm vụ/công việc, công nghệ, con người và cơ cấu
+- **Thiết bị CNTT có tỷ lệ hao mòn như thế nào?** — Vô hình cao
+- **Thông tin gì tồn tại trong các giao dịch khi một bên trong một giao dịch có nhiều thông tin quan trọng hơn so với bên kia** — Bất đối xứng
+- **Thu hồi vốn trong đầu tư CNTT tiếng Anh viết tắt là gì?** — ROI (Return On Investment)
+- **Thuộc tính nào sau đây không phải là đặc tính của thông tin có chất lượng?** — Khả năng trao đổi giữa các hệ thống
+- **Thực hiện ký kết hợp đồng phát triển phần mềm đặt hàng cho một công ty bên ngoài thường được gọi là** — Gia công phần mềm
+- **Trách nhiệm của Giám đốc HTTT (IS Director) trong tổ chức, doanh nghiệp là gì?** — Quản lý các HTTT trong toàn tổ chức và quản lý vận hành hàng ngày.
+- **Trách nhiệm của Giám đốc thông tin (CIO) trong tổ chức, doanh nghiệp là gì?** — Lập kế hoạch chiến lược sử dụng các nguồn lực thông tin trên toàn tổ chức.
+- **Trách nhiệm của người Quản lý phát triển (Development Manager) trong tổ chức, doanh nghiệp là gì?** — Quản trị và điều phối tất cả các dự án HTTT mới.
+- **Trách nhiệm của người Quản trị bảo trì (Maintenance Manager) trong tổ chức, doanh nghiệp là gì?** — Quản trị và điều phối mọi dự án bảo trì HTTT.
+- **Trách nhiệm của người Quản trị dự án (Project Manager) trong tổ chức, doanh nghiệp là gì?** — Quản trị một dự án HTTT cụ thể.
+- **Trách nhiệm của người Quản trị hệ thống (Systems Manager) trong tổ chức, doanh nghiệp là gì?** — Quản trị một HTTT cụ thể đang hoạt động.
+- **Trách nhiệm của người Quản trị kế hoạch HTTT (IS Planning Manager) trong tổ chức, doanh nghiệp là gì?** — Phát triển kiến trúc mạng, phần cứng, phần mềm cho toàn tổ chức. Lập kế hoạch phát triển và thay đổi hệ thống.
+- **Trách nhiệm của người Quản trị lập trình (Programming Manager) trong tổ chức, doanh nghiệp là gì?** — Điều phối các công việc liên quan tới lập trình ứng dụng.
+- **Trách nhiệm của người Quản trị lập trình hệ thống (Systems Programming Manager) trong tổ chức, doanh nghiệp là gì?** — Điều phối việc trợ giúp bảo hành toàn bộ hệ thống phần mềm gồm: hệ điều hành, chương trình tiện ích, ngôn ngữ lập trình, công cụ phát triển ...
+- **Trách nhiệm của người Quản trị những công nghệ mới (Manager of Emerging Technologies) trong tổ chức, doanh nghiệp là gì?** — Dự báo xu hướng công nghệ, đánh giá và thử nghiệm những công nghệ mới.
+- **Trách nhiệm của người Quản trị tài khoản (Account Executive) trong tổ chức, doanh nghiệp là gì?** — Quản trị mức tác nghiệp hàng ngày tất cả các mặt của HTTT trong các bộ phận chuyên biệt, nhà máy, các chức năng kinh doanh hoặc các đơn vị sản xuất.
+- **Trách nhiệm của người Quản trị vận hành (Operations Manager) trong tổ chức, doanh nghiệp là gì?** — Theo dõi và kiểm soát các hoạt động tác nghiệp hàng ngày của trung tâm dữ liệu hoặc trung tâm máy tính.
+- **Trách nhiệm của người Quản trị viễn thông (Telecommunications Manager) trong tổ chức, doanh nghiệp là gì?** — Điều phối và quản lý mạng dữ liệu và mạng tiếng nói.
+- **Trách nhiệm quản trị các nguồn lực thông tin trong tổ chức là của ai?** — Cả 3 đáp án trên đều đúng (Các nhà HTTT chuyên nghiệp; Các nhà quản lý cấp cao; Các nhà quản lý cấp nghiệp vụ).
+- **Tri thức ẩn (Implicit knowledge) là gì?** — Là các tri thức gắn với cá nhân cụ thể mang tính kinh nghiệm và thường không mang hình thái biểu hiện cụ thể.
+- **Trong các mô hình doanh thu nào, một công ty cung cấp một số dịch vụ miễn phí nhưng thu phí cho việc đăng ký các dịch vụ cao cấp hơn?** — Free/freemium
+- **Trong các mô hình doanh thu nào: Hoa hồng cho giới thiệu doanh nghiệp?** — Liên kết (Affiliate)
+- **Trong các mô hình doanh thu nào: Hoa hồng được trả trên giá trị giao dịch?** — Phí giao dịch
+- **Trong giai đoạn nào của phát triển hệ thống đặc tả được tạo ra** — Thiết kế hệ thống
+- **Trong kế hoạch cho một sự hiện diện thương mại điện tử mạnh mẽ, bạn muốn xem xét nền tảng blog như là một loại nào cho sự hiện diện của bạn** — Phương tiện truyền thông xã hội
+- **Trong mô hình giao dịch trực tuyến G2E, chữ E viết tắt của từ Tiếng Anh nào sau đây?** — Employees (Nhân viên)
+- **Trong phân tích hệ thống, loại nào sau đây được sử dụng để xác định liệu các giải pháp có thể đạt được, từ một quan điểm tài chính, kỹ thuật và tổ chức.** — Nghiên cứu khả thi
+- **Trong phương pháp chuyển đổi trực tiếp, hệ thống mới** — Thay thế hệ thống cũ tại thời điểm chuyển đổi
+- **Trong quá trình kiểm định bản ghi của một hệ thống máy chủ, mục nào được ghi nhận sau đây được nghi ngờ là ẩn chứa rủi ro đe dọa bảo mật của hệ thống?** — 5 lần đăng nhập thất bại của tài khoản yentq
+- **Trong sơ đồ “quy trình lập kế hoạch HTTT chiến lược” CAS được viết tắt từ cụm từ Tiếng Anh nào sau đây?** — Critical Assumption Set
+- **Trong sơ đồ “quy trình lập kế hoạch HTTT chiến lược” CDS là gì?** — Tập quyết định quan trọng (Critical Decision Set)
+- **Trong sơ đồ “quy trình lập kế hoạch HTTT chiến lược” CIS là gì?** — Tập thông tin quan trọng (Critical Information Set)
+- **Trong vòng đời phát triển hệ thống truyền thống, người dùng cuối** — Bị giới hạn trong việc cung cấp các yêu cầu thông tin và xem xét công việc của đội ngũ phát triển.
+- **Từ góc độ kinh doanh, dữ liệu thô được chuyển đổi một cách hệ thống thông qua quá trình nào** — Xử lý thông tin
+
+## V
+- **Vai trò của HTTT đối với chiến lược cạnh tranh chi phí thấp là gì?** — Cả 3 đáp án trên (HTTT có thể giảm chi phí thực hiện nghiệp vụ; HTTT có thể giảm chi phí của các quy trình kinh doanh; HTTT có thể giảm chi phí cho khách hàng và nhà cung cấp.)
+- **Vai trò của HTTT đối với chiến lược cạnh tranh đổi mới là gì?** — Sử dụng HTTT để thiết kế và tạo ra sản phẩm hoặc dịch vụ mới, phát triển thị trường ngách hoặc thay đổi tận gốc quy trình kinh doanh.
+- **Vai trò của HTTT đối với chiến lược cạnh tranh hiệu quả tác nghiệp là gì?** — Là giúp cải tiến cách thức thực hiện những quy trình nghiệp vụ để hiệu quả hơn những đối thủ cũng làm những nghiệp vụ đó.
+- **Vai trò của HTTT đối với chiến lược cạnh tranh khác biệt hóa sản phẩm là gì?** — Sử dụng HTTT để tạo ra những đặc tính khác biệt hoặc giảm lợi thế khác biệt của đối thủ.
+- **Vai trò của HTTT đối với chiến lược cạnh tranh liên minh là gì?** — Để tạo ra hoặc tăng cường quan hệ với đối tác qua những ứng dụng như phát triển doanh nghiệp ảo.
+- **Vai trò của HTTT đối với chiến lược cạnh tranh tăng trưởng là gì?** — Để mở rộng hoạt động tác nghiệp trong nước cũng như quốc tế.
+- **Việc cắt giảm các giai đoạn của quá trình kinh doanh trong một kênh phân phối được gọi là:** — Xóa bỏ trung gian (phi trung gian)
+- **Việc giảm chi phí lưu trữ, xử lý và trao đổi thông tin, cùng với việc nâng cao chất lượng dữ liệu là kết quả của tính năng độc đáo nào của thương mại điện tử** — Mật độ thông tin
+- **Việc lãnh đạo một doanh nghiệp nhận báo cáo về mức lương trung bình của nhân viên trong mỗi phòng ban thay vì mức lương trung bình của tất cả các nhân viên trong doanh nghiệp, được coi là ví dụ về thông tin thiếu tính?** — Chính xác
+- **Việc tính mức lương trung bình của các nhân viên căn cứ trên mức lương của cá nhân từng người là một ví dụ về xử lý kết xuất _____ từ tập con _____ :** — Thông tin; Dữ liệu
+- **Vòng đời của tài sản phần cứng, phần mềm** — Mua sắm - Triển khai - Bảo trì - Hỗ trợ - Ngừng sử dụng và thải loại
+- **Với giai đoạn nào mà việc mô tả chi tiết các chức năng mà hệ thống thông tin mới phải thực hiện** — Phân tích yêu cầu
+- **Với loại định giá nào cho phép thay đổi giá của sản phẩm theo tình hình cung cấp của người bán** — Linh hoạt
+- **Với loại hệ thống nào, bạn sử dụng để dự báo lợi nhuận trên đầu tư nếu bạn sử dụng các nhà cung cấp mới với những thành tích giao hàng tốt hơn?** — DSS
+- **Với loại nào sau đây của hệ thống giúp phối hợp các luồng thông tin giữa công ty và các nhà cung cấp và khách hàng của mình?** — MIS
+- **Với lựa chọn nào sau đây có thể dẫn đến kích hoạt quy trình hoàn toàn mới? (1. Thay đổi dòng thông tin; 2. Thay thế các bước tuần tự bằng các bước song song; 3. Loại bỏ sự chậm trễ trong việc ra quyết định; 4. Hỗ trợ mô hình kinh doanh mới)** — 1, 2, 3 và 4
+- **Với lựa chọn nào sau đây là mục tiêu của chuẩn hóa dữ liệu: (1. Nhất quán dữ liệu; 2. Tránh dữ liệu dư thừa; 3. Bảo mật dữ liệu)** — 1 và 2
+- **Với mô hình nào được sử dụng để mô tả sự tương tác của các lực lượng bên ngoài có ảnh hưởng đến chiến lược và khả năng cạnh tranh của một tổ chức?** — Mô hình lực lượng cạnh tranh
+
+## X
+- **Xem xét dự án đầu tư CNTT ở doanh nghiệp phải tính đến điều kiện gì?** — Đảm bảo sự bền vững
+
+## Y
+- **Yếu tố gì cùng với vốn là đầu vào sản xuất chính mà tổ chức sử dụng để tạo ra các sản phẩm và dịch vụ** — Lao động
+- **Yếu tố nào sau đây KHÔNG nằm trong mô hình 5 áp lực cạnh tranh của Michael Porter?** — Nhà nước và cơ quan thuế
